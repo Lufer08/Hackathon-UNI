@@ -30,3 +30,13 @@ Solo escribe aquí la computadora A. Entradas nuevas al final, con el formato de
 - Bloqueos / necesito de otro frente: revisión de los PR #2 y #3 (B) y validación del mapeo.
 - Pruebas: `npm test` ✔ (20) · typecheck ✔ · lint ✔ · build ✔
 - Llamadas a Figma usadas: 0
+
+## 2026-11-30 23:15 · Computadora A · sesión 2 (cont.)
+- Objetivo: T-A-03 (HU-02) y T-A-04 (HU-03)
+- Hecho: `lib/motor/pesos.ts`, `lib/motor/puntaje.ts` (`puntuar`, `puntuarTodas`, `recomendar`), `lib/motor/preocupacion.ts` (costo y duración) + `tests/motor.test.ts` · commit f9c14b3 · PR #4 (base `main`, rama `hu-02-motor` creada desde `hu-01b-perfiles`).
+- Resultados: P01 → C27 72, C28 72, C01 65 · P02 → C34 93, C12 87, C15 73. Los puntajes reales son más bajos que los del mock (avisado en el PR a B y C).
+- Decisiones: criterios del motor en el PR #4 (intereses = coincidencias / mín(perfil, carrera); "indiferente" no resta; sin notas = neutro, respuesta a la pregunta abierta de la spec).
+- Siguiente paso exacto: T-A-05 (reglas de los 6 tipos que faltan: familia, mudanza, elegir_mal, notas, no_existe_en_ciudad, indecision) y prueba de los 10 perfiles, en `hu-11-preocupacion` desde `hu-02-motor`.
+- Bloqueos / necesito de otro frente: revisión de los PR #2, #3 y #4 (B). Mergear en orden #3 → #4.
+- Pruebas: `npm test` ✔ (29) · typecheck ✔ · lint ✔ · build ✔
+- Llamadas a Figma usadas: 0
