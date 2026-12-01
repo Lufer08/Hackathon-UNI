@@ -54,9 +54,6 @@ export default function Inicio() {
         <section className="bg-fondo-superficie">
           <div className="mx-auto grid max-w-[1200px] items-center gap-10 px-4 py-12 md:px-12 md:py-20 lg:grid-cols-[1.1fr_1fr]">
             <div className="flex flex-col gap-6">
-              <span className="w-fit rounded-full bg-sol-suave px-3 py-1.5 texto-etiqueta text-texto-sol">
-                Para 4.° y 5.° de secundaria
-              </span>
               <h1 className="texto-h1 md:texto-display">Descubre qué estudiar conversando, no llenando un test</h1>
               <p className="texto-l text-texto-2">
                 Cuéntanos qué te gusta y qué te preocupa. Te mostramos 3 caminos reales, el porqué de cada uno, y te

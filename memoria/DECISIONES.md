@@ -83,3 +83,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: las respuestas guardadas en `mocks/respuestas/` solo cubrían P01, P08 y P10 con textos fijos. Si el estudiante escribía otra cosa, la charla se rompía en la demo.
 - Decisión: con `DEMO_OFFLINE=1`, un 429 o la caída de Gemini y Groq, `/api/chat` hace una entrevista guiada sin IA (`lib/agente/offline.ts`). Son 5 preguntas fijas con chips, en el mismo orden que el prompt. Las respuestas se leen con las reglas del motor: lista cerrada + mapeo D-011, notas por curso, `normalizarPreferencia` y `normalizarPreocupacion`. Intereses y ciudad se repreguntan hasta tenerlos; el resto se repregunta una sola vez y, si no se entiende, queda vacío. Nunca se inventa nada. `/api/dudas` ya respondía sin IA por palabras clave (T-B-08). El cuidado del menor se garantiza igual (`conCuidado`). No hace falta la carpeta `mocks/respuestas/`.
 - Quién: Ricardo Sulca (turno de relevo) · Afecta a: B
+
+## D-017 · 2026-12-01 · El hero de Inicio ya no lleva la etiqueta "Para 4.° y 5.° de secundaria"
+- Contexto: corrección del Figma aprobada por el equipo (pedida por Luis Fernando al tomar el turno).
+- Decisión: se quita la pastilla amarilla sobre el título del hero en `app/page.tsx`. El público objetivo (4.° y 5.°) no cambia en la spec; solo deja de mostrarse en el hero.
+- Quién: Luis Fernando (A, PO interino) · Afecta a: C
