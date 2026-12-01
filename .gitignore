@@ -1,0 +1,23 @@
+# Dependencias y builds
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+
+# Variables de entorno y claves (nunca al repo)
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# Claude Code: ajustes personales
+.claude/settings.local.json
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*.log

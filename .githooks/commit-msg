@@ -1,0 +1,6 @@
+#!/bin/sh
+# Rechaza commits con firmas de IA
+if grep -qiE 'co-authored-by:.*(claude|anthropic)|generated with \[?claude|claude\.ai/code' "$1"; then
+  echo "Commit rechazado: quita la coautoría o firma de IA del mensaje." >&2
+  exit 1
+fi
