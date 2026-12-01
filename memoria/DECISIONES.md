@@ -73,3 +73,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: `lib/motor/csv.ts` lee `data/*.csv` con `fs` en tiempo de ejecución; en Vercel las funciones solo llevan los archivos que Next.js detecta, y una ruta armada con `process.cwd()` puede quedar fuera.
 - Decisión: `next.config.ts` agrega `outputFileTracingIncludes: { "/*": ["./data/**/*"] }`. Sin dependencias nuevas ni cambios en el motor.
 - Quién: Ricardo Sulca (C, turno de relevo) · Afecta a: A, B, C (deploy)
+
+## D-015 · 2026-12-01 · Modelos por defecto: Gemini 3.5 Flash Lite y Groq gpt-oss-120b
+- Contexto: al probar las claves, `gemini-2.5-flash` ya no está disponible para cuentas nuevas (404), `gemini-3.5-flash` devolvía 503 por alta demanda y `llama-3.3-70b-versatile` ya no existe en Groq.
+- Decisión: `lib/agente/modelo.ts` usa `gemini-3.5-flash-lite` (≈1,5 s, salida estructurada OK) y, de respaldo, `openai/gpt-oss-120b` en Groq (≈1 s). Se pueden cambiar con `MODELO_GEMINI` y `MODELO_GROQ` sin tocar código. Cada proveedor tiene 15 s como máximo (`MODELO_ESPERA_MS`); si ninguno responde, se usa el plan B sin IA. Sin dependencias nuevas.
+- Quién: Ricardo Sulca (turno de relevo) · Afecta a: B

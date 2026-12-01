@@ -2,7 +2,7 @@
 
 Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloqueada (motivo). PR revisado por **C**.
 
-- [ ] T-B-01 · Cliente del modelo con respaldo Gemini → Groq y detección de 429 (`lib/agente/modelo.ts`)
+- [x] T-B-01 · Cliente del modelo con respaldo Gemini → Groq y detección de 429 (`lib/agente/modelo.ts`)
       dueño: B · depende de: claves en `.env.local` · hecho cuando: una llamada de prueba responde con cada proveedor
 - [ ] T-B-02 · HU-04 · Prompt de conversación del Momento 1 (`prompts/conversacion.md`)
       dueño: B · depende de: T-B-01 · hecho cuando: la charla de 6 a 10 turnos cierra sola con P01
