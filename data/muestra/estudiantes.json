@@ -1,0 +1,1640 @@
+[
+  {
+    "esFicticio": true,
+    "id": "E01",
+    "alias": "Valeria R.",
+    "ciclo": 5,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C01",
+    "frase": "Al inicio Matemática me costaba, pero ahora hago prácticas en desarrollo de software y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en desarrollo de software",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-02",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-06",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-10",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E02",
+    "alias": "Diego Q.",
+    "ciclo": 6,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C02",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en ciencia de datos.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en ciencia de datos",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-03",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-11",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E03",
+    "alias": "Camila M.",
+    "ciclo": 7,
+    "universidad": "Universidad Privada A",
+    "carreraId": "C03",
+    "frase": "Antes de entrar no sabía que se podía trabajar en arquitectura de software. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en arquitectura de software",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-04",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-08",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-12",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E04",
+    "alias": "Joaquín H.",
+    "ciclo": 8,
+    "universidad": "Universidad Privada A",
+    "carreraId": "C04",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en análisis de seguridad",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-05",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-09",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-13",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E05",
+    "alias": "Lucía C.",
+    "ciclo": 9,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C05",
+    "frase": "Al inicio Matemática me costaba, pero ahora hago prácticas en automatización y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en automatización",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-06",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-10",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-14",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E06",
+    "alias": "Mateo T.",
+    "ciclo": 5,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C06",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en producción.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en producción",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-07",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-11",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-15",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E07",
+    "alias": "Ariana V.",
+    "ciclo": 6,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C07",
+    "frase": "Antes de entrar no sabía que se podía trabajar en obras. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en obras",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-08",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-12",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-16",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E08",
+    "alias": "Sebastián L.",
+    "ciclo": 7,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C08",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en diseño mecánico",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-09",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-13",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-17",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E09",
+    "alias": "Fernanda S.",
+    "ciclo": 8,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C09",
+    "frase": "Al inicio Ciencia y Tecnología me costaba, pero ahora hago prácticas en fiscalización y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en fiscalización",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-10",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-14",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-18",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E10",
+    "alias": "Renzo P.",
+    "ciclo": 9,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C10",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en operaciones mineras.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en operaciones mineras",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-02",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-11",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-15",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E11",
+    "alias": "Daniela A.",
+    "ciclo": 5,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C11",
+    "frase": "Antes de entrar no sabía que se podía trabajar en especialidades. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en especialidades",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-03",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-12",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-16",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E12",
+    "alias": "Piero G.",
+    "ciclo": 6,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C12",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en salud ocupacional",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-04",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-13",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-17",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E13",
+    "alias": "Ximena F.",
+    "ciclo": 7,
+    "universidad": "Universidad Pública C",
+    "carreraId": "C12",
+    "frase": "Al inicio Ciencia y Tecnología me costaba, pero ahora hago prácticas en hospitales y clínicas y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en hospitales y clínicas",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-05",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-14",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-18",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E14",
+    "alias": "Gabriel D.",
+    "ciclo": 8,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C13",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en psicología educativa.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en psicología educativa",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-02",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-06",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-15",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E15",
+    "alias": "Milagros Z.",
+    "ciclo": 9,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C14",
+    "frase": "Antes de entrar no sabía que se podía trabajar en salud pública. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en salud pública",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-03",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-16",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E16",
+    "alias": "Andrés R.",
+    "ciclo": 5,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C15",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en nutrición clínica",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-04",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-08",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-17",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E17",
+    "alias": "Rosa Q.",
+    "ciclo": 6,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C16",
+    "frase": "Al inicio Matemática me costaba, pero ahora hago prácticas en emprendimiento y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en emprendimiento",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-05",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-09",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-18",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E18",
+    "alias": "Bruno M.",
+    "ciclo": 7,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C17",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en tributación.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en tributación",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-02",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-06",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-10",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E19",
+    "alias": "Alessandra H.",
+    "ciclo": 8,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C18",
+    "frase": "Antes de entrar no sabía que se podía trabajar en análisis económico. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en análisis económico",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-03",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-11",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E20",
+    "alias": "Jhon C.",
+    "ciclo": 9,
+    "universidad": "Universidad Privada A",
+    "carreraId": "C19",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en investigación de mercados",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-04",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-08",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-12",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E21",
+    "alias": "Kiara T.",
+    "ciclo": 5,
+    "universidad": "Universidad Privada A",
+    "carreraId": "C20",
+    "frase": "Al inicio Inglés me costaba, pero ahora hago prácticas en ventas internacionales y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en ventas internacionales",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-05",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-09",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-13",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E22",
+    "alias": "Luis V.",
+    "ciclo": 6,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C21",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en abogacía.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en abogacía",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-06",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-10",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-14",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E23",
+    "alias": "Nicole L.",
+    "ciclo": 7,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C22",
+    "frase": "Antes de entrar no sabía que se podía trabajar en comunicación corporativa. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en comunicación corporativa",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-07",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-11",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-15",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E24",
+    "alias": "Franco S.",
+    "ciclo": 8,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C23",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en diseño de materiales",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-08",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-12",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-16",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E25",
+    "alias": "Melany P.",
+    "ciclo": 9,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C24",
+    "frase": "Al inicio Ciencias Sociales me costaba, pero ahora hago prácticas en programas sociales y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en programas sociales",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-09",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-13",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-17",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E26",
+    "alias": "Rodrigo A.",
+    "ciclo": 5,
+    "universidad": "Universidad Pública A",
+    "carreraId": "C25",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en urbanismo.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en urbanismo",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-10",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-14",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-18",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E27",
+    "alias": "Abigail G.",
+    "ciclo": 6,
+    "universidad": "Universidad Privada A",
+    "carreraId": "C26",
+    "frase": "Antes de entrar no sabía que se podía trabajar en ilustración. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en ilustración",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-02",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-11",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-15",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E28",
+    "alias": "Kevin F.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C27",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en programación",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-03",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-12",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-16",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E29",
+    "alias": "Antonella D.",
+    "ciclo": 6,
+    "universidad": "Instituto Público H",
+    "carreraId": "C27",
+    "frase": "Al inicio Matemática me costaba, pero ahora hago prácticas en soporte de aplicaciones y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en soporte de aplicaciones",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-04",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-13",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-17",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E30",
+    "alias": "Jesús Z.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C28",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en infraestructura.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en infraestructura",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-05",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-14",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-18",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E31",
+    "alias": "Mariana R.",
+    "ciclo": 5,
+    "universidad": "Instituto Público A",
+    "carreraId": "C29",
+    "frase": "Antes de entrar no sabía que se podía trabajar en mesa de ayuda. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en mesa de ayuda",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-02",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-06",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-15",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E32",
+    "alias": "Christian Q.",
+    "ciclo": 6,
+    "universidad": "Instituto Privado A",
+    "carreraId": "C30",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en maquetación",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-03",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-16",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E33",
+    "alias": "Yuliana M.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C31",
+    "frase": "Al inicio Matemática me costaba, pero ahora hago prácticas en mantenimiento y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en mantenimiento",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-04",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-08",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-17",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E34",
+    "alias": "Marco H.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C32",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en diagnóstico automotriz.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en diagnóstico automotriz",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-05",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-09",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-18",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E35",
+    "alias": "Brenda C.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C33",
+    "frase": "Antes de entrar no sabía que se podía trabajar en mantenimiento. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en mantenimiento",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-02",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-06",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-10",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E36",
+    "alias": "Josué T.",
+    "ciclo": 5,
+    "universidad": "Instituto Público A",
+    "carreraId": "C34",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en campañas de salud",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-03",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-11",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E37",
+    "alias": "Andrea V.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C35",
+    "frase": "Al inicio Educación para el Trabajo me costaba, pero ahora hago prácticas en cocina y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en cocina",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-04",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-08",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-12",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E38",
+    "alias": "Iván L.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C36",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en ventas.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en ventas",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-05",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-09",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-13",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E39",
+    "alias": "Flor S.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C37",
+    "frase": "Antes de entrar no sabía que se podía trabajar en planillas. Te cuento cómo es un día normal.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en planillas",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-06",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-10",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-14",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E40",
+    "alias": "Álvaro P.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C38",
+    "frase": "Me organizo para estudiar y trabajar a la vez. Si te preocupa el tiempo o el costo, pregúntame.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en almacén",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-07",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-11",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-15",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E41",
+    "alias": "Gianella A.",
+    "ciclo": 5,
+    "universidad": "Instituto Privado A",
+    "carreraId": "C39",
+    "frase": "Al inicio Comunicación me costaba, pero ahora hago prácticas en creación de contenido y todo tiene sentido.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en creación de contenido",
+      "Qué me hubiera gustado saber antes"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-08",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-12",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-16",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      }
+    ],
+    "verificado": true
+  },
+  {
+    "esFicticio": true,
+    "id": "E42",
+    "alias": "Raúl G.",
+    "ciclo": 6,
+    "universidad": "Instituto Público A",
+    "carreraId": "C40",
+    "frase": "Lo que más me gusta es que desde los primeros ciclos ves para qué sirve: yo ya apoyo en agencias de viaje.",
+    "temas": [
+      "Cómo es un día de clases",
+      "Prácticas en agencias de viaje",
+      "Cómo me organizo con el costo"
+    ],
+    "horarios": [
+      {
+        "fecha": "2026-12-09",
+        "horas": [
+          "10:00",
+          "15:00",
+          "18:30"
+        ]
+      },
+      {
+        "fecha": "2026-12-13",
+        "horas": [
+          "16:00",
+          "17:00"
+        ]
+      },
+      {
+        "fecha": "2026-12-17",
+        "horas": [
+          "18:00",
+          "19:30"
+        ]
+      }
+    ],
+    "verificado": true
+  }
+]

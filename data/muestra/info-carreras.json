@@ -1,0 +1,1642 @@
+[
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C01",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4500
+    },
+    "admision": {
+      "proximoExamen": "2027-01-18",
+      "fechaIdeal": "2026-12-14",
+      "segundaOportunidad": "2027-08-10"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 000 – 1 600 al mes"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 600 – 2 200 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C02",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4500
+    },
+    "admision": {
+      "proximoExamen": "2027-01-19",
+      "fechaIdeal": "2026-12-15",
+      "segundaOportunidad": "2027-08-11"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 100 – 1 750 al mes"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 750 – 2 400 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C03",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4500
+    },
+    "admision": {
+      "proximoExamen": "2027-01-10",
+      "fechaIdeal": "2026-12-06",
+      "segundaOportunidad": "2027-08-12"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Descuentos por hermanos o por pago adelantado en privadas",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad privada",
+        "costo": "S/ 900 – 1 300 al mes"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 300 – 1 700 al mes"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 700 – 2 100 al mes"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad privada",
+        "costo": "S/ 2 100 – 2 500 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C04",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4500
+    },
+    "admision": {
+      "proximoExamen": "2027-01-11",
+      "fechaIdeal": "2026-12-07",
+      "segundaOportunidad": "2027-08-13"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Descuentos por hermanos o por pago adelantado en privadas",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad privada",
+        "costo": "S/ 900 – 1 300 al mes"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 300 – 1 650 al mes"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 650 – 2 050 al mes"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad privada",
+        "costo": "S/ 2 050 – 2 400 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C05",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4200
+    },
+    "admision": {
+      "proximoExamen": "2027-01-22",
+      "fechaIdeal": "2026-12-18",
+      "segundaOportunidad": "2027-08-14"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 000 – 1 600 al mes"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 600 – 2 200 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C06",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4200
+    },
+    "admision": {
+      "proximoExamen": "2027-01-08",
+      "fechaIdeal": "2026-12-04",
+      "segundaOportunidad": "2027-08-15"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 050 – 1 700 al mes"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 700 – 2 300 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C07",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4200
+    },
+    "admision": {
+      "proximoExamen": "2027-01-09",
+      "fechaIdeal": "2026-12-05",
+      "segundaOportunidad": "2027-08-16"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 100 – 1 750 al mes"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 750 – 2 400 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C08",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4200
+    },
+    "admision": {
+      "proximoExamen": "2027-01-10",
+      "fechaIdeal": "2026-12-06",
+      "segundaOportunidad": "2027-08-17"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 000 – 1 600 al mes"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 600 – 2 200 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C09",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4200
+    },
+    "admision": {
+      "proximoExamen": "2027-01-11",
+      "fechaIdeal": "2026-12-07",
+      "segundaOportunidad": "2027-08-18"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 850 – 1 400 al mes"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 400 – 1 900 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C10",
+    "sueldoRef": {
+      "min": 2500,
+      "max": 4200
+    },
+    "admision": {
+      "proximoExamen": "2027-01-12",
+      "fechaIdeal": "2026-12-08",
+      "segundaOportunidad": "2027-08-19"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 050 – 1 700 al mes"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 700 – 2 300 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C11",
+    "sueldoRef": {
+      "min": 3500,
+      "max": 6000
+    },
+    "admision": {
+      "proximoExamen": "2027-01-08",
+      "fechaIdeal": "2026-12-04",
+      "segundaOportunidad": "2027-08-20"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad privada",
+        "costo": "S/ 2 050 – 3 300 al mes"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad privada",
+        "costo": "S/ 3 300 – 4 500 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C12",
+    "sueldoRef": {
+      "min": 2000,
+      "max": 3800
+    },
+    "admision": {
+      "proximoExamen": "2027-01-09",
+      "fechaIdeal": "2026-12-05",
+      "segundaOportunidad": "2027-08-21"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Universidad privada",
+        "costo": "S/ 800 – 1 300 al mes"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 300 – 1 800 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C13",
+    "sueldoRef": {
+      "min": 2000,
+      "max": 3800
+    },
+    "admision": {
+      "proximoExamen": "2027-01-10",
+      "fechaIdeal": "2026-12-06",
+      "segundaOportunidad": "2027-08-22"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad privada",
+        "costo": "S/ 900 – 1 450 al mes"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 450 – 2 000 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C14",
+    "sueldoRef": {
+      "min": 2000,
+      "max": 3800
+    },
+    "admision": {
+      "proximoExamen": "2027-01-11",
+      "fechaIdeal": "2026-12-07",
+      "segundaOportunidad": "2027-08-23"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 350 – 2 200 al mes"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 2 200 – 3 000 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C15",
+    "sueldoRef": {
+      "min": 2000,
+      "max": 3800
+    },
+    "admision": {
+      "proximoExamen": "2027-01-12",
+      "fechaIdeal": "2026-12-08",
+      "segundaOportunidad": "2027-08-24"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad privada",
+        "costo": "S/ 850 – 1 400 al mes"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 400 – 1 900 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C16",
+    "sueldoRef": {
+      "min": 1800,
+      "max": 3500
+    },
+    "admision": {
+      "proximoExamen": "2027-01-13",
+      "fechaIdeal": "2026-12-09",
+      "segundaOportunidad": "2027-08-10"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 950 – 1 550 al mes"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 550 – 2 100 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C17",
+    "sueldoRef": {
+      "min": 1800,
+      "max": 3500
+    },
+    "admision": {
+      "proximoExamen": "2027-01-14",
+      "fechaIdeal": "2026-12-10",
+      "segundaOportunidad": "2027-08-11"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad privada",
+        "costo": "S/ 800 – 1 300 al mes"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 300 – 1 800 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C18",
+    "sueldoRef": {
+      "min": 1800,
+      "max": 3500
+    },
+    "admision": {
+      "proximoExamen": "2027-01-15",
+      "fechaIdeal": "2026-12-11",
+      "segundaOportunidad": "2027-08-12"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 150 – 1 850 al mes"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 850 – 2 500 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C19",
+    "sueldoRef": {
+      "min": 1800,
+      "max": 3500
+    },
+    "admision": {
+      "proximoExamen": "2027-01-11",
+      "fechaIdeal": "2026-12-07",
+      "segundaOportunidad": "2027-08-13"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Descuentos por hermanos o por pago adelantado en privadas",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad privada",
+        "costo": "S/ 700 – 1 150 al mes"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 150 – 1 550 al mes"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 550 – 2 000 al mes"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad privada",
+        "costo": "S/ 2 000 – 2 400 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C20",
+    "sueldoRef": {
+      "min": 1800,
+      "max": 3500
+    },
+    "admision": {
+      "proximoExamen": "2027-01-12",
+      "fechaIdeal": "2026-12-08",
+      "segundaOportunidad": "2027-08-14"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Descuentos por hermanos o por pago adelantado en privadas",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad privada",
+        "costo": "S/ 700 – 1 150 al mes"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 150 – 1 600 al mes"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 600 – 2 050 al mes"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad privada",
+        "costo": "S/ 2 050 – 2 500 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C21",
+    "sueldoRef": {
+      "min": 1600,
+      "max": 3000
+    },
+    "admision": {
+      "proximoExamen": "2027-01-18",
+      "fechaIdeal": "2026-12-14",
+      "segundaOportunidad": "2027-08-15"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 000 – 1 600 al mes"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 600 – 2 200 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C22",
+    "sueldoRef": {
+      "min": 1600,
+      "max": 3000
+    },
+    "admision": {
+      "proximoExamen": "2027-01-19",
+      "fechaIdeal": "2026-12-15",
+      "segundaOportunidad": "2027-08-16"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 000 – 1 600 al mes"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 600 – 2 200 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C23",
+    "sueldoRef": {
+      "min": 1600,
+      "max": 3000
+    },
+    "admision": {
+      "proximoExamen": "2027-01-20",
+      "fechaIdeal": "2026-12-16",
+      "segundaOportunidad": "2027-08-17"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad privada",
+        "costo": "S/ 550 – 900 al mes"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 900 – 1 200 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C24",
+    "sueldoRef": {
+      "min": 1600,
+      "max": 3000
+    },
+    "admision": {
+      "proximoExamen": "2027-01-21",
+      "fechaIdeal": "2026-12-17",
+      "segundaOportunidad": "2027-08-18"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 600 – 950 al mes"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Universidad privada",
+        "costo": "S/ 950 – 1 300 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C25",
+    "sueldoRef": {
+      "min": 1500,
+      "max": 3000
+    },
+    "admision": {
+      "proximoExamen": "2027-01-22",
+      "fechaIdeal": "2026-12-18",
+      "segundaOportunidad": "2027-08-19"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Universidad pública",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 200 – 1 950 al mes"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 950 – 2 700 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C26",
+    "sueldoRef": {
+      "min": 1500,
+      "max": 3000
+    },
+    "admision": {
+      "proximoExamen": "2027-01-08",
+      "fechaIdeal": "2026-12-04",
+      "segundaOportunidad": "2027-08-20"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Descuentos por hermanos o por pago adelantado en privadas",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Universidad privada",
+        "costo": "S/ 600 – 1 050 al mes"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 050 – 1 450 al mes"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 450 – 1 900 al mes"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Universidad privada",
+        "costo": "S/ 1 900 – 2 300 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C27",
+    "sueldoRef": {
+      "min": 1500,
+      "max": 2800
+    },
+    "admision": {
+      "proximoExamen": "2027-02-04",
+      "fechaIdeal": "2026-12-31",
+      "segundaOportunidad": "2027-08-21"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Instituto privado",
+        "costo": "S/ 400 – 650 al mes"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Instituto privado",
+        "costo": "S/ 650 – 900 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C28",
+    "sueldoRef": {
+      "min": 1500,
+      "max": 2800
+    },
+    "admision": {
+      "proximoExamen": "2027-02-05",
+      "fechaIdeal": "2027-01-01",
+      "segundaOportunidad": "2027-08-22"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Instituto privado",
+        "costo": "S/ 400 – 650 al mes"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Instituto privado",
+        "costo": "S/ 650 – 900 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C29",
+    "sueldoRef": {
+      "min": 1500,
+      "max": 2800
+    },
+    "admision": {
+      "proximoExamen": "2027-02-06",
+      "fechaIdeal": "2027-01-02",
+      "segundaOportunidad": "2027-08-23"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Instituto privado",
+        "costo": "S/ 300 – 500 al mes"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Instituto privado",
+        "costo": "S/ 500 – 700 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C30",
+    "sueldoRef": {
+      "min": 1500,
+      "max": 2800
+    },
+    "admision": {
+      "proximoExamen": "2027-02-07",
+      "fechaIdeal": "2027-01-03",
+      "segundaOportunidad": "2027-08-24"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Descuentos por hermanos o por pago adelantado en privadas",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto privado",
+        "costo": "S/ 350 – 500 al mes"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Instituto privado",
+        "costo": "S/ 500 – 650 al mes"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Instituto privado",
+        "costo": "S/ 650 – 750 al mes"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Instituto privado",
+        "costo": "S/ 750 – 900 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C31",
+    "sueldoRef": {
+      "min": 1500,
+      "max": 2700
+    },
+    "admision": {
+      "proximoExamen": "2027-02-03",
+      "fechaIdeal": "2026-12-30",
+      "segundaOportunidad": "2027-08-10"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Instituto privado",
+        "costo": "S/ 450 – 750 al mes"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Instituto privado",
+        "costo": "S/ 750 – 1 000 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C32",
+    "sueldoRef": {
+      "min": 1500,
+      "max": 2700
+    },
+    "admision": {
+      "proximoExamen": "2027-02-04",
+      "fechaIdeal": "2026-12-31",
+      "segundaOportunidad": "2027-08-11"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Instituto privado",
+        "costo": "S/ 500 – 800 al mes"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Instituto privado",
+        "costo": "S/ 800 – 1 100 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C33",
+    "sueldoRef": {
+      "min": 1500,
+      "max": 2700
+    },
+    "admision": {
+      "proximoExamen": "2027-02-05",
+      "fechaIdeal": "2027-01-01",
+      "segundaOportunidad": "2027-08-12"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Instituto privado",
+        "costo": "S/ 400 – 650 al mes"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Instituto privado",
+        "costo": "S/ 650 – 900 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C34",
+    "sueldoRef": {
+      "min": 1200,
+      "max": 2000
+    },
+    "admision": {
+      "proximoExamen": "2027-02-06",
+      "fechaIdeal": "2027-01-02",
+      "segundaOportunidad": "2027-08-13"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Instituto privado",
+        "costo": "S/ 300 – 500 al mes"
+      },
+      {
+        "ciudad": "Iquitos",
+        "tipo": "Instituto privado",
+        "costo": "S/ 500 – 700 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C35",
+    "sueldoRef": {
+      "min": 1200,
+      "max": 2200
+    },
+    "admision": {
+      "proximoExamen": "2027-02-07",
+      "fechaIdeal": "2027-01-03",
+      "segundaOportunidad": "2027-08-14"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Instituto privado",
+        "costo": "S/ 700 – 1 100 al mes"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Instituto privado",
+        "costo": "S/ 1 100 – 1 500 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C36",
+    "sueldoRef": {
+      "min": 1200,
+      "max": 2200
+    },
+    "admision": {
+      "proximoExamen": "2027-02-08",
+      "fechaIdeal": "2027-01-04",
+      "segundaOportunidad": "2027-08-15"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Instituto privado",
+        "costo": "S/ 350 – 600 al mes"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Instituto privado",
+        "costo": "S/ 600 – 800 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C37",
+    "sueldoRef": {
+      "min": 1200,
+      "max": 2200
+    },
+    "admision": {
+      "proximoExamen": "2027-02-09",
+      "fechaIdeal": "2027-01-05",
+      "segundaOportunidad": "2027-08-16"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Instituto privado",
+        "costo": "S/ 300 – 500 al mes"
+      },
+      {
+        "ciudad": "Chiclayo",
+        "tipo": "Instituto privado",
+        "costo": "S/ 500 – 700 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C38",
+    "sueldoRef": {
+      "min": 1200,
+      "max": 2200
+    },
+    "admision": {
+      "proximoExamen": "2027-02-10",
+      "fechaIdeal": "2027-01-06",
+      "segundaOportunidad": "2027-08-17"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Instituto privado",
+        "costo": "S/ 400 – 650 al mes"
+      },
+      {
+        "ciudad": "Trujillo",
+        "tipo": "Instituto privado",
+        "costo": "S/ 650 – 900 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C39",
+    "sueldoRef": {
+      "min": 1300,
+      "max": 2400
+    },
+    "admision": {
+      "proximoExamen": "2027-02-06",
+      "fechaIdeal": "2027-01-02",
+      "segundaOportunidad": "2027-08-18"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Descuentos por hermanos o por pago adelantado en privadas",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto privado",
+        "costo": "S/ 350 – 550 al mes"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Instituto privado",
+        "costo": "S/ 550 – 750 al mes"
+      },
+      {
+        "ciudad": "Piura",
+        "tipo": "Instituto privado",
+        "costo": "S/ 750 – 900 al mes"
+      },
+      {
+        "ciudad": "Huancayo",
+        "tipo": "Instituto privado",
+        "costo": "S/ 900 – 1 100 al mes"
+      }
+    ]
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "Ponte en Carrera (sueldos) y las webs oficiales de admisión",
+    "carreraId": "C40",
+    "sueldoRef": {
+      "min": 1200,
+      "max": 2200
+    },
+    "admision": {
+      "proximoExamen": "2027-02-12",
+      "fechaIdeal": "2027-01-08",
+      "segundaOportunidad": "2027-08-19"
+    },
+    "beneficios": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Hay opción pública sin pensión",
+      "Becas por rendimiento académico"
+    ],
+    "dondeEstudiar": [
+      {
+        "ciudad": "Lima",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Cusco",
+        "tipo": "Instituto público",
+        "costo": "Sin pensión (pública)"
+      },
+      {
+        "ciudad": "Arequipa",
+        "tipo": "Instituto privado",
+        "costo": "S/ 400 – 650 al mes"
+      },
+      {
+        "ciudad": "Puno",
+        "tipo": "Instituto privado",
+        "costo": "S/ 650 – 900 al mes"
+      }
+    ]
+  }
+]
