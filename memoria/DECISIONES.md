@@ -88,3 +88,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: corrección del Figma aprobada por el equipo (pedida por Luis Fernando al tomar el turno).
 - Decisión: se quita la pastilla amarilla sobre el título del hero en `app/page.tsx`. El público objetivo (4.° y 5.°) no cambia en la spec; solo deja de mostrarse en el hero.
 - Quién: Luis Fernando (A, PO interino) · Afecta a: C
+
+## D-018 · 2026-12-01 · El agente adapta el registro a cómo escribe el estudiante
+- Contexto: pedido del PO. Con un estudiante que escribe serio, el tono siempre cercano ("¡qué chévere!") sonaba fuera de lugar.
+- Decisión: `prompts/registro.ts` define `REGLA_REGISTRO`, que se agrega a `prompts/conversacion.ts` y `prompts/dudas.ts`. Si el estudiante escribe serio o formal, Rumbo responde sobrio, sin exclamaciones, frases coloquiales ni emojis; si escribe relajado, sigue cercano. Siempre claro, sin jerga, con los mismos datos. Las reglas de cuidado del menor no cambian y el respaldo `conCuidado` sigue igual. Los textos fijos (saludo y plan B sin IA) no cambian. Criterio agregado a HU-04 y HU-13 en `specs/B-agente-ia/spec.md`. Sin dependencias nuevas.
+- Quién: PO (pedido a Luis Fernando, turno 6) · Afecta a: B

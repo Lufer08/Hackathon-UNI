@@ -25,6 +25,7 @@ Cálculo de puntajes (A), datos ficticios (A), landing, caminos y detalle (C). E
 - Como estudiante, quiero conversar en confianza para que la herramienta me conozca sin llenar un formulario.
 - Criterios:
   - 6 a 10 turnos en español, tono cercano para 16 años, una pregunta por turno, con `opciones` (chips) cuando ayuden.
+  - Registro adaptable (D-018): si el estudiante escribe serio o formal, responde sobrio (sin exclamaciones ni frases coloquiales); si escribe relajado, sigue cercano. Siempre claro, sin jerga, con los mismos datos y sin tocar el cuidado del menor.
   - Cubre intereses, fortalezas (cursos y notas), preferencias (duración, tipo, ciudad) y preocupación; `avance` marca qué ya entendió.
   - `entendido` devuelve las etiquetas del último mensaje para la etiqueta "Entendí →" del Figma.
   - Cierra sola cuando tiene lo necesario y devuelve `perfil`.
@@ -48,6 +49,7 @@ Cálculo de puntajes (A), datos ficticios (A), landing, caminos y detalle (C). E
   - Responde con datos de esa carrera (`verCarrera`, `infoExtra`, `infoBecas`, `opcionesCerca`).
   - Lo que no viene del CSV va con `etiqueta: 'referencial'`; si no sabe, `etiqueta: 'no-lo-se'`, lo dice y sugiere a quién preguntar (tutor, la universidad, PRONABEC).
   - `datosClave` alimenta las pastillas de la respuesta del Figma.
+  - Mismo registro adaptable que HU-04 (D-018).
 - Figma: 07 · Dudas.
 
 ### HU-14 · Resumen para papás a pedido (Must, cambiado por D-006)
