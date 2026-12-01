@@ -20,9 +20,9 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: C · depende de: T-C-03, T-C-05, T-C-06 · hecho cuando: revisado en un celular real
 - [ ] T-C-08 · HU-10 · Consolidar 2 o 3 frases reales de entrevistas en `docs/pitch/frases.md`
       dueño: C (todos entrevistan) · depende de: — · hecho cuando: frases textuales con contexto y sin datos personales
-- [ ] T-C-09 · HU-25 · Slides en PDF (máx. 7 páginas)
+- [~] T-C-09 · HU-25 · Slides en PDF (máx. 7 páginas) (borrador en docs/pitch/slides.pdf; faltan frases reales y revisión de los 3)
       dueño: C · depende de: T-A-10, T-B-12, T-C-08 · hecho cuando: revisadas por los 3
-- [ ] T-C-10 · HU-26 · Video de máximo 1 minuto con P01 de principio a fin
+- [~] T-C-10 · HU-26 · Video de máximo 1 minuto con P01 de principio a fin (guion en docs/pitch/guion-video.md; falta grabarlo en el link)
       dueño: C · depende de: HU-19 · hecho cuando: subido y enlazado en el README
 - [ ] T-C-11 · HU-27 · Voz con Web Speech API en el `CampoMensaje` (Could)
       dueño: C · depende de: todas las Must a las 14:00 del martes · hecho cuando: dicta en Chrome y se oculta sin soporte

@@ -1,0 +1,192 @@
+<!doctype html>
+<!--
+  Slides del pitch (T-C-09, HU-25) · BORRADOR. 7 páginas en 1920×1080, con los tokens y tipografías de la app.
+  Exportar a PDF:  "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --no-pdf-header-footer --print-to-pdf="RUTA\docs\pitch\slides.pdf" "file:///RUTA/docs/pitch/slides/slides.html"
+  ANTES DE ENTREGAR: reemplazar las frases marcadas en amarillo por frases reales de entrevistas (T-C-08) y confirmar los precios de docs/pitch/costo.md.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Rumbo · pitch</title>
+<style>
+  @font-face { font-family: Lexend; src: url("../../../app/fonts/lexend.woff2") format("woff2"); font-weight: 100 900; }
+  @font-face { font-family: Figtree; src: url("../../../app/fonts/figtree.woff2") format("woff2"); font-weight: 300 900; }
+  @font-face { font-family: "DM Mono"; src: url("../../../app/fonts/dm-mono-500.woff2") format("woff2"); font-weight: 500; }
+  :root {
+    --base: #ffffff; --superficie: #f5f6fa; --tinta: #12142b; --primario: #3b3fe4; --primario-suave: #ecedfe;
+    --sol: #ffc93c; --sol-suave: #fff4d6; --apoyo-suave: #f1ecff; --borde: #e3e5ef;
+    --texto: #12142b; --texto-2: #4a4f6a; --texto-3: #646985; --texto-sol: #7a5600; --texto-apoyo: #5b3cc4;
+    --c1: #3b3fe4; --c1s: #ecedfe; --c2: #ff7a3d; --c2s: #ffede3; --c2t: #b84a12; --c3: #12b886; --c3s: #e3f7ef; --c3t: #0b7a5a;
+  }
+  @page { size: 1920px 1080px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Figtree, system-ui, sans-serif; color: var(--texto); background: #888; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide { width: 1920px; height: 1080px; background: var(--base); padding: 96px 120px; position: relative; overflow: hidden; page-break-after: always; display: flex; flex-direction: column; gap: 40px; }
+  .slide:last-child { page-break-after: auto; }
+  @media screen { .slide { margin: 0 auto 24px; } }
+  h1, h2, h3 { font-family: Lexend, sans-serif; font-weight: 600; letter-spacing: -0.02em; }
+  h1 { font-size: 96px; line-height: 1.05; letter-spacing: -0.03em; }
+  h2 { font-size: 64px; line-height: 1.1; }
+  h3 { font-size: 32px; line-height: 1.25; letter-spacing: -0.01em; }
+  p, li { font-size: 28px; line-height: 1.45; color: var(--texto-2); }
+  .etiqueta { font-family: "DM Mono", monospace; font-size: 22px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--primario); }
+  .pie { position: absolute; left: 120px; right: 120px; bottom: 40px; display: flex; justify-content: space-between; font-family: "DM Mono", monospace; font-size: 18px; color: var(--texto-3); text-transform: uppercase; letter-spacing: 0.04em; }
+  .fila { display: flex; gap: 32px; }
+  .tarjeta { background: var(--superficie); border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+  .num { width: 56px; height: 56px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-family: Lexend; font-weight: 700; font-size: 28px; }
+  .captura { border-radius: 20px; box-shadow: 0 16px 40px -8px rgba(18,20,43,.18); border: 1px solid var(--borde); display: block; object-fit: cover; object-position: top; }
+  .pendiente { background: var(--sol-suave); border: 4px dashed var(--sol); border-radius: 20px; padding: 24px 28px; color: var(--texto-sol); font-size: 26px; line-height: 1.4; }
+  .pendiente b { font-family: "DM Mono", monospace; font-size: 20px; letter-spacing: .04em; display: block; margin-bottom: 6px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: 13px 16px; font-size: 22px; line-height: 1.3; border-bottom: 1px solid var(--borde); vertical-align: top; }
+  th { font-family: "DM Mono", monospace; font-size: 18px; text-transform: uppercase; letter-spacing: .04em; color: var(--texto-3); font-weight: 500; }
+  td:first-child { font-family: "DM Mono", monospace; color: var(--primario); font-size: 20px; }
+  .pastilla { display: inline-block; border-radius: 999px; padding: 8px 18px; font-size: 22px; font-weight: 600; }
+  ul.limpia { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+  ul.limpia li { padding-left: 34px; position: relative; }
+  ul.limpia li::before { content: ""; position: absolute; left: 0; top: 14px; width: 14px; height: 14px; border-radius: 4px; background: var(--primario); }
+  .grande { font-family: Lexend; font-weight: 700; font-size: 88px; line-height: 1; letter-spacing: -0.03em; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada -->
+<section class="slide" style="flex-direction: row; align-items: center; gap: 80px; background: var(--superficie);">
+  <div style="flex: 1.1; display: flex; flex-direction: column; gap: 36px;">
+    <div style="display: flex; align-items: center; gap: 20px;">
+      <svg width="88" height="88" viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="11" fill="#3B3FE4"/><path d="M17 25.5v-7.5l-7.5-8.5" stroke="#FF7A3D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 18V7.5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/><path d="M17 18l7.5-8.5" stroke="#3FE0B0" stroke-width="3" stroke-linecap="round"/><circle cx="17" cy="25.5" r="3" fill="#FFC93C"/></svg>
+      <span style="font-family: Lexend; font-weight: 700; font-size: 64px; letter-spacing: -0.03em;">Rumbo</span>
+    </div>
+    <h1>Elegir qué estudiar conversando, no llenando un test</h1>
+    <p style="font-size: 34px;">Un orientador vocacional con IA que conoce al estudiante, le muestra <b style="color: var(--texto);">3 caminos reales con el porqué de cada uno</b> y lo acompaña con sus dudas.</p>
+    <div class="fila" style="gap: 14px; flex-wrap: wrap;">
+      <span class="pastilla" style="background: var(--base);">Equipo @ALTOKE</span>
+      <span class="pastilla" style="background: var(--base);">Track Manantial · IA y Educación</span>
+    </div>
+    <p style="font-size: 24px; color: var(--texto-3);">Luis Fernando Reyes · Stiv Celio · Ricardo Sulca</p>
+  </div>
+  <img src="../../../public/hero-estudiante.jpg" alt="" style="width: 700px; height: 700px; border-radius: 28px; object-fit: cover;">
+</section>
+
+<!-- 2 · Problema -->
+<section class="slide">
+  <span class="etiqueta">El problema</span>
+  <h2>A los 16 años eligen carrera con poca información y con preocupaciones que nadie responde</h2>
+  <div class="fila" style="flex: 1;">
+    <div style="flex: 1.2; display: flex; flex-direction: column; gap: 24px;">
+      <ul class="limpia">
+        <li><b style="color: var(--texto);">Poca información</b> sobre sus intereses, el mercado laboral y los costos.</li>
+        <li><b style="color: var(--texto);">Tests genéricos</b> que dan un resultado sin explicar nada.</li>
+        <li><b style="color: var(--texto);">Preocupaciones sin respuesta:</b> la plata, mudarse, la presión familiar, no aguantar una carrera larga.</li>
+        <li><b style="color: var(--texto);">Nadie los acompaña después:</b> reciben un resultado y se quedan solos con sus dudas.</li>
+      </ul>
+      <p style="font-size: 24px; color: var(--texto-3);">Los 10 perfiles del reto lo confirman: cada uno trae una preocupación distinta y vienen de 9 ciudades del Perú.</p>
+    </div>
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 20px;">
+      <span class="etiqueta" style="color: var(--texto-3);">Lo que escuchamos</span>
+      <div class="pendiente"><b>FRASE REAL PENDIENTE (T-C-08)</b>Pegar aquí una frase textual de una entrevista, con edad y rol, sin nombre.</div>
+      <div class="pendiente"><b>FRASE REAL PENDIENTE (T-C-08)</b>Segunda frase textual. Nunca inventarla.</div>
+      <div class="pendiente"><b>OPCIONAL</b>Tercera frase, si la hay.</div>
+    </div>
+  </div>
+  <div class="pie"><span>Rumbo · @ALTOKE</span><span>2 / 7</span></div>
+</section>
+
+<!-- 3 · Solución -->
+<section class="slide">
+  <span class="etiqueta">La solución</span>
+  <h2>4 momentos: lo conocemos, le sugerimos 3 caminos, se los explicamos y resolvemos sus dudas</h2>
+  <div class="fila">
+    <div class="tarjeta"><div class="num" style="background: var(--primario-suave); color: var(--primario);">1</div><h3>Te conozco</h3><p style="font-size: 24px;">Charla de 6 a 10 turnos: qué le gusta, en qué le va bien, qué prefiere y qué le preocupa.</p></div>
+    <div class="tarjeta"><div class="num" style="background: var(--primario-suave); color: var(--primario);">2</div><h3>Tus 3 caminos</h3><p style="font-size: 24px;">Requisitos, duración, costo y salidas laborales de carreras reales del CSV.</p></div>
+    <div class="tarjeta"><div class="num" style="background: var(--primario-suave); color: var(--primario);">3</div><h3>Detalle y porqué</h3><p style="font-size: 24px;">Qué parte de su perfil suma y cuánto. Pros, contras y cuándo postular.</p></div>
+    <div class="tarjeta"><div class="num" style="background: var(--primario-suave); color: var(--primario);">4</div><h3>Dudas</h3><p style="font-size: 24px;">Chat sobre el camino elegido y, si lo pide, un resumen para sus papás.</p></div>
+  </div>
+  <div class="fila" style="gap: 24px;">
+    <span class="pastilla" style="background: var(--c2s); color: var(--c2t);">Responde a lo que le preocupa, no solo a lo que le gusta</span>
+    <span class="pastilla" style="background: var(--c1s); color: var(--c1);">Explica el porqué</span>
+    <span class="pastilla" style="background: var(--c3s); color: var(--c3t);">No lo deja solo después de recomendar</span>
+  </div>
+  <div class="pie"><span>Rumbo · @ALTOKE</span><span>3 / 7</span></div>
+</section>
+
+<!-- 4 · Demo -->
+<section class="slide">
+  <span class="etiqueta">Demo · P01, Lima, le preocupa que sea caro</span>
+  <h2 style="font-size: 52px;">De la charla a sus caminos y a sus dudas, en el celular o la compu</h2>
+  <div class="fila" style="flex: 1; align-items: flex-start;">
+    <div class="captura" style="width: 1010px; height: 640px; overflow: hidden; position: relative;">
+      <img src="../capturas/caminos.png" alt="Tus 3 caminos de P01" style="position: absolute; width: 1317px; left: -154px; top: -400px;">
+    </div>
+    <div class="captura" style="width: 640px; height: 640px; overflow: hidden; position: relative;">
+      <img src="../capturas/dudas.png" alt="Resumen para papás en el chat de dudas" style="position: absolute; width: 1213px; left: -440px; top: -598px;">
+    </div>
+  </div>
+  <div class="fila" style="justify-content: space-between;">
+    <p style="font-size: 24px;">Tras 6 turnos de charla: sus 3 caminos con puntaje y porqué &nbsp;·&nbsp; en Dudas pide "¿cómo se lo explico a mis papás?" y recibe un resumen con duración, costo, trabajo y Beca 18</p>
+  </div>
+  <div class="pie"><span>Demo en vivo: <b>link de Vercel pendiente</b></span><span>4 / 7</span></div>
+</section>
+
+<!-- 5 · Agente -->
+<section class="slide">
+  <span class="etiqueta">Uso de agentes de IA</span>
+  <h2 style="font-size: 52px;">La IA conversa y explica; un motor transparente decide el ranking</h2>
+  <img src="../diagrama-agente.png" alt="Diagrama del agente" style="width: 100%; border-radius: 20px; border: 1px solid var(--borde);">
+  <div class="fila">
+    <div class="tarjeta" style="padding: 28px;"><h3 style="font-size: 26px;">No inventa</h3><p style="font-size: 22px;">Solo etiquetas de la lista cerrada y carreras del CSV. Si no sabe algo, dice "No lo sé" y sugiere a quién preguntar.</p></div>
+    <div class="tarjeta" style="padding: 28px;"><h3 style="font-size: 26px;">Siempre responde</h3><p style="font-size: 22px;">Gemini → Groq → plan B sin IA: la demo funciona aunque se caigan las APIs.</p></div>
+    <div class="tarjeta" style="padding: 28px; background: var(--apoyo-suave);"><h3 style="font-size: 26px; color: var(--texto-apoyo);">Cuida al menor</h3><p style="font-size: 22px;">No decide por él. Ante presión o angustia, responde con cuidado y sugiere tutor o psicólogo.</p></div>
+    <div class="tarjeta" style="padding: 28px;"><h3 style="font-size: 26px;">¿Por qué no ML?</h3><p style="font-size: 22px;">Hay 10 perfiles ficticios sin respuesta correcta y un modelo entrenado no explica el porqué.</p></div>
+  </div>
+  <div class="pie"><span>Rumbo · @ALTOKE</span><span>5 / 7</span></div>
+</section>
+
+<!-- 6 · Resultados -->
+<section class="slide" style="gap: 28px;">
+  <span class="etiqueta">Resultados con los 10 perfiles del reto</span>
+  <h2 style="font-size: 52px;">Cada preocupación cambia la recomendación</h2>
+  <table>
+    <thead><tr><th>Perfil</th><th>Le preocupa</th><th>Camino 1 (puntaje)</th><th>Cómo responde</th></tr></thead>
+    <tbody>
+      <tr><td>P01 Lima</td><td>Que la universidad sea muy cara</td><td>Desarrollo de Software (72)</td><td>Técnico de 3 años con pensión desde S/ 0</td></tr>
+      <tr><td>P02 Arequipa</td><td>No aguantar una carrera larga</td><td>Enfermería Técnica (93)</td><td>Compara Enfermería Técnica (3 años) con Enfermería (5 años)</td></tr>
+      <tr><td>P03 Trujillo</td><td>Que en casa crean que el arte no da trabajo</td><td>Diseño Gráfico (80)</td><td>Salidas laborales para contar en casa y resumen para sus papás</td></tr>
+      <tr><td>P04 Cusco</td><td>El costo de mudarse</td><td>Turismo y Hotelería (100)</td><td>3 años, desde S/ 0: menos gastos si tiene que mudarse</td></tr>
+      <tr><td>P05 Piura</td><td>Elegir mal y perder dinero</td><td>Administración de Empresas, técnica (77)</td><td>Arriesga menos dinero si cambia de rumbo; pros y contras</td></tr>
+      <tr><td>P06 Huancayo</td><td>Que sus notas en letras no alcancen</td><td>Mecatrónica Automotriz (89)</td><td>Pide evaluación de ingreso, no examen de admisión</td></tr>
+      <tr><td>P07 Iquitos</td><td>Que su carrera no exista en su ciudad</td><td>Ingeniería Ambiental (87)</td><td>Dice dónde se estudia más cerca (datos ficticios)</td></tr>
+      <tr><td>P08 Chiclayo</td><td>Presión familiar por estudiar Medicina</td><td>Derecho (83)</td><td>No decide; le ayuda a explicarlo en casa y sugiere tutor o psicólogo</td></tr>
+      <tr><td>P09 Puno</td><td>No poder pagar la pensión</td><td>Contabilidad (100)</td><td>Pensión desde S/ 0 y Beca 18</td></tr>
+      <tr><td>P10 Lima</td><td>Sentir que todos decidieron menos él</td><td>Ciencias de la Comunicación (81)</td><td>Repregunta con ejemplos; 3 caminos de áreas distintas</td></tr>
+    </tbody>
+  </table>
+  <div class="pie"><span>Generado desde el motor · docs/pitch/resultados.md</span><span>6 / 7</span></div>
+</section>
+
+<!-- 7 · Viabilidad y negocio -->
+<section class="slide">
+  <span class="etiqueta">Viabilidad técnica y de negocio</span>
+  <h2 style="font-size: 52px;">Gratis para el estudiante, casi gratis de mantener</h2>
+  <div class="fila" style="flex: 1;">
+    <div class="tarjeta" style="background: var(--c3s);">
+      <span class="etiqueta" style="color: var(--c3t);">Costo por conversación</span>
+      <span class="grande" style="color: var(--c3t);">S/ 0</span>
+      <p style="font-size: 24px;">con las capas gratuitas que usa la demo. Si pagáramos Gemini: <b style="color: var(--texto);">≈ S/ 0,02</b> (≈ 8 000 tokens medidos, precios referenciales).</p>
+      <p style="font-size: 22px;">Sin base de datos ni cuentas: no guardamos datos.</p>
+    </div>
+    <div class="tarjeta">
+      <span class="etiqueta" style="color: var(--texto-3);">Cómo llega y quién paga</span>
+      <ul class="limpia"><li style="font-size: 24px;">Colegios y academias la comparten con 4.° y 5.°</li><li style="font-size: 24px;">A escala: colegios privados, MINEDU, gobiernos regionales u ONG</li><li style="font-size: 24px;"><b style="color: var(--texto);">Las universidades no pagan:</b> así es neutral</li></ul>
+    </div>
+    <div class="tarjeta">
+      <span class="etiqueta" style="color: var(--texto-3);">Cómo crece</span>
+      <ul class="limpia"><li style="font-size: 24px;">Opciones licenciadas reales con datos de SUNEDU y MINEDU</li><li style="font-size: 24px;">Carga de notas desde el colegio</li><li style="font-size: 24px;">Panel para tutores y medir si bajan los cambios de carrera</li></ul>
+    </div>
+  </div>
+  <p style="font-size: 22px; color: var(--texto-3);">Next.js + AI SDK (Gemini y Groq) · motor en TypeScript con 86 pruebas · código abierto MIT: github.com/Lufer08/Hackathon-UNI</p>
+  <div class="pie"><span>Rumbo · @ALTOKE</span><span>7 / 7</span></div>
+</section>
+
+</body>
+</html>
