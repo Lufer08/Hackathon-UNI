@@ -24,5 +24,5 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: T-B-02 · hecho cuando: P08 recibe respuesta cuidadosa y P10 llega a 3 caminos sin presión
 - [x] T-B-11 · HU-23 · Plan B sin IA con `DEMO_OFFLINE=1` o sin proveedores: entrevista guiada y dudas por palabras clave (D-016) · f41da82
       dueño: B · depende de: T-B-04, T-B-08 · hecho cuando: con la API apagada P01 recorre todo el flujo
-- [ ] T-B-12 · HU-24 · Diagrama del agente para la slide (`docs/pitch/diagrama-agente.*`)
+- [x] T-B-12 · HU-24 · Diagrama del agente para la slide (`docs/pitch/diagrama-agente.*`)
       dueño: B · depende de: T-B-08 · hecho cuando: C lo tiene en las slides

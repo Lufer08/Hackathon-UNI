@@ -1,0 +1,12 @@
+%% Diagrama del agente de Rumbo (HU-24). Fuente editable; la imagen es docs/pitch/diagrama-agente.png.
+flowchart LR
+  E(["Estudiante"]) --> C
+  C["<b>1 · Te conozco</b><br/>Agente IA conversa 6 a 10 turnos<br/>y extrae el perfil (zod +<br/>etiquetas de la lista cerrada)"] --> M
+  M["<b>2 · Recomendar</b><br/>Motor sin IA: intereses 50 ·<br/>notas 25 · preferencias 15 ·<br/>preocupación 10"] --> X
+  X["<b>3 · Explicar</b><br/>3 caminos con puntaje;<br/>cada frase del porqué<br/>sale de un factor"] --> D
+  D["<b>4 · Dudas</b><br/>Agente IA responde solo con<br/>datos de la carrera; Referencial<br/>o No lo sé; resumen para papás"]
+  CSV[("CSV del reto<br/>40 carreras · 10 perfiles")] --> M
+  T["Herramientas: verCarrera · infoExtra ·<br/>opcionesCerca · infoBecas · resumenPapas"] --> D
+  CSV --> T
+  S["Salvaguardas: Gemini → Groq → plan B sin IA ·<br/>cuidado del menor · no guarda datos · neutral"] -.- C
+  S -.- D
