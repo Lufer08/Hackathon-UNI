@@ -9,3 +9,4 @@ export { Etiqueta, type TipoEtiqueta } from "./Etiqueta";
 export { Icono, type NombreIcono } from "./Icono";
 export { Logo, MarcaRumbo } from "./Logo";
 export { MOMENTOS, Progreso, type Paso } from "./Progreso";
+export { OpcionPerfil } from "./OpcionPerfil";
