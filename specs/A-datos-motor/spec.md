@@ -55,6 +55,12 @@ Prompts y llamadas al modelo (B), pantallas 01, 04, 05 (C) y 03, 07 (B), cualqui
   - P05 elegir_mal → el motor marca pros y contras. P06 notas → destaca AD en Educación para el Trabajo y técnicos sin examen.
   - P07 no_existe_en_ciudad → `opcionesCerca` dice dónde se estudia. P08 familia → no sube Medicina por la presión.
   - P09 costo → prioriza pensión desde 0 y Beca 18. P10 indecisión → resultado variado, sin forzar.
+- Reglas (`lib/motor/preocupacion.ts`, solo columnas del CSV):
+  - La preocupación solo suma en carreras con al menos un interés en común: ordena lo que le gusta, no lo reemplaza (por eso P08 no sube Medicina).
+  - costo: pensión desde S/ 0 · duracion: 3 años o menos · familia: muestra las salidas laborales "para contar en casa" · mudanza y elegir_mal: mitad por 3 años o menos y mitad por pensión desde S/ 0 · notas: sin examen de admisión = completo, evaluación de ingreso o prueba de aptitud = la mitad.
+  - no_existe_en_ciudad y la parte "en su ciudad" de mudanza: el CSV no tiene ciudades; las responde `opcionesCerca` (HU-12, datos ficticios). Sin puntos en el motor.
+  - indecision: sin puntos; `recomendar` elige el top 3 de áreas distintas.
+  - Pros y contras: `prosContras(recomendacion)` (función pura, usable en cliente) los arma con los datos del CSV y el desglose; la usa la pantalla 05 y responde a P05.
 - Prueba por perfil en `tests/motor.test.ts`.
 
 ### HU-12 · Opciones por ciudad (Should)

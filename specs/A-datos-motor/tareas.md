@@ -10,7 +10,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: A · depende de: T-A-02 · hecho cuando: P01 tiene C27 en su top 3 y puntaje = suma del desglose
 - [x] T-A-04 · HU-03 · Pruebas del motor con P01 y P02 (`tests/motor.test.ts`) · f9c14b3 (PR #4)
       dueño: A · depende de: T-A-03 · hecho cuando: `npm test` pasa en CI local
-- [ ] T-A-05 · HU-11 · Reglas de preocupación para los 8 tipos y prueba de los 10 perfiles
+- [~] T-A-05 · HU-11 · Reglas de preocupación para los 8 tipos y prueba de los 10 perfiles
       dueño: A · depende de: T-A-03 · hecho cuando: cada perfil cumple su fila de la tabla de la propuesta
 - [ ] T-A-06 · Herramientas `verCarrera`, `infoBecas`, `infoExtra`, `resumenPapas` · HU-12 `opcionesCerca`
       dueño: A · depende de: T-A-03, T-A-07 · hecho cuando: B puede importarlas desde `lib/motor` y un id inválido da `null`

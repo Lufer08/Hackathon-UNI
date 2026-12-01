@@ -100,7 +100,20 @@ export function puntuarTodas(perfil: Perfil, pesos: Pesos = PESOS_POR_DEFECTO): 
     );
 }
 
-/** Top n caminos para el perfil (3 por defecto). */
+/** Top n caminos para el perfil (3 por defecto). Con indecisión, cada camino es de un área distinta. */
 export function recomendar(perfil: Perfil, n = 3, pesos: Pesos = PESOS_POR_DEFECTO): Recomendacion[] {
-  return puntuarTodas(perfil, pesos).slice(0, n);
+  const todas = puntuarTodas(perfil, pesos);
+  if (!perfil.preocupaciones.includes("indecision")) return todas.slice(0, n);
+  const area = new Map(cargarCarreras().map((c) => [c.id, c.area]));
+  const elegidas: Recomendacion[] = [];
+  const areas = new Set<string>();
+  for (const r of todas) {
+    if (elegidas.length === n) break;
+    if (areas.has(area.get(r.carreraId)!)) continue;
+    areas.add(area.get(r.carreraId)!);
+    elegidas.push(r);
+  }
+  // Si hay menos áreas que caminos pedidos, completa con los siguientes por puntaje.
+  for (const r of todas) if (elegidas.length < n && !elegidas.includes(r)) elegidas.push(r);
+  return elegidas;
 }
