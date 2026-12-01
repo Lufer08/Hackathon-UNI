@@ -1,0 +1,28 @@
+# Tareas · Frente B · Stiv Celio
+
+Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloqueada (motivo). PR revisado por **C**.
+
+- [ ] T-B-01 · Cliente del modelo con respaldo Gemini → Groq y detección de 429 (`lib/agente/modelo.ts`)
+      dueño: B · depende de: claves en `.env.local` · hecho cuando: una llamada de prueba responde con cada proveedor
+- [ ] T-B-02 · HU-04 · Prompt de conversación del Momento 1 (`prompts/conversacion.md`)
+      dueño: B · depende de: T-B-01 · hecho cuando: la charla de 6 a 10 turnos cierra sola con P01
+- [ ] T-B-03 · HU-05 · Extracción del `Perfil` con zod y etiquetas cerradas (`lib/agente/extraer.ts`)
+      dueño: B · depende de: T-B-01 (mock de etiquetas hasta T-A-01) · hecho cuando: ninguna etiqueta inventada en la prueba
+- [ ] T-B-04 · `POST /api/chat` con `ChatResponse` completo (respuesta, opciones, entendido, avance, perfil)
+      dueño: B · depende de: T-B-02, T-B-03 · hecho cuando: la ruta responde en local y en la vista previa de Vercel
+- [ ] T-B-05 · `POST /api/recomendar` y `GET /api/perfiles` (llaman al motor; mock hasta T-A-03)
+      dueño: B · depende de: — · hecho cuando: con P01 devuelve el mismo top 3 que el motor
+- [ ] T-B-06 · HU-06 · Explicación de cada camino desde el desglose (`lib/agente/explicar.ts`)
+      dueño: B · depende de: T-B-01 · hecho cuando: cada frase cita un factor y no hay carreras fuera del CSV
+- [ ] T-B-07 · Pantalla 03 Te conozco (`/conversacion`): chat, chips, "Entendí →", panel lateral, cierre a `/caminos`
+      dueño: B · depende de: T-B-04 · hecho cuando: se ve como el Figma en 1440 y 390 y P01 llega a sus caminos
+- [ ] T-B-08 · HU-13 + HU-14 · `POST /api/dudas` con etiquetas "referencial"/"no-lo-se" y resumen para papás a pedido
+      dueño: B · depende de: T-B-01, T-A-06 (mock hasta entonces) · hecho cuando: "¿cómo se lo explico a mis papás?" da duración, costo, trabajo y Beca 18
+- [ ] T-B-09 · Pantalla 07 Dudas (`/caminos/[id]/dudas`): camino elegido, sugerencias, chat, pastillas de datos
+      dueño: B · depende de: T-B-08 · hecho cuando: se ve como el Figma en 1440 y 390 con P01 (C27)
+- [ ] T-B-10 · HU-15 + HU-16 · Cuidado del menor (P08) y repreguntas para el indeciso (P10), con tarjeta de cuidado
+      dueño: B · depende de: T-B-02 · hecho cuando: P08 recibe respuesta cuidadosa y P10 llega a 3 caminos sin presión
+- [ ] T-B-11 · HU-23 · Plan B: respuestas guardadas en `mocks/respuestas/` y `DEMO_OFFLINE=1`
+      dueño: B · depende de: T-B-04, T-B-08 · hecho cuando: con la API apagada P01 recorre todo el flujo
+- [ ] T-B-12 · HU-24 · Diagrama del agente para la slide (`docs/pitch/diagrama-agente.*`)
+      dueño: B · depende de: T-B-08 · hecho cuando: C lo tiene en las slides
