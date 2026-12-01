@@ -51,3 +51,15 @@ Solo escribe aquí la computadora A. Entradas nuevas al final, con el formato de
 - Bloqueos / necesito de otro frente: ninguno. B sigue pendiente de validar el mapeo de intereses (D-011).
 - Pruebas: `npm test` ✔ (42) · typecheck ✔ · lint ✔ · build ✔ · los 10 perfiles ✔
 - Llamadas a Figma usadas: 0
+
+## 2026-11-30 23:35 · Computadora A · sesión 4 (modo autónomo, bloque 2)
+- Objetivo: bloque 2 (`a-bloque-2-datos`): T-A-07 y T-A-06.
+- Hecho: `scripts/generar-muestra.mjs` genera `data/muestra/` desde el CSV (info-carreras 40, universidades 160 = 4 por carrera, estudiantes 42, opciones-ciudad 9), `lib/motor/muestra.ts` (JSON importado, sin fs), `lib/motor/herramientas.ts`, `lib/motor/fechas.ts` y pruebas `tests/muestra.test.ts` y `tests/herramientas.test.ts` · commits 5e1e627, 9fb830b.
+- Criterios de los datos ficticios: nombres "Universidad/Instituto Pública/Privada + letra", donde la letra es la ciudad (A Lima, B Arequipa, C Trujillo, D Cusco, E Piura, F Huancayo, G Iquitos, H Chiclayo, I Puno). Públicas solo si el CSV dice pensión desde S/ 0; pensiones de privadas en tramos dentro del rango del CSV. Sueldos, fechas, becas internas y descuentos inventados y marcados. Sedes fijas: C40 en Cusco (P04), C09 sin Iquitos (P07 ve Lima y la nota de mudarse), C17 y C37 en Puno (P09). Fechas ISO; en carreras sin examen `proximoExamen` es el próximo proceso de admisión. `mallaUrl` es `#malla-ficticia` (en la pantalla 06 se mostrará como malla ficticia, sin enlace real).
+- Decisiones: ninguna nueva. No se tocó `lib/contratos.ts`: los tipos nuevos (`OpcionesCerca`, `ResumenPapas`, `InfoBecas`, `CiudadMuestra`) viven en `lib/motor`.
+- Aviso para B: `resumenPapas(carreraId, perfil)` devuelve `puntos` y `datosClave` (listo para `DudasResponse.datosClave`); `opcionesCerca(ciudad, id).resumen` es una frase lista para el chat. Todas dan `null` con un id inválido.
+- Aviso para C: `infoExtra`, `fechaLarga` y `opcionesComparadas` se pueden importar en cliente desde `lib/motor/muestra` y `lib/motor/fechas` (no desde `lib/motor`).
+- Siguiente paso exacto: después del merge, rama `a-bloque-3-pantallas` desde `main`: T-A-08 (`/comparar?carrera=`, `components/comparar/`) y T-A-09 (`/estudiantes`, `components/estudiantes/`).
+- Bloqueos / necesito de otro frente: ninguno. B sigue pendiente de validar el mapeo de intereses (D-011).
+- Pruebas: `npm test` ✔ (60) · typecheck ✔ · lint ✔ · build ✔
+- Llamadas a Figma usadas: 0
