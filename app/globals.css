@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+/*
+  Tokens del Figma "Rumbo · Orientador vocacional con IA (Web)".
+  Página 🎨 Sistema de diseño → Fundamentos. No inventar colores ni tamaños fuera de esta lista.
+  Uso: bg-fondo-superficie, text-texto-2, border-borde-sutil, bg-camino-2-suave, rounded-xl, shadow-flotante…
+*/
+@theme {
+  /* Fondos */
+  --color-fondo-base: #ffffff;
+  --color-fondo-superficie: #f5f6fa;
+  --color-fondo-tinta: #12142b;
+  --color-primario: #3b3fe4;
+  --color-primario-suave: #ecedfe;
+  --color-sol: #ffc93c;
+  --color-sol-suave: #fff4d6;
+  --color-apoyo-suave: #f1ecff;
+
+  /* Bordes */
+  --color-borde-sutil: #e3e5ef;
+  --color-borde-fuerte: #c9ccdb;
+  --color-borde-foco: #3b3fe4;
+
+  /* Texto */
+  --color-texto: #12142b;
+  --color-texto-2: #4a4f6a;
+  --color-texto-3: #646985;
+  --color-texto-sol: #7a5600;
+  --color-texto-apoyo: #5b3cc4;
+  --color-texto-sobre-oscuro: #ffffff;
+
+  /* Caminos: siempre con su número, nunca el color solo */
+  --color-camino-1: #3b3fe4;
+  --color-camino-1-suave: #ecedfe;
+  --color-camino-1-texto: #3b3fe4;
+  --color-camino-2: #ff7a3d;
+  --color-camino-2-suave: #ffede3;
+  --color-camino-2-texto: #b84a12;
+  --color-camino-3: #12b886;
+  --color-camino-3-suave: #e3f7ef;
+  --color-camino-3-texto: #0b7a5a;
+
+  /* Radios (múltiplos del Figma) */
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+
+  /* Sombra de tarjetas flotantes */
+  --shadow-flotante: 0 16px 40px -8px rgb(18 20 43 / 0.1);
+}
+
+/* Fuentes cargadas con next/font en app/layout.tsx */
+@theme inline {
+  --font-titulo: var(--font-lexend), system-ui, sans-serif;
+  --font-sans: var(--font-figtree), system-ui, sans-serif;
+  --font-mono: var(--font-dm-mono), ui-monospace, monospace;
+}
+
+/* Estilos de texto del Figma */
+@utility texto-display {
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  font-size: 60px;
+  line-height: 66px;
+  letter-spacing: -0.025em;
+}
+@utility texto-h1 {
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.02em;
+}
+@utility texto-h2 {
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 38px;
+  letter-spacing: -0.015em;
+}
+@utility texto-h3 {
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 30px;
+  letter-spacing: -0.01em;
+}
+@utility texto-h4 {
+  font-family: var(--font-titulo);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: -0.005em;
+}
+@utility texto-dato {
+  font-family: var(--font-titulo);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 40px;
+  letter-spacing: -0.02em;
+}
+@utility texto-l {
+  font-size: 19px;
+  line-height: 30px;
+}
+@utility texto-m {
+  font-size: 16px;
+  line-height: 24px;
+}
+@utility texto-s {
+  font-size: 14px;
+  line-height: 20px;
+}
+@utility texto-etiqueta {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+@utility texto-pie {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+body {
+  background: var(--color-fondo-base);
+  color: var(--color-texto);
+  font-family: var(--font-sans);
+}

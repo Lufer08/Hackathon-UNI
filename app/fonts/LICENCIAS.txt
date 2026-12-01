@@ -1,0 +1,5 @@
+Fuentes con licencia SIL Open Font License 1.1 (redistribución permitida):
+- Lexend: Copyright 2019 The Lexend Project Authors (https://github.com/googlefonts/lexend)
+- Figtree: Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+- DM Mono: Copyright 2020 The DM Mono Project Authors (https://github.com/googlefonts/dm-mono)
+Texto completo de la licencia: https://openfontlicense.org

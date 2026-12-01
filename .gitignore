@@ -21,3 +21,10 @@ coverage/
 .DS_Store
 Thumbs.db
 *.log
+
+# TypeScript y otros
+*.tsbuildinfo
+*.pem
+.pnp
+.pnp.*
+next-env.d.ts
