@@ -86,3 +86,17 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Bloqueos: Vercel sin link; frases reales (humano).
 - Pruebas: sin cambios de código en este turno (86 pruebas siguen en verde).
 - Llamadas a Figma usadas: 0
+
+## 2026-12-01 17:26 · Luis Fernando Reyes · turno 5 · pasos Q5 (HU-19 en el link) y Q9
+- Objetivo: anotar el link de Vercel (T-C-01), HU-19 contra el link y la corrección del Figma en el hero.
+- Hecho (todo en `main`, 88 pruebas, 4 verificaciones en verde):
+  - Hero de Inicio sin la etiqueta "Para 4.° y 5.° de secundaria" (D-017) (aacfdda).
+  - HU-19 en https://hackathon-uni.vercel.app: 10/10 perfiles con `/api/perfiles` → `/api/recomendar` (top 3 igual a `resultados.md`, ids del CSV) → `/caminos/[id]` → `/api/dudas` (duda, "No lo sé" y resumen para papás con Beca 18). Las 8 pantallas responden 200. Charla de P01 con Gemini en 4 turnos (≈1,5 s cada uno) y P08 con la respuesta de cuidado.
+  - Dudas: en P07 el modelo dio una fecha de la muestra sin decir que era ficticia. El servidor ahora agrega el aviso si falta (`conAvisoFicticio` en `lib/agente/dudas.ts`, con prueba) (8a1ca0d, 6a34fd8).
+  - T-C-01 [x]: link en README, ESTADO y tareas; Q5 y HU-19 marcados como hechos.
+  - Slide 4 con el link, captura `docs/pitch/capturas/inicio.png` rehecha desde el link y `slides.pdf` regenerado (7 páginas).
+- Siguiente paso exacto: Q9 humano: frases reales en `docs/pitch/frases.md` y en la slide 2, regenerar el PDF, revisarlo entre los 3 y grabar el video en el link con `docs/pitch/guion-video.md`. Probar el link en un celular real.
+- Bloqueos: ninguno técnico. Faltan frases reales y video (personas).
+- Notas: la captura de 390 px con Chrome headless en Windows sale recortada por el ancho mínimo de la ventana; para revisar el celular, usar un teléfono o DevTools.
+- Pruebas: `npm test` ✔ (88) · typecheck ✔ · lint ✔ · build ✔ · HU-19 10/10 en el link ✔
+- Llamadas a Figma usadas: 0
