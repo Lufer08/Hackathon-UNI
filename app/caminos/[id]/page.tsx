@@ -8,7 +8,7 @@ import {
 import { duracion, rangoPension, rangoSueldo } from "@/components/caminos/formato";
 import { BotonEnlace, EncabezadoApp, Etiqueta, Icono, type NombreIcono } from "@/components/ui";
 import { cargarCarreras, fechaLarga, infoBecas, infoExtra, verCarrera } from "@/lib/motor";
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
 
 // Figma 05 · Detalle del camino (HU-18). Lo fijo (CSV y datos ficticios) se prerenderiza para las 40 carreras;
 // lo que depende del perfil (puntaje, porqué, pros y contras) lo leen componentes cliente de sessionStorage.
@@ -50,17 +50,25 @@ function NoEncontrado() {
   );
 }
 
-export default async function Detalle({ params }: { params: Promise<{ id: string }> }) {
+export default function Detalle({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <div className="flex flex-1 flex-col bg-fondo-superficie">
+      <EncabezadoApp seccion="caminos" paso={3} />
+      <Suspense fallback={<p className="px-4 py-10 texto-m text-texto-3 md:px-12">Cargando el camino…</p>}>
+        <ContenidoDetalle params={params} />
+      </Suspense>
+    </div>
+  );
+}
+
+async function ContenidoDetalle({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const carrera = verCarrera(id);
   if (!carrera) {
     return (
-      <div className="flex flex-1 flex-col bg-fondo-superficie">
-        <EncabezadoApp seccion="caminos" paso={3} />
-        <main className="w-full px-4 py-10 md:px-12">
-          <NoEncontrado />
-        </main>
-      </div>
+      <main className="w-full px-4 py-10 md:px-12">
+        <NoEncontrado />
+      </main>
     );
   }
 
@@ -80,8 +88,6 @@ export default async function Detalle({ params }: { params: Promise<{ id: string
   const beneficios = otros.some((b) => b.startsWith("Beca 18")) ? otros : [beca.nombre, ...otros];
 
   return (
-    <div className="flex flex-1 flex-col bg-fondo-superficie">
-      <EncabezadoApp seccion="caminos" paso={3} />
       <main className="mx-auto flex w-full max-w-[1200px] flex-col gap-6 px-4 py-6 md:px-12 md:py-8">
         <VolverACaminos />
 
@@ -228,6 +234,5 @@ export default async function Detalle({ params }: { params: Promise<{ id: string
           </aside>
         </div>
       </main>
-    </div>
   );
 }

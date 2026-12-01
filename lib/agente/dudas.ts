@@ -6,23 +6,12 @@ import type { Carrera, DudasRequest, DudasResponse, MensajeChat, Perfil } from "
 import { infoBecas, infoExtra, opcionesCerca, resumenPapas, verCarrera } from "../motor";
 import { PROMPT_DUDAS } from "../../prompts/dudas";
 import { conRespaldo, SinModeloError } from "./modelo";
+import { esPedidoPapas, hayAngustia, sinTildes } from "./pedidos";
+
+export { esPedidoPapas, hayAngustia };
 
 const miles = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
 const soles = (n: number) => `S/ ${miles(n)}`;
-const sinTildes = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-
-/** "¿Cómo se lo explico a mis papás?" y variantes: mención de la familia + verbo de contar/explicar. */
-export function esPedidoPapas(pregunta: string): boolean {
-  const t = sinTildes(pregunta);
-  return /\b(papas?|mamas?|padres?|familia|apoderad[oa]s?|en casa)\b/.test(t) && /(explic|cont|dig|deci|resum|convenc|entiend|muestr|ensen)/.test(t);
-}
-
-/** Señales de angustia o presión (HU-15): el chat responde con cuidado y sugiere tutor o psicólogo. */
-export function hayAngustia(pregunta: string): boolean {
-  return /(presion|me obligan|obligad|ansie|angusti|miedo|triste|llor|no puedo mas|decepcion|estres|me da panico|no se que hacer)/.test(
-    sinTildes(pregunta),
-  );
-}
 
 /** Datos que el modelo puede usar: la carrera del CSV, la muestra ficticia y Beca 18. */
 export function datosDeLaCarrera(carrera: Carrera, perfil: Perfil) {

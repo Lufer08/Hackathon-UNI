@@ -18,7 +18,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: T-B-04 · hecho cuando: se ve como el Figma en 1440 y 390 y P01 llega a sus caminos
 - [x] T-B-08 · HU-13 + HU-14 · `POST /api/dudas` con etiquetas "referencial"/"no-lo-se" y resumen para papás a pedido
       dueño: B · depende de: T-B-01, T-A-06 (mock hasta entonces) · hecho cuando: "¿cómo se lo explico a mis papás?" da duración, costo, trabajo y Beca 18
-- [ ] T-B-09 · Pantalla 07 Dudas (`/caminos/[id]/dudas`): camino elegido, sugerencias, chat, pastillas de datos
+- [x] T-B-09 · Pantalla 07 Dudas (`/caminos/[id]/dudas`): camino elegido, sugerencias, chat, pastillas de datos
       dueño: B · depende de: T-B-08 · hecho cuando: se ve como el Figma en 1440 y 390 con P01 (C27)
 - [ ] T-B-10 · HU-15 + HU-16 · Cuidado del menor (P08) y repreguntas para el indeciso (P10), con tarjeta de cuidado
       dueño: B · depende de: T-B-02 · hecho cuando: P08 recibe respuesta cuidadosa y P10 llega a 3 caminos sin presión
