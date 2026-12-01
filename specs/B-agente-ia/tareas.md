@@ -6,7 +6,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: claves en `.env.local` · hecho cuando: una llamada de prueba responde con cada proveedor
 - [x] T-B-02 · HU-04 · Prompt de conversación del Momento 1 (`prompts/conversacion.md`)
       dueño: B · depende de: T-B-01 · hecho cuando: la charla de 6 a 10 turnos cierra sola con P01
-- [ ] T-B-03 · HU-05 · Extracción del `Perfil` con zod y etiquetas cerradas (`lib/agente/extraer.ts`)
+- [x] T-B-03 · HU-05 · Extracción del `Perfil` con zod y etiquetas cerradas (`lib/agente/extraer.ts`)
       dueño: B · depende de: T-B-01 (mock de etiquetas hasta T-A-01) · hecho cuando: ninguna etiqueta inventada en la prueba
 - [ ] T-B-04 · `POST /api/chat` con `ChatResponse` completo (respuesta, opciones, entendido, avance, perfil)
       dueño: B · depende de: T-B-02, T-B-03 · hecho cuando: la ruta responde en local y en la vista previa de Vercel
