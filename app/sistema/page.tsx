@@ -1,5 +1,11 @@
 import { Boton, Burbuja, Chip, EncabezadoApp, Etiqueta, Icono, Progreso } from "@/components/ui";
+import { TarjetaCamino } from "@/components/caminos/TarjetaCamino";
+import type { Recomendacion } from "@/lib/contratos";
+import { infoExtra } from "@/lib/motor/muestra";
+import recomendacionesP01 from "@/mocks/recomendaciones-P01.json";
 import { DemoCampoMensaje } from "./DemoCampoMensaje";
+
+const RECOMENDACIONES = recomendacionesP01 as Recomendacion[];
 
 // Vitrina de los componentes base (Figma · 🎨 Sistema de diseño). Sirve para revisar que el código coincide con el Figma.
 // Dueño: frente C. No es parte del flujo de la demo.
@@ -51,6 +57,20 @@ export default function Sistema() {
             <Burbuja autor="rumbo">¡Hola! No hay respuestas correctas. ¿Qué haces en tu tiempo libre que se te pasan las horas?</Burbuja>
             <Burbuja autor="estudiante">Me paso horas en la compu.</Burbuja>
             <DemoCampoMensaje />
+          </div>
+        </section>
+
+        <section className="flex flex-col gap-4">
+          <h2 className="texto-h4">Tarjetas de camino (mock de P01)</h2>
+          <div className="grid gap-5 lg:grid-cols-3">
+            {RECOMENDACIONES.slice(0, 3).map((r, i) => (
+              <TarjetaCamino
+                key={r.carreraId}
+                numero={(i + 1) as 1 | 2 | 3}
+                recomendacion={r}
+                sueldoRef={infoExtra(r.carreraId)?.sueldoRef}
+              />
+            ))}
           </div>
         </section>
 

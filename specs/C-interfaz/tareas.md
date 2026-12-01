@@ -6,7 +6,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: Fase 0 · hecho: 6d67f65
 - [ ] T-C-01 · HU-09 · Conectar Vercel, variables de entorno y link público
       dueño: C (o A si C no llega) · depende de: merge de la Fase 0 · hecho cuando: `main` se despliega solo y abre en celular
-- [ ] T-C-02 · HU-07 · Revisar `components/ui` contra el Figma y crear `TarjetaCamino` (variantes 1, 2, 3)
+- [x] T-C-02 · HU-07 · Revisar `components/ui` contra el Figma y crear `TarjetaCamino` (variantes 1, 2, 3)
       dueño: C · depende de: — · hecho cuando: `/sistema` muestra la tarjeta igual al Figma con datos de `mocks/recomendaciones-P01.json`
 - [ ] T-C-03 · Pantalla 01 Inicio (navbar, hero con foto, sellos, cómo funciona, por qué confiar, llamado, pie con Beca 18)
       dueño: C · depende de: T-C-02 · hecho cuando: se ve como el Figma en 1440 y 390

@@ -10,7 +10,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: T-B-01 (mock de etiquetas hasta T-A-01) · hecho cuando: ninguna etiqueta inventada en la prueba
 - [ ] T-B-04 · `POST /api/chat` con `ChatResponse` completo (respuesta, opciones, entendido, avance, perfil)
       dueño: B · depende de: T-B-02, T-B-03 · hecho cuando: la ruta responde en local y en la vista previa de Vercel
-- [x] T-B-05 · `POST /api/recomendar` y `GET /api/perfiles` (llaman al motor; mock hasta T-A-03)
+- [x] T-B-05 · `POST /api/recomendar` y `GET /api/perfiles` (llaman al motor) · d179c53
       dueño: B · depende de: — · hecho cuando: con P01 devuelve el mismo top 3 que el motor
 - [ ] T-B-06 · HU-06 · Explicación de cada camino desde el desglose (`lib/agente/explicar.ts`)
       dueño: B · depende de: T-B-01 · hecho cuando: cada frase cita un factor y no hay carreras fuera del CSV
