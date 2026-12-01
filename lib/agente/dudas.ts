@@ -124,6 +124,16 @@ export function respuestaSinModelo(carrera: Carrera, pregunta: string, perfil: P
   };
 }
 
+const AVISO_FICTICIO = "Ojo: esas fechas y sueldos son datos ficticios de la demo; confírmalos con la institución.";
+
+/** Salvaguarda sin modelo: si la respuesta da fechas o sueldos y no dice que son ficticios, lo agrega (regla 12, D-005). */
+export function conAvisoFicticio(r: DudasResponse): DudasResponse {
+  const t = sinTildes(r.respuesta);
+  const daFechaOSueldo = /\b20\d\d\b|enero|febrero|marzo|abril|mayo|junio|julio|agosto|setiembre|septiembre|octubre|noviembre|diciembre|sueldo|salario/.test(t);
+  if (!daFechaOSueldo || /ficti/.test(t)) return r;
+  return { ...r, respuesta: `${r.respuesta} ${AVISO_FICTICIO}`, etiqueta: r.etiqueta ?? "referencial" };
+}
+
 const esquema = z.object({
   respuesta: z.string().min(1),
   etiqueta: z.enum(["referencial", "no-lo-se", "ninguna"]),
@@ -158,9 +168,11 @@ export async function responderDuda({ carreraId, pregunta, perfil, historial = [
     );
     const { respuesta, etiqueta, datosClave } = resultado.output;
     return {
-      respuesta,
-      etiqueta: etiqueta === "ninguna" ? undefined : etiqueta,
-      datosClave: datosClave.length ? datosClave : undefined,
+      ...conAvisoFicticio({
+        respuesta,
+        etiqueta: etiqueta === "ninguna" ? undefined : etiqueta,
+        datosClave: datosClave.length ? datosClave : undefined,
+      }),
       fuente: proveedor as "gemini" | "groq",
     };
   } catch (error) {

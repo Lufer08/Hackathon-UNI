@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { POST as dudas } from "../app/api/dudas/route";
-import { esPedidoPapas, hayAngustia, respuestaSinModelo } from "../lib/agente/dudas";
+import { conAvisoFicticio, esPedidoPapas, hayAngustia, respuestaSinModelo } from "../lib/agente/dudas";
 import type { DudasResponse } from "../lib/contratos";
 import { perfilEjemplo, verCarrera } from "../lib/motor";
 
@@ -18,6 +18,20 @@ describe("detección de pedidos", () => {
   it("detecta angustia o presión", () => {
     expect(hayAngustia("mis papás me obligan a estudiar Medicina")).toBe(true);
     expect(hayAngustia("¿cuánto dura?")).toBe(false);
+  });
+});
+
+describe("aviso de datos ficticios", () => {
+  it("agrega el aviso si el modelo da una fecha o un sueldo sin decir que es ficticio", () => {
+    const r = conAvisoFicticio({ respuesta: "El examen de admisión está programado para el 07 de diciembre de 2026." });
+    expect(r.respuesta).toMatch(/ficticios de la demo/);
+    expect(r.etiqueta).toBe("referencial");
+  });
+  it("no toca respuestas que ya lo dicen o que no dan fechas ni sueldos", () => {
+    const ya = { respuesta: "El próximo examen es el 2027-02-08 (fecha ficticia de la demo).", etiqueta: "referencial" as const };
+    expect(conAvisoFicticio(ya)).toEqual(ya);
+    const sin = { respuesta: "Dura 3 años." };
+    expect(conAvisoFicticio(sin)).toEqual(sin);
   });
 });
 
