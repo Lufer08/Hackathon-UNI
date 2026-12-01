@@ -14,7 +14,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: — · hecho cuando: con P01 devuelve el mismo top 3 que el motor
 - [x] T-B-06 · HU-06 · Explicación de cada camino desde el desglose (`lib/agente/explicar.ts`)
       dueño: B · depende de: T-B-01 · hecho cuando: cada frase cita un factor y no hay carreras fuera del CSV
-- [ ] T-B-07 · Pantalla 03 Te conozco (`/conversacion`): chat, chips, "Entendí →", panel lateral, cierre a `/caminos`
+- [x] T-B-07 · Pantalla 03 Te conozco (`/conversacion`): chat, chips, "Entendí →", panel lateral, cierre a `/caminos`
       dueño: B · depende de: T-B-04 · hecho cuando: se ve como el Figma en 1440 y 390 y P01 llega a sus caminos
 - [x] T-B-08 · HU-13 + HU-14 · `POST /api/dudas` con etiquetas "referencial"/"no-lo-se" y resumen para papás a pedido · fcd9d4f
       dueño: B · depende de: T-B-01, T-A-06 (mock hasta entonces) · hecho cuando: "¿cómo se lo explico a mis papás?" da duración, costo, trabajo y Beca 18

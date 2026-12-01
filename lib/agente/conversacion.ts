@@ -7,16 +7,12 @@ import { promptConversacion } from "../../prompts/conversacion";
 import { aPerfil, avance, esquemaTurno, limpiar } from "./extraer";
 import { conRespaldo, SinModeloError } from "./modelo";
 import { hayAngustia } from "./pedidos";
+import { SALUDO } from "./saludo";
 
 /** Tope de mensajes del estudiante: al llegar, se cierra con lo que haya (plan de B). */
 export const TOPE_TURNOS = 10;
 
-export const SALUDO: ChatResponse = {
-  respuesta:
-    "¡Hola! Soy Rumbo. Vamos a conversar un rato para conocerte y mostrarte 3 caminos que podrían ir contigo. No hay respuestas correctas y no guardo tus datos. Para empezar: ¿qué haces en tu tiempo libre que se te pasan las horas?",
-  opciones: ["Videojuegos o tecnología", "Dibujar o diseñar", "Ayudar a otras personas", "Hacer deporte", "No sé todavía"],
-  avance: { intereses: false, fortalezas: false, preferencias: false, preocupacion: false },
-};
+export { SALUDO };
 
 /** Si el modelo cierra antes de tiempo, se pregunta lo que falta (nunca se rellena). */
 const FALTA: { parte: "intereses" | "ciudad" | "fortalezas" | "preferencias" | "preocupacion"; pregunta: string; opciones: string[] }[] = [
