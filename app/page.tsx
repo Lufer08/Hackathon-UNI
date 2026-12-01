@@ -1,7 +1,7 @@
 import { MenuPerfiles, type ResumenPerfil } from "@/components/inicio/MenuPerfiles";
 import { NavbarInicio } from "@/components/inicio/NavbarInicio";
 import { BotonEnlace, Icono, MarcaRumbo, MOMENTOS, type NombreIcono } from "@/components/ui";
-import { cargarCarreras, perfilesEjemplo } from "@/lib/motor";
+import { cargarCarreras, infoBecas, perfilesEjemplo } from "@/lib/motor";
 import Image from "next/image";
 import hero from "@/public/hero-estudiante.jpg";
 
@@ -166,7 +166,7 @@ export default function Inicio() {
               Revisa los requisitos en su web oficial.
             </p>
             <a
-              href="https://www.pronabec.gob.pe/"
+              href={infoBecas().enlace}
               target="_blank"
               rel="noopener noreferrer"
               className="flex w-fit items-center gap-1.5 texto-s font-semibold text-primario hover:underline"

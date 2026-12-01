@@ -14,7 +14,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: C · depende de: T-C-03, T-B-05 (mock hasta entonces) · hecho cuando: P01 llega a sus 3 caminos en un clic
 - [x] T-C-05 · HU-17 · Pantalla 04 Tus 3 caminos (Así te entendí, 3 tarjetas, nota de pesos)
       dueño: C · depende de: T-C-02 · hecho cuando: P01 y P04 se ven bien en celular sin scroll horizontal
-- [ ] T-C-06 · HU-18 · Pantalla 05 Detalle (ficha, sueldo ref., cuándo postular, porqué contraído, pros y contras, lateral)
+- [x] T-C-06 · HU-18 · Pantalla 05 Detalle (ficha, sueldo ref., cuándo postular, porqué contraído, pros y contras, lateral)
       dueño: C · depende de: T-C-05, T-A-06 (mock hasta entonces) · hecho cuando: `/caminos/C27` se ve como el Figma y un id inválido muestra el aviso
 - [ ] T-C-07 · Responsive fino de 01, 04 y 05 según "📱 Web · Móvil"
       dueño: C · depende de: T-C-03, T-C-05, T-C-06 · hecho cuando: revisado en un celular real
