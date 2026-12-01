@@ -100,3 +100,12 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Notas: la captura de 390 px con Chrome headless en Windows sale recortada por el ancho mínimo de la ventana; para revisar el celular, usar un teléfono o DevTools.
 - Pruebas: `npm test` ✔ (88) · typecheck ✔ · lint ✔ · build ✔ · HU-19 10/10 en el link ✔
 - Llamadas a Figma usadas: 0
+
+## 2026-12-01 22:37 · Luis Fernando Reyes · turno 6 · paso Q9 (ajuste pedido por el PO)
+- Objetivo: registro adaptable del agente (D-018).
+- Hecho: `prompts/registro.ts` con `REGLA_REGISTRO`, incluida en `prompts/conversacion.ts` y `prompts/dudas.ts`. Si el estudiante escribe formal, Rumbo responde sobrio (sin exclamaciones, frases coloquiales ni emojis); si escribe relajado, sigue cercano. Mismos datos y mismas reglas de cuidado. Criterio en HU-04 y HU-13 (`specs/B-agente-ia/spec.md`) y prueba `tests/registro.test.ts` (e931ac2).
+- Prueba en el link (Gemini): chat formal "Entendido. Ahora dime…" (0 exclamaciones) y relajado "Buenazo…"; P01 (C27) y P08 (C21) en dudas: formal sin exclamaciones, relajado cercano, mismos datos y etiqueta "referencial"; resumen para papás igual; P08 con angustia valida, dice que la decisión es suya y sugiere tutor y psicólogo.
+- Siguiente paso exacto: Q9 humano (frases reales, revisar slides, video en el link, celular real) y hacer público el repo antes de entregar.
+- Bloqueos: ninguno técnico.
+- Pruebas: `npm test` ✔ (91) · typecheck ✔ · lint ✔ · build ✔ · P01 ✔ · P08 ✔ en el link
+- Llamadas a Figma usadas: 0
