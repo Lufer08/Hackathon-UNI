@@ -20,7 +20,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: A · depende de: T-A-07 · hecho cuando: se ve como el Figma en 1440 y 390 con P01 (C27) y P02 (C12)
 - [x] T-A-09 · HU-30 · Pantalla 08 Habla con un estudiante funcional (lista, agenda simulada, confirmación) · e6d3b80
       dueño: A · depende de: T-A-07 · hecho cuando: la cita queda solo en `sessionStorage` y no hay llamadas a servidor
-- [ ] T-A-10 · HU-20 · Generar desde el motor `docs/pitch/resultados.md` con los 10 perfiles
+- [x] T-A-10 · HU-20 · Generar desde el motor `docs/pitch/resultados.md` con los 10 perfiles
       dueño: A · depende de: T-A-05 · hecho cuando: la tabla está lista para la slide
 - [ ] T-A-11 · HU-21 + HU-22 · Costo por conversación y README final
       dueño: A · depende de: T-B-01 (tokens por turno) · hecho cuando: alguien de fuera lo corre siguiendo el README
