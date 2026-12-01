@@ -4,7 +4,7 @@ Rumbo ayuda a estudiantes de 4.° y 5.° de secundaria a elegir qué estudiar. *
 
 Proyecto del equipo **@ALTOKE** para el hackathon, track Manantial (IA y Educación).
 
-- **Demo:** _link de Vercel pendiente_
+- **Demo:** https://hackathon-uni.vercel.app
 - **Diseño:** [Figma](https://www.figma.com/design/E314wzK5jSbGiPDoIcJpqU)
 - **Resultados de los 10 perfiles:** [docs/pitch/resultados.md](docs/pitch/resultados.md) · **Costo por conversación:** [docs/pitch/costo.md](docs/pitch/costo.md)
 

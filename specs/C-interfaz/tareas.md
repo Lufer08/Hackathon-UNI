@@ -4,7 +4,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
 
 - [x] T-C-00 · HU-07 (base) · Tokens, fuentes y componentes base del Figma + vitrina `/sistema` (hecho en la Fase 0)
       dueño: Fase 0 · hecho: 6d67f65
-- [ ] T-C-01 · HU-09 · Conectar Vercel, variables de entorno y link público
+- [x] T-C-01 · HU-09 · Conectar Vercel, variables de entorno y link público · https://hackathon-uni.vercel.app (conectado a mano por el equipo; Gemini responde en producción)
       dueño: C (o A si C no llega) · depende de: merge de la Fase 0 · hecho cuando: `main` se despliega solo y abre en celular
 - [x] T-C-02 · HU-07 · Revisar `components/ui` contra el Figma y crear `TarjetaCamino` (variantes 1, 2, 3) · e4e74a0
       dueño: C · depende de: — · hecho cuando: `/sistema` muestra la tarjeta igual al Figma con datos de `mocks/recomendaciones-P01.json`
@@ -22,7 +22,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: C (todos entrevistan) · depende de: — · hecho cuando: frases textuales con contexto y sin datos personales
 - [~] T-C-09 · HU-25 · Slides en PDF (máx. 7 páginas) (borrador en docs/pitch/slides.pdf; faltan frases reales y revisión de los 3)
       dueño: C · depende de: T-A-10, T-B-12, T-C-08 · hecho cuando: revisadas por los 3
-- [~] T-C-10 · HU-26 · Video de máximo 1 minuto con P01 de principio a fin (guion en docs/pitch/guion-video.md; falta grabarlo en el link)
+- [~] T-C-10 · HU-26 · Video de máximo 1 minuto con P01 de principio a fin (guion en docs/pitch/guion-video.md; el link ya funciona: falta grabarlo)
       dueño: C · depende de: HU-19 · hecho cuando: subido y enlazado en el README
 - [ ] T-C-11 · HU-27 · Voz con Web Speech API en el `CampoMensaje` (Could)
       dueño: C · depende de: todas las Must a las 14:00 del martes · hecho cuando: dicta en Chrome y se oculta sin soporte

@@ -23,7 +23,7 @@ Lo actualiza quien termina un paso. El detalle de cada tarea (con su hash) está
 | Q2 · Caminos y detalle | ✔ hecho | T-C-05, T-C-06 |
 | Q3 · Dudas con IA | ✔ hecho | T-B-01, T-B-08, T-B-09 |
 | Q4 · Conversación | ✔ hecho | T-B-02, T-B-03, T-B-04, T-B-06, T-B-07, T-B-10 |
-| Q5 · Plan B e integración | casi: T-B-11 ✔; HU-19 ✔ en local (10/10), falta repetirlo en el link de Vercel | T-B-11, HU-19 |
+| Q5 · Plan B e integración | ✔ hecho: T-B-11 ✔; HU-19 ✔ en local y en https://hackathon-uni.vercel.app (10/10) | T-B-11, HU-19 |
 | Q6 · Comparar y Estudiantes | ✔ hecho | T-A-08, T-A-09 |
 | Q7 · Celular fino | ✔ hecho (falta probar en un celular real) | T-C-07 |
 | Q8 · Cierre técnico | ✔ hecho | T-A-10, T-A-11, T-B-12 |
@@ -58,6 +58,6 @@ Lo actualiza quien termina un paso. El detalle de cada tarea (con su hash) está
 ## Tareas de todos
 
 - [ ] HU-10 · Entrevistas (1 o 2 por persona; frases a C)
-- [ ] HU-19 · Integración real (17:00)
+- [x] HU-19 · Integración real (17:00) · 10/10 perfiles en https://hackathon-uni.vercel.app (2026-12-01 17:20)
 - [ ] HU-28 · Ensayos del pitch (20:00 y 22:00)
 - [ ] Repo público o compartido con el jurado antes de entregar
