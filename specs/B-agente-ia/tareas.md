@@ -4,7 +4,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
 
 - [x] T-B-01 · Cliente del modelo con respaldo Gemini → Groq y detección de 429 (`lib/agente/modelo.ts`) · c5ad454
       dueño: B · depende de: claves en `.env.local` · hecho cuando: una llamada de prueba responde con cada proveedor
-- [ ] T-B-02 · HU-04 · Prompt de conversación del Momento 1 (`prompts/conversacion.md`)
+- [x] T-B-02 · HU-04 · Prompt de conversación del Momento 1 (`prompts/conversacion.md`)
       dueño: B · depende de: T-B-01 · hecho cuando: la charla de 6 a 10 turnos cierra sola con P01
 - [ ] T-B-03 · HU-05 · Extracción del `Perfil` con zod y etiquetas cerradas (`lib/agente/extraer.ts`)
       dueño: B · depende de: T-B-01 (mock de etiquetas hasta T-A-01) · hecho cuando: ninguna etiqueta inventada en la prueba
