@@ -8,7 +8,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: T-B-01 · hecho cuando: la charla de 6 a 10 turnos cierra sola con P01
 - [x] T-B-03 · HU-05 · Extracción del `Perfil` con zod y etiquetas cerradas (`lib/agente/extraer.ts`)
       dueño: B · depende de: T-B-01 (mock de etiquetas hasta T-A-01) · hecho cuando: ninguna etiqueta inventada en la prueba
-- [ ] T-B-04 · `POST /api/chat` con `ChatResponse` completo (respuesta, opciones, entendido, avance, perfil)
+- [x] T-B-04 · `POST /api/chat` con `ChatResponse` completo (respuesta, opciones, entendido, avance, perfil)
       dueño: B · depende de: T-B-02, T-B-03 · hecho cuando: la ruta responde en local y en la vista previa de Vercel
 - [x] T-B-05 · `POST /api/recomendar` y `GET /api/perfiles` (llaman al motor) · d179c53
       dueño: B · depende de: — · hecho cuando: con P01 devuelve el mismo top 3 que el motor
