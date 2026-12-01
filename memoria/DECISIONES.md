@@ -52,3 +52,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: algunos perfiles del CSV traen intereses que no están en `intereses_afines` (videojuegos, música, videos, varias cosas, etc.).
 - Decisión: A mantiene una tabla de mapeo explícita en `lib/motor/normalizar.ts` (p. ej., videojuegos → tecnología, programar); lo que no se pueda mapear se descarta. Nunca se agrega una etiqueta nueva. B usa la misma tabla al extraer el perfil.
 - Quién: Luis Fernando (A) · Afecta a: A, B
+
+## D-012 · 2026-11-30 · Modo autónomo: un prompt corto por persona y guía de cierre
+- Contexto: pedir ok en cada commit y pasar prompts de un lado a otro confundía al equipo y frenaba el avance.
+- Decisión: cada persona pega siempre el mismo prompt corto (CLAUDE.md 14.1). El agente trabaja un bloque completo (14.2) sin pedir ok: implementa, verifica, commitea, hace push y abre un PR por bloque. Solo se detiene en los casos de la sección 11.3. Al terminar da una guía de cierre: el humano mergea el PR con "Create a merge commit" (nunca squash) y vuelve a pegar su prompt. La revisión de la otra persona se hace si está disponible y no bloquea el merge por el plazo. El hook sigue bloqueando las firmas de IA. El riesgo de Vercel anotado en memoria/A.md, cuando se proponga, tomará el siguiente número libre.
+- Quién: Luis Fernando (A, PO interino) · Afecta a: todos
