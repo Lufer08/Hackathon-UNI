@@ -5,19 +5,24 @@
 
 ---
 
-## 0. Antes de empezar (pasos humanos, 15 minutos)
+## 0. Antes de empezar (pasos humanos, 10 minutos)
 
-1. Repo: https://github.com/Lufer08/Hackathon-UNI. Ya tiene licencia **MIT** desde el primer commit. Está **privado**: antes de la entrega hay que hacerlo público o compartirlo con el jurado, según pidan las bases.
-2. Ya están en el repo (falta solo lo marcado como pendiente):
-   - `docs/fuentes/propuesta.md` (Propuesta: Orientador vocacional con IA)
-   - `docs/fuentes/plan-scrum.md` (Plan Scrum · Hackathon)
-   - `data/` con los **2 CSV del sponsor** (carreras y perfiles), sin cambiarles el nombre. **Pendiente.**
-   - Este archivo como `CLAUDE.md`.
-3. En **cada** computadora: `git config user.name "Nombre real"` y `git config user.email "correo-de-github"`. Los commits salen a nombre de cada persona, nunca de Claude.
-4. Abrir Claude Code en la raíz del repo y pegar el prompt de arranque que toca (sección 14).
-5. La **Fase 0 (SDD)** la hace una sola computadora. Las demás esperan el merge de las specs (o avanzan con mocks).
+**La Fase 0 ya está hecha** (lunes 30, por la computadora A): specs, memoria, base Next.js con los tokens y componentes del Figma, contratos y mocks. Cada persona solo tiene que preparar su computadora:
 
-**Tiempo real:** la entrega objetivo es el **martes 1 de diciembre a las 23:59 (Lima)**; la plataforma cierra el miércoles 2 a las 04:00. Por eso el SDD es liviano (60 a 90 minutos) y todo lo demás se corta según la sección 12.
+1. Repo: https://github.com/Lufer08/Hackathon-UNI (licencia **MIT** desde el primer commit). Está **privado**: antes de la entrega hay que hacerlo público o compartirlo con el jurado, según pidan las bases.
+2. Clonar o actualizar: `git clone https://github.com/Lufer08/Hackathon-UNI.git` (o `git checkout main && git pull`).
+3. En **cada** computadora, dentro del repo:
+   ```bash
+   git config user.name "Nombre real"
+   git config user.email "correo-de-github"
+   git config core.hooksPath .githooks   # bloquea firmas de IA en los commits
+   npm install
+   ```
+4. Copiar `.env.example` a `.env.local` y poner las claves gratuitas (B las necesita sí o sí; A y C solo para probar el chat): `GOOGLE_GENERATIVE_AI_API_KEY` (Google AI Studio) y `GROQ_API_KEY` (console.groq.com). Nunca se suben al repo.
+5. `npm run dev` y abrir http://localhost:3000/sistema para ver los componentes.
+6. Abrir Claude Code en la raíz del repo (`claude`) y pegar el prompt de arranque de su frente (sección 14).
+
+**Tiempo real:** la entrega objetivo es el **martes 1 de diciembre a las 23:59 (Lima)**; la plataforma cierra el miércoles 2 a las 04:00. Lo que no llegue se corta según la sección 12.
 
 ---
 
@@ -39,13 +44,13 @@ Hablas y escribes **en español**. Eres directo, no inventas datos y preguntas c
 Cuando dos fuentes se contradigan, gana la de número menor, salvo que `memoria/DECISIONES.md` registre una decisión más nueva.
 
 1. `memoria/DECISIONES.md`: decisiones tomadas por el equipo (lo más reciente manda).
-2. `specs/`: el SDD aprobado (una vez creado).
+2. `specs/`: el SDD aprobado (creado en la Fase 0; agrega HU-29 Comparar y HU-30 Estudiantes).
 3. `docs/fuentes/propuesta.md`: el qué y el porqué del producto, principios, perfiles de prueba, rúbrica.
-4. `docs/fuentes/plan-scrum.md`: frentes, dueños, carpetas, backlog HU-00 a HU-28, contratos, ceremonias, Git.
+4. `docs/fuentes/plan-scrum.md`: backlog HU-00 a HU-28, ceremonias, Git. El reparto de pantallas y carpetas del plan lo reemplaza D-008 (sección 6).
 5. **Figma** (diseño aprobado): https://www.figma.com/design/E314wzK5jSbGiPDoIcJpqU, resumido en la sección 8.
 6. `data/*.csv`: única fuente de carreras, etiquetas de intereses, costos y perfiles P01 a P10.
 
-**Regla de oro:** si algo no está en estas fuentes, no lo inventes. Pregunta al humano o márcalo como "referencial", "datos de muestra" o "no lo sé".
+**Regla de oro:** si algo no está en estas fuentes, no lo inventes. Pregunta al humano o márcalo como "referencial", "datos ficticios" o "no lo sé".
 
 ---
 
@@ -54,13 +59,15 @@ Cuando dos fuentes se contradigan, gana la de número menor, salvo que `memoria/
 1. **Spec primero, código después.** Ningún cambio de comportamiento sin que esté en `specs/`. Si hace falta algo nuevo: actualiza la spec en un PR pequeño, pide aprobación y recién programa.
 2. **Sin coautoría de Claude.** Nunca agregues `Co-Authored-By: Claude…`, "Generated with Claude Code", enlaces de sesión ni ninguna firma de IA en commits, PRs, issues o código. El autor es la persona de esta computadora (su `git config`). Detalle técnico en la sección 10.
 3. **Un frente, una carpeta.** Solo editas las carpetas de tu frente (sección 6). Si necesitas algo de otro frente, lo anotas en tu memoria como bloqueo y lo pides; no editas su carpeta.
-4. **`lib/contratos.ts` es sagrado.** Solo cambia con acuerdo de los 3, registrado en `DECISIONES.md`.
-5. **No inventar.** Solo carreras del CSV. Costos, sueldos, fechas, descuentos y universidades que no vengan de datos reales se muestran con su etiqueta: "Referencial", "Datos de muestra" o "No lo sé".
+4. **Lo compartido es sagrado.** `lib/contratos.ts`, `lib/sesion.ts`, `package.json`, `next.config.ts` y `specs/01-producto/` solo cambian con acuerdo de los 3, registrado en `DECISIONES.md`.
+5. **No inventar.** Solo carreras del CSV. Costos, sueldos, fechas, descuentos y universidades que no vengan de datos reales se muestran con su etiqueta: "Referencial", "Datos ficticios", "Datos de muestra" o "No lo sé".
 6. **Cuidar al menor.** No guardar datos personales. No decidir por el estudiante. Si detecta angustia o presión familiar, responder con cuidado y sugerir tutor o psicólogo del colegio. Solo perfiles ficticios; nunca datos reales de menores.
 7. **Neutralidad.** Ninguna universidad paga por aparecer. Sin rankings de "la mejor universidad".
 8. **Secretos fuera del código.** Claves solo en variables de entorno (`.env.local` en `.gitignore`, y en Vercel). Nunca hagas force push a `main`.
 9. **No cambies el stack ni agregues dependencias** sin una decisión registrada.
 10. **No te desvíes.** Si una tarea te lleva a otra cosa, detente, anótalo en memoria y pregunta.
+11. **El diseño se replica del Figma, no se inventa** (D-009). Usa los tokens de `app/globals.css` (clases como `bg-primario`, `text-texto-2`, `texto-h2`, `rounded-xl`, `shadow-flotante`) y los componentes de `components/ui`. No crees colores, tipografías, pantallas ni secciones nuevas. Los textos de ejemplo del Figma (carreras, puntajes) no son datos: en la web salen del CSV y del motor.
+12. **Datos ficticios con etiqueta** (D-005). Comparar universidades, Habla con un estudiante, sueldos referenciales y fechas de admisión usan `data/muestra/*.json` con `esFicticio: true` y muestran la etiqueta "Datos ficticios". Nombres genéricos, sin ranking, y nada se envía ni se guarda en servidor.
 
 ---
 
@@ -85,8 +92,8 @@ specs/
 
 | Fase | Quién | Salida | Tiempo máximo |
 | --- | --- | --- | --- |
-| 0 · SDD | Una computadora (sugerido: la del PO, frente C) | `specs/` completo + `memoria/` creada + repo con estructura, contratos y mocks | 60 a 90 min |
-| 1 · Construcción | Cada computadora en su frente | Código de sus tareas, con pruebas y commits | Hasta las 17:00 del martes |
+| 0 · SDD | **Hecha** el lunes 30 por la computadora A | `specs/` completo + `memoria/` creada + repo con estructura, base visual, contratos y mocks | Hecha |
+| 1 · Construcción | Cada computadora en su frente | Código de sus tareas, con pruebas y commits; merges antes de las 13:00 | Desde ya hasta las 17:00 del martes |
 | 2 · Integración | Los 3 | Flujo real, sin mocks, en el link de Vercel | 17:00 a 20:00 |
 | 3 · Congelamiento | Los 3 | Solo correcciones; README, video y slides | 20:00 a 23:00 |
 
@@ -140,142 +147,102 @@ Estados: `[ ]` pendiente, `[~]` en curso, `[x]` hecha (con hash corto del commit
 ## 5. Estructura del repo
 
 ```
-CLAUDE.md                 # este archivo
-LICENSE                   # MIT
-README.md                 # dueño: A
-.claude/settings.json     # atribución desactivada (sección 10)
-.githooks/commit-msg      # bloquea firmas de IA (sección 10)
-docs/fuentes/             # propuesta y plan (no se editan)
-docs/pitch/               # dueño: C (frases.md, resultados.md, diagrama del agente)
-data/                     # CSV del sponsor (dueño: A)
-mocks/                    # perfil-P01.json, recomendaciones-P01.json, respuestas guardadas (A y B)
-lib/contratos.ts          # compartido; cambia solo con acuerdo de los 3
-lib/motor/                # dueño: A
-lib/agente/               # dueño: B
-prompts/                  # dueño: B
-app/api/                  # dueño: B (la ruta /api/recomendar llama al motor de A)
-app/  components/  styles/   # dueño: C (menos app/api)
-tests/                    # dueño: A (motor), cada frente agrega sus pruebas
-specs/                    # SDD (sección 4)
-memoria/                  # memoria compartida (sección 9)
+CLAUDE.md · AGENTS.md          # este archivo · nota de Next.js 16 (leer node_modules/next/dist/docs)
+LICENSE                        # MIT
+README.md                      # dueño: A
+.claude/settings.json          # atribución desactivada (sección 10)
+.githooks/commit-msg           # bloquea firmas de IA (sección 10)
+.env.example                   # variables de entorno (copiar a .env.local)
+docs/fuentes/                  # propuesta y plan (no se editan)
+docs/pitch/                    # C (frases, slides, video) · A (resultados.md) · B (diagrama-agente)
+data/  data/muestra/           # A: CSV del sponsor y JSON ficticios (esFicticio: true)
+mocks/                         # compartido: perfil-P01.json, recomendaciones-P01.json · B: mocks/respuestas/
+lib/contratos.ts  lib/sesion.ts   # compartido (tipos y sessionStorage); cambia solo con acuerdo de los 3
+lib/motor/                     # A
+lib/agente/  prompts/  app/api/   # B
+app/conversacion/  app/caminos/[id]/dudas/  components/chat/   # B (pantallas 03 y 07)
+app/comparar/  app/estudiantes/  components/comparar/  components/estudiantes/   # A (pantallas 06 y 08)
+app/page.tsx  app/layout.tsx  app/globals.css  app/fonts/  app/sistema/   # C
+app/caminos/page.tsx  app/caminos/[id]/page.tsx   # C (pantallas 04 y 05)
+components/ui/  components/inicio/  components/caminos/  public/   # C
+tests/  scripts/               # A (cada frente agrega sus pruebas en tests/)
+specs/                         # SDD (sección 4)
+memoria/                       # memoria compartida (sección 9)
 ```
 
-**Stack propuesto en el plan:** Next.js + TypeScript en Vercel; modelo Gemini (Google AI Studio) o Groq con salida estructurada y llamadas a herramientas; motor como funciones puras en TypeScript que leen los CSV; voz con Web Speech API (opcional); tablero en GitHub Projects. Si `DECISIONES.md` no registra otra cosa, usa este stack y registra la decisión `D-001`.
+La tabla completa de dueños está en `specs/01-producto/plan.md`.
+
+**Stack decidido (D-001 a D-003):** Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4 en Vercel; AI SDK con **Gemini** (principal) y **Groq** (respaldo), ambos en capa gratuita; `zod` para salida estructurada; `papaparse` para los CSV; Vitest para pruebas; motor como funciones puras en TypeScript; voz con Web Speech API (opcional). Next.js 16 y AI SDK 7 cambian APIs respecto de versiones anteriores: antes de usar una, revisa su documentación en `node_modules/`.
+
+**Comandos:** `npm run dev` · `npm test` · `npm run typecheck` · `npm run lint` · `npm run build` (los 4 últimos deben pasar antes de cada PR).
 
 ---
 
 ## 6. Separación por computadoras (frentes)
 
-Cada computadora trabaja **un solo frente**.
+Cada computadora trabaja **un solo frente**. El reparto es equitativo (D-008): cada persona tiene 11 o 12 tareas y 2 o 3 pantallas del Figma.
 
-| Computadora | Frente | Carpetas propias | Historias | Revisa PR de |
+| Computadora | Frente | Pantallas del Figma | Historias | Sus PR los revisa |
 | --- | --- | --- | --- | --- |
-| A: Luis Fernando Reyes (@Lufer08) | Datos y Motor (+ Scrum Master) | `data/`, `lib/motor/`, `tests/`, `README.md` | HU-01, 02, 03, 11, 12, 20, 21, 22 | C |
-| B: Stiv Celio (@Body124235) | Agente IA | `lib/agente/`, `prompts/`, `app/api/` | HU-04, 05, 06, 13, 14, 15, 16, 23, 24 | A |
-| C: Ricardo Sulca (@RicardoPee) | Interfaz y Pitch (+ Product Owner) | `app/` (menos `app/api/`), `components/`, `styles/`, `docs/pitch/` | HU-07, 08, 09, 10, 17, 18, 25, 26, 27 + pantallas nuevas de Figma | B |
+| A: Luis Fernando Reyes (@Lufer08) | Datos, Motor y pantallas de apoyo (+ Scrum Master, PO interino) | 06 Comparar · 08 Habla con un estudiante | HU-01, 02, 03, 11, 12, 20, 21, 22, 29, 30 | B |
+| B: Stiv Celio (@Body124235) | Agente IA y chats | 03 Te conozco · 07 Dudas | HU-04, 05, 06, 13, 14, 15, 16, 23, 24 | C |
+| C: Ricardo Sulca (@RicardoPee) | Interfaz, deploy y pitch (+ Product Owner) | 01 Inicio (+02 menú) · 04 Tus 3 caminos · 05 Detalle | HU-07, 08, 09, 10, 17, 18, 25, 26, 27 | A |
 
-Todos: HU-00 (repo), HU-19 (integración real), HU-28 (ensayo del pitch).
+Todos: HU-00 (hecha en la Fase 0), HU-19 (integración real), HU-28 (ensayo del pitch). Las tareas de cada uno están en `specs/<frente>/tareas.md` y el mapa en `specs/01-producto/tareas.md`.
 
-**Cómo se avanza sin esperar a nadie:** A deja en la Fase 0 `mocks/perfil-P01.json` y `mocks/recomendaciones-P01.json`. B y C trabajan con esos mocks hasta que el motor real esté en `main`.
+**Cómo se avanza sin esperar a nadie:** B y C usan `mocks/perfil-P01.json` y `mocks/recomendaciones-P01.json` hasta que el motor real esté en `main`. Los componentes base (`components/ui`) ya existen: A y B los usan; si falta una variante, se la piden a C (o la proponen en un PR pequeño que revisa C).
 
-### 6.1 Frente A · Datos y Motor
-- Cargar los CSV, lista cerrada de etiquetas de intereses.
+### 6.1 Frente A · Datos, Motor y pantallas de apoyo
+- Cargar los CSV, lista cerrada de etiquetas de intereses y normalización de P01 a P10 (D-011).
 - Motor de puntaje con 4 factores y pesos configurables: intereses 50 %, notas 25 % (AD=4, A=3, B=2, C=1), preferencias 15 %, preocupación 10 %. Devuelve `Recomendacion[]` con `desglose` y `motivos` (hechos, no adjetivos).
-- Factor preocupación para los 8 tipos; los 10 perfiles deben reaccionar como dice la tabla de la propuesta (P01 incluye Desarrollo de Software en su top 3, P02 compara Enfermería con Enfermería Técnica, etc.).
-- Tabla de opciones por ciudad, solo ciudades de la demo, marcada "datos de muestra".
-- Datos de muestra para las pantallas nuevas (sueldo referencial, fechas de admisión, universidades comparadas, estudiantes guía) en archivos JSON en `data/muestra/`, cada registro con `esMuestra: true`.
+- Factor preocupación para los 8 tipos; los 10 perfiles reaccionan como dice la tabla de la propuesta.
+- Herramientas que usa el agente: `obtenerEtiquetas`, `recomendar`, `verCarrera`, `opcionesCerca`, `infoBecas`, `infoExtra`, `resumenPapas`.
+- Datos ficticios en `data/muestra/` y pantallas **06 Comparar universidades** y **08 Habla con un estudiante**, funcionales (D-005).
 - Tabla de resultados de los 10 perfiles, costo por conversación en soles con sus supuestos, README final.
 
-### 6.2 Frente B · Agente IA
+### 6.2 Frente B · Agente IA y chats
+- Cliente del modelo con respaldo Gemini → Groq.
 - Prompt de conversación (Momento 1): 6 a 10 turnos, tono para 16 años; extrae intereses, fortalezas (notas), preferencias y preocupación.
 - Extraer el `Perfil` en JSON solo con etiquetas de la lista cerrada (validar contra el CSV).
 - Explicar cada camino a partir del `desglose` (cada frase sale de un factor; nunca carreras fuera del CSV).
 - Momento 4: chat de dudas sobre el camino elegido; si no sabe, lo dice ("No lo sé") y sugiere a quién preguntar.
-- **Resumen para papás dentro del chat:** solo cuando el estudiante lo pide ("¿cómo se lo explico a mis papás?"), el agente responde con un resumen simple (duración, costo, en qué se trabaja, Beca 18). **Sin botón proactivo y sin WhatsApp.**
-- Cuidado del menor (P08: presión familiar) y caso "no sé qué me gusta" (P10).
-- Plan B: respuestas guardadas para los perfiles de la demo, activadas si cae la API (variable `DEMO_OFFLINE=1` o error 429).
-- Herramientas del agente (las implementa A, las usa B): `obtener_etiquetas()`, `recomendar(perfil)`, `ver_carrera(id)`, `opciones_cerca(ciudad, carreraId)`, `info_becas()`. Propuestas nuevas (requieren decisión): `comparar_opciones(carreraId)` y `resumen_papas(carreraId, perfil)`.
-- Diagrama del agente para la slide.
+- **Resumen para papás dentro del chat:** solo cuando el estudiante lo pide; sin botón proactivo y sin WhatsApp (D-006, D-007).
+- Cuidado del menor (P08) y caso "no sé qué me gusta" (P10).
+- Plan B: respuestas guardadas activadas con `DEMO_OFFLINE=1` o error 429.
+- Rutas `app/api/*` y pantallas **03 Te conozco** y **07 Dudas**. Diagrama del agente para la slide.
 
-### 6.3 Frente C · Interfaz y Pitch
-- Implementar las pantallas de la sección 8 con los tokens y componentes de Figma; responsive (escritorio 1440 y celular 390).
-- Botón y menú "Probar con un perfil de ejemplo" (P01 a P10) que salta directo a los 3 caminos.
+### 6.3 Frente C · Interfaz, deploy y pitch
+- Dueño del sistema visual: tokens y componentes base (ya montados en la Fase 0, revisarlos contra el Figma) y `TarjetaCamino`.
+- Pantallas **01 Inicio** (con el menú 02 de perfiles de ejemplo), **04 Tus 3 caminos** y **05 Detalle**; responsive (escritorio 1440 y celular 390).
 - Aviso "No guardamos tus datos" visible.
-- Deploy en Vercel desde el día 1; claves solo en variables de entorno.
-- Entrevistas (2 o 3 frases reales en `docs/pitch/frases.md`; nunca inventar frases), slides en PDF de máximo 7 páginas, video de máximo 1 minuto con P01 de principio a fin.
+- Deploy en Vercel; claves solo en variables de entorno.
+- Entrevistas (2 o 3 frases reales en `docs/pitch/frases.md`; nunca inventar frases), slides en PDF de máximo 7 páginas, video de máximo 1 minuto con P01 de principio a fin, voz (Could).
 
 ---
 
 ## 7. Contratos (`lib/contratos.ts`)
 
-Versión del plan, con la errata corregida (en el plan aparece `{][_-'elegir_mal'`; el valor correcto es `'elegir_mal'`). Ajusta los nombres de campos a las columnas reales del CSV antes de cerrar la Fase 0.
+**La fuente es el archivo `lib/contratos.ts`**, ya ajustado a las columnas reales del CSV (D-010). Léelo antes de programar; no copies tipos a otro archivo. Resumen:
 
-```typescript
-// lib/contratos.ts — lo único compartido por los 3 frentes
-export type Nota = 'AD' | 'A' | 'B' | 'C';
-export type Preocupacion =
-  | 'costo' | 'duracion' | 'familia' | 'mudanza' | 'elegir_mal'
-  | 'notas' | 'no_existe_en_ciudad' | 'indecision';
+| Tipo | Para qué |
+| --- | --- |
+| `Nota`, `Preocupacion` (8 tipos), `TipoCarrera` | Valores cerrados |
+| `Carrera` | Una fila del CSV de carreras, con listas ya separadas |
+| `Perfil` | Lo que el agente extrae o el perfil de ejemplo normalizado |
+| `Desglose`, `Recomendacion` | Salida del motor (puntaje = suma del desglose) |
+| `MensajeChat`, `ChatRequest/Response`, `RecomendarRequest/Response`, `DudasRequest/Response` | Cuerpos de las rutas `/api/*` |
+| `DatoFicticio`, `InfoExtraCarrera`, `OpcionComparada`, `EstudianteGuia`, `Cita` | Datos ficticios de la demo (`esFicticio: true`) |
 
-export interface Perfil {
-  id?: string;                    // 'P01' si viene del CSV de ejemplo
-  ciudad: string;
-  intereses: string[];            // SOLO etiquetas de la lista cerrada del CSV
-  notas: Record<string, Nota>;    // { 'Matemática': 'AD', ... }
-  preferencias: {
-    duracion: 'corta' | 'larga' | 'indiferente';
-    tipo: 'tecnico' | 'universidad' | 'indiferente';
-  };
-  preocupaciones: Preocupacion[];
-}
+El estado entre pantallas se guarda con `sesion` de `lib/sesion.ts` (solo navegador, D-004).
 
-export interface Recomendacion {
-  carreraId: string;
-  nombre: string;
-  puntaje: number;                // 0 a 100
-  desglose: { intereses: number; notas: number; preferencias: number; preocupacion: number };
-  motivos: string[];              // hechos: "interés 'programar' coincide", "AD en Matemática"
-  datos: { tipo: string; duracionAnios: number; requisitos: string; salidas: string; pensionMin: number };
-}
-```
-
-**Extensión propuesta para las pantallas nuevas de Figma** (no se usa hasta que los 3 la aprueben y quede como `D-00x`):
-
-```typescript
-export interface DatoMuestra { esMuestra: true; fuenteSugerida?: string }
-
-export interface InfoExtraCarrera extends DatoMuestra {
-  carreraId: string;
-  sueldoRef?: { min: number; max: number };            // soles al mes, primeros años
-  admision?: { proximoExamen: string; fechaIdeal: string; segundaOportunidad?: string };
-  beneficios?: string[];                               // becas y descuentos posibles
-}
-
-export interface OpcionComparada extends DatoMuestra {
-  id: string; nombre: string;                          // nombres genéricos: "Universidad Pública A"
-  gestion: 'publica' | 'privada'; licenciada: boolean; sede: string;
-  pensionRef: string; duracion: string; proximoExamen: string;
-  otrasFormasIngreso: string[]; becas: string[]; descuentos: string[]; beneficios: string[];
-  mallaUrl: string;                                    // enlace a la malla en la web oficial
-}
-
-export interface EstudianteGuia extends DatoMuestra {
-  id: string; alias: string;                           // "Valeria R." (ficticio)
-  ciclo: number;                                       // 5 o más
-  universidad: string; carrera: string; frase: string; temas: string[];
-  horarios: string[]; verificado: boolean;
-}
-```
-
-**Endpoints (del plan):**
+**Endpoints:**
 
 | Endpoint | Recibe | Devuelve | Dueño |
 | --- | --- | --- | --- |
-| `POST /api/chat` | Historial de mensajes | Respuesta del agente y, al final, el `Perfil` | B |
-| `POST /api/recomendar` | `Perfil` | `Recomendacion[]` ordenadas (top 3 primero) | A (motor), B (ruta) |
-| `POST /api/dudas` | `carreraId`, pregunta, `Perfil` | Respuesta sobre ese camino (incluye el resumen para papás cuando se pide) | B |
-
-`/api/resumen-papas` del plan queda absorbido por `/api/dudas` (registrar como decisión).
+| `POST /api/chat` | `ChatRequest` | `ChatResponse` (respuesta, opciones, entendido, avance y, al final, `perfil`) | B |
+| `POST /api/recomendar` | `RecomendarRequest` | `Recomendacion[]` (top 3 primero) | A (motor), B (ruta) |
+| `POST /api/dudas` | `DudasRequest` | `DudasResponse` (incluye el resumen para papás cuando se pide, D-007) | B |
+| `GET /api/perfiles?id=P01` | id opcional | `Perfil` o `Perfil[]` normalizados | A (función), B (ruta) |
 
 ---
 
@@ -283,6 +250,8 @@ export interface EstudianteGuia extends DatoMuestra {
 
 **Archivo:** https://www.figma.com/design/E314wzK5jSbGiPDoIcJpqU
 Páginas: `🎨 Sistema de diseño` (Componentes y Fundamentos), `🖥️ Web · Escritorio` (secciones 01 a 08), `📱 Web · Móvil` (Inicio, Tus 3 caminos, Dudas).
+
+**Implementación ya montada (Fase 0):** los tokens de esta sección están en `app/globals.css` como clases de Tailwind (`bg-fondo-superficie`, `text-texto-2`, `bg-camino-2-suave`, `border-borde-sutil`, `texto-h1`…`texto-pie`, `rounded-xl`, `shadow-flotante`), las fuentes en `app/fonts` y los componentes en `components/ui` (vitrina en `/sistema`). Úsalos tal cual.
 
 **Uso de Figma por MCP:** el plan gratuito tiene un límite mensual bajo de llamadas. Implementa con los tokens y especificaciones de esta sección. Usa el MCP de Figma solo si falta un detalle, como máximo una captura por pantalla, y anota cada llamada en tu memoria.
 
@@ -323,7 +292,7 @@ Páginas: `🎨 Sistema de diseño` (Componentes y Fundamentos), `🖥️ Web ·
 | --- | --- |
 | Botón | Tipo: Primario · Secundario · Fantasma; Tamaño: L (52 px) · M (44 px); Texto; Icono (flecha) |
 | Chip de selección | Estado: Default · Seleccionado (con check) |
-| Etiqueta de dato | Referencial · Datos de muestra · No lo sé · Opción pública |
+| Etiqueta de dato | Referencial · Datos de muestra · Datos ficticios · No lo sé · Opción pública (`<Etiqueta tipo="referencial\|muestra\|ficticio\|no-lo-se\|publica">`) |
 | Progreso (4 momentos) | Paso 1 a 4: Te conozco · Tus caminos · Detalle · Dudas |
 | Burbuja de chat | Autor: Rumbo (blanca, borde) · Estudiante (azul) |
 | Campo de mensaje | Texto + botón de voz + botón enviar |
@@ -333,16 +302,16 @@ Páginas: `🎨 Sistema de diseño` (Componentes y Fundamentos), `🖥️ Web ·
 
 ### 8.3 Pantallas y rutas
 
-| Sección Figma | Ruta sugerida | Contenido |
-| --- | --- | --- |
-| 01 · Inicio | `/` | Navbar de la landing, hero con foto de estudiante y CTAs (Empezar a conversar / Probar con un perfil de ejemplo), sellos de confianza, "Cómo funciona" (4 momentos), "Por qué confiar" (no guarda datos, neutral, no inventa), llamado final, pie con Beca 18 |
-| 02 · Perfiles de ejemplo | Menú en `/` | Menú desplegable discreto bajo el botón con P01 a P10 |
-| 03 · Te conozco | `/conversacion` | Chat con selección de respuestas, etiquetas "Entendí →" y panel "Lo que voy entendiendo de ti" + tarjeta de cuidado |
-| 04 · Tus 3 caminos | `/caminos` | Barra "Así te entendí" (corregible) + 3 tarjetas + nota de transparencia de pesos |
-| 05 · Detalle | `/caminos/[id]` | Hero, ficha + sueldo referencial, "Cuándo postular" (fecha ideal y línea de tiempo), "¿Por qué te lo sugiero?" contraído, pros y contras; lateral: elegir camino, comparar universidades, habla con un estudiante, beneficios y descuentos, dónde estudiarlo (datos de muestra) |
-| 06 · Comparar universidades | `/comparar?carrera=` | Chips de carrera + tabla de hasta 3 opciones: pensión, duración, próximo examen, fecha ideal, otras formas de ingreso, becas, descuentos, otros beneficios, malla curricular (enlace) |
-| 07 · Dudas | `/caminos/[id]/dudas` | Camino elegido + chat de dudas con respuestas "Referencial" y "No lo sé"; el resumen para papás aparece en el chat solo si se pide |
-| 08 · Habla con un estudiante | `/estudiantes` | Estudiantes verificados de 5.° ciclo o más + panel para agendar videollamada de 20 min (día, hora, pregunta, correo del papá/mamá/tutor, casilla de permiso) + nota de seguridad |
+| Sección Figma | Ruta | Dueño | Contenido |
+| --- | --- | --- | --- |
+| 01 · Inicio | `/` | C | Navbar de la landing, hero con foto de estudiante y CTAs (Empezar a conversar / Probar con un perfil de ejemplo), sellos de confianza, "Cómo funciona" (4 momentos), "Por qué confiar" (no guarda datos, neutral, no inventa), llamado final, pie con Beca 18 |
+| 02 · Perfiles de ejemplo | Menú en `/` | C | Menú desplegable discreto bajo el botón con P01 a P10 |
+| 03 · Te conozco | `/conversacion` | B | Chat con selección de respuestas, etiquetas "Entendí →" y panel "Lo que voy entendiendo de ti" + tarjeta de cuidado |
+| 04 · Tus 3 caminos | `/caminos` | C | Barra "Así te entendí" (corregible) + 3 tarjetas + nota de transparencia de pesos |
+| 05 · Detalle | `/caminos/[id]` | C | Hero, ficha + sueldo referencial, "Cuándo postular" (fecha ideal y línea de tiempo), "¿Por qué te lo sugiero?" contraído, pros y contras; lateral: elegir camino, comparar universidades, habla con un estudiante, beneficios y descuentos, dónde estudiarlo (datos ficticios) |
+| 06 · Comparar universidades | `/comparar?carrera=` | A | Chips de carrera + tabla de hasta 3 opciones: pensión, duración, próximo examen, fecha ideal, otras formas de ingreso, becas, descuentos, otros beneficios, malla curricular (enlace). Datos ficticios, nombres genéricos, sin ranking, "Ninguna paga por aparecer" |
+| 07 · Dudas | `/caminos/[id]/dudas` | B | Camino elegido + chat de dudas con respuestas "Referencial" y "No lo sé"; el resumen para papás aparece en el chat solo si se pide |
+| 08 · Habla con un estudiante | `/estudiantes` | A | Estudiantes verificados de 5.° ciclo o más + panel para agendar videollamada de 20 min (día, hora, pregunta, correo del papá/mamá/tutor, casilla de permiso) + nota de seguridad. Estudiantes ficticios; cita simulada solo en el navegador |
 
 ---
 
@@ -440,20 +409,24 @@ fi
 
 **Nunca se recorta (Must):** flujo de P01 de principio a fin en el link (perfil → 3 caminos con requisitos, duración, salidas y porqué → detalle → dudas con resumen para papás a pedido); los 10 perfiles corren; plan B con respuestas guardadas; validación de `carreraId` contra el CSV; responsive en celular; README claro; licencia MIT; commits en plazo.
 
+**Comparar universidades y Habla con un estudiante (Should, D-005):** funcionales pero con **datos ficticios** porque es una demo. El comparador cambia según la carrera y deja quitar o agregar hasta 3 opciones; la agenda recorre estudiante → día → hora → pregunta → correo del adulto → permiso → confirmación "simulada para la demo". Nada se envía ni se guarda en servidor.
+
 **Si falta tiempo, recorta en este orden:**
-1. Habla con un estudiante → pantalla estática con datos ficticios y confirmación simulada (sin envío de correos ni guardado).
-2. Comparar universidades → tabla estática con datos de muestra desde JSON.
-3. Voz en Chrome.
+1. Voz en Chrome.
+2. Habla con un estudiante → lista + confirmación simulada, sin selector de horarios.
+3. Comparar universidades → tabla fija de una carrera.
 4. Pantallas móviles finas (basta con responsive básico).
 
-### 12.1 Diferencias conocidas entre la propuesta y Figma (anótalas en `alcance-demo.md` y que el PO decida)
+### 12.1 Diferencias entre la propuesta y el Figma (resueltas, D-008)
 
-1. **Comparador y descuentos:** la propuesta los descartó por neutralidad y falta de datos; Figma los incluye. Mostrar con nombres genéricos, etiqueta "Datos de muestra", sin ranking y con "Ninguna paga por aparecer".
-2. **Sueldo promedio:** no estaba en la propuesta; en Figma aparece en tarjetas y detalle como "referencial" (fuente sugerida: Ponte en Carrera). En la tabla comparativa ya no va; ahí va la malla curricular.
-3. **Resumen para papás:** HU-14 era un botón; ahora es una respuesta del chat cuando el estudiante lo pide, sin WhatsApp.
-4. **"Por qué" de la recomendación:** el reto exige que quede claro; la UI lo reduce a una línea y un desplegable, y el agente lo explica en el chat cuando se le pregunta.
-5. **Agenda con estudiantes vs "No guardamos tus datos":** en la demo el formulario es simulado; si se implementa, el correo no se guarda y se usa solo para la cita.
-6. **"Cómo financiarlo"** (HU-18) pasó a "Beneficios y descuentos" (incluye Beca 18).
+Están resueltas en `specs/01-producto/alcance-demo.md`. En corto:
+
+1. **Comparador y descuentos:** entran con universidades genéricas y datos ficticios, etiqueta visible, sin ranking y con "Ninguna paga por aparecer".
+2. **Sueldo:** en tarjetas y detalle como "Referencial" (ficticio en la demo); en la tabla comparativa no va, ahí va la malla curricular.
+3. **Resumen para papás:** respuesta del chat a pedido, sin botón y sin WhatsApp (D-006).
+4. **"Por qué":** una línea y un desplegable en la UI; el agente lo explica completo en el chat.
+5. **Agenda vs "No guardamos tus datos":** simulada, solo en el navegador, sin correos.
+6. **"Cómo financiarlo"** pasa a "Beneficios y descuentos" (incluye Beca 18).
 
 ---
 
@@ -473,61 +446,73 @@ Rúbrica primera ronda: prototipo funcional 25 · problema y reto 20 · uso de a
 
 ## 14. Prompts de arranque (copiar y pegar en Claude Code)
 
-### 14.1 Computadora que hace la Fase 0 (SDD)
+Cada persona pega **solo el suyo**. Los tres son equivalentes en carga: 11 o 12 tareas y 2 o 3 pantallas.
+
+### 14.1 Fase 0 (SDD)
+
+**Hecha** (rama `sdd-fase-0`, computadora A). No se vuelve a correr. Si hay que cambiar una spec, se hace en un PR pequeño con su decisión en `memoria/DECISIONES.md`.
+
+### 14.2 Computadora A · Luis Fernando Reyes · Datos, Motor y pantallas 06 y 08
 
 ```
-Lee CLAUDE.md completo y las fuentes de la sección 2 (docs/fuentes/, data/*.csv).
-Ejecuta SOLO la Fase 0 del SDD:
-1) Completa la estructura del repo de la sección 5 (sin código de producto). LICENSE, .claude/settings.json
-   y .githooks/commit-msg ya existen: verifica que coincidan con la sección 10.1.
-2) Crea memoria/ESTADO.md, memoria/DECISIONES.md (D-001 stack) y memoria/A.md, B.md, C.md vacíos con encabezado.
-3) Escribe specs/00-constitucion.md, specs/01-producto/{spec,plan,tareas,alcance-demo}.md
-   y specs/{A-datos-motor,B-agente-ia,C-interfaz}/{spec,plan,tareas}.md con las plantillas de la sección 4,
-   mapeando cada HU del plan Scrum a su frente y cada pantalla de la sección 8 a sus tareas.
-4) Escribe lib/contratos.ts (sección 7, ajustado a las columnas reales del CSV) y
-   mocks/perfil-P01.json y mocks/recomendaciones-P01.json.
-5) Lista las preguntas abiertas y las diferencias de la sección 12.1 para que el PO decida.
-Rama: sdd-fase-0. Commits pequeños en español, sin coautoría de IA. Abre el PR y registra la sesión en memoria/C.md.
-No escribas lógica de producto. Antes de empezar, dime en 5 líneas qué vas a crear.
-```
-
-### 14.2 Computadora A · Datos y Motor
-
-```
-Lee CLAUDE.md, memoria/ESTADO.md, memoria/DECISIONES.md, memoria/A.md y specs/A-datos-motor/.
-Eres el agente del frente A (Datos y Motor). Solo editas data/, lib/motor/, tests/ y README.md.
+Lee CLAUDE.md, memoria/ESTADO.md, memoria/DECISIONES.md, memoria/A.md, specs/00-constitucion.md,
+specs/01-producto/plan.md y specs/A-datos-motor/ (spec, plan, tareas).
+Eres el agente del frente A (Datos, Motor y pantallas de apoyo). Solo editas: data/, lib/motor/, tests/,
+scripts/, README.md, app/comparar/, app/estudiantes/, components/comparar/, components/estudiantes/
+y docs/pitch/resultados.md.
+Verifica que git config core.hooksPath sea .githooks y que user.name sea el mío. Haz git pull de main.
 Haz el resumen de 5 líneas y espera mi ok. Luego toma la primera tarea pendiente de
-specs/A-datos-motor/tareas.md, en su rama, con pruebas (npm test) usando P01 y P02.
-Commits pequeños sin coautoría de IA; al terminar, PR para revisión de B y entrada en memoria/A.md.
+specs/A-datos-motor/tareas.md, en su rama (p. ej. hu-01-csv), con pruebas (npm test) usando P01 y P02.
+El motor va primero (T-A-01 a T-A-05): B y C dependen de él. Las pantallas 06 y 08 replican el Figma con
+los tokens y components/ui, con datos ficticios de data/muestra/ (esFicticio: true) y sin enviar ni guardar
+nada en servidor.
+Antes de cada commit muéstrame el mensaje; commits pequeños sin coautoría de IA.
+Al terminar cada tarea: PR para revisión de Stiv (B), marca la tarea en tareas.md y escribe en memoria/A.md.
 ```
 
-### 14.3 Computadora B · Agente IA
+### 14.3 Computadora B · Stiv Celio · Agente IA y pantallas 03 y 07
 
 ```
-Lee CLAUDE.md, memoria/ESTADO.md, memoria/DECISIONES.md, memoria/B.md y specs/B-agente-ia/.
-Eres el agente del frente B (Agente IA). Solo editas lib/agente/, prompts/ y app/api/.
-Usa los mocks de mocks/ hasta que el motor real esté en main.
+Lee CLAUDE.md, memoria/ESTADO.md, memoria/DECISIONES.md, memoria/B.md, specs/00-constitucion.md,
+specs/01-producto/plan.md y specs/B-agente-ia/ (spec, plan, tareas).
+Eres el agente del frente B (Agente IA y chats). Solo editas: lib/agente/, prompts/, app/api/,
+app/conversacion/, app/caminos/[id]/dudas/, components/chat/, mocks/respuestas/ y docs/pitch/diagrama-agente.*
+Verifica que git config core.hooksPath sea .githooks y que user.name sea el mío. Haz git pull de main.
+Verifica que .env.local tenga GOOGLE_GENERATIVE_AI_API_KEY y GROQ_API_KEY (no las muestres ni las subas).
+Usa mocks/perfil-P01.json y mocks/recomendaciones-P01.json hasta que el motor real esté en main.
 Haz el resumen de 5 líneas y espera mi ok. Luego toma la primera tarea pendiente de
-specs/B-agente-ia/tareas.md, en su rama, probando con P01, P08 y P10.
-Commits pequeños sin coautoría de IA; al terminar, PR para revisión de C y entrada en memoria/B.md.
+specs/B-agente-ia/tareas.md, en su rama (p. ej. hu-04-modelo), probando con P01, P08 y P10.
+Usa AI SDK con Gemini y respaldo Groq (D-002); revisa la documentación en node_modules/ai antes de usar una API.
+El agente nunca inventa carreras: valida cada carreraId y cada etiqueta contra el motor.
+Las pantallas 03 y 07 replican el Figma con los tokens y components/ui.
+Antes de cada commit muéstrame el mensaje; commits pequeños sin coautoría de IA.
+Al terminar cada tarea: PR para revisión de Ricardo (C), marca la tarea en tareas.md y escribe en memoria/B.md.
 ```
 
-### 14.4 Computadora C · Interfaz y Pitch
+### 14.4 Computadora C · Ricardo Sulca · Interfaz, deploy y pitch (pantallas 01, 04 y 05)
 
 ```
-Lee CLAUDE.md, memoria/ESTADO.md, memoria/DECISIONES.md, memoria/C.md y specs/C-interfaz/.
-Eres el agente del frente C (Interfaz y Pitch). Solo editas app/ (menos app/api/), components/, styles/ y docs/pitch/.
-Implementa con los tokens y componentes de la sección 8; usa el MCP de Figma solo si falta un detalle.
+Lee CLAUDE.md, memoria/ESTADO.md, memoria/DECISIONES.md, memoria/C.md, specs/00-constitucion.md,
+specs/01-producto/plan.md y specs/C-interfaz/ (spec, plan, tareas).
+Eres el agente del frente C (Interfaz, deploy y pitch). Solo editas: app/page.tsx, app/layout.tsx,
+app/globals.css, app/fonts/, app/sistema/, app/caminos/page.tsx, app/caminos/[id]/page.tsx (no la carpeta
+dudas/), components/ui/, components/inicio/, components/caminos/, public/ y docs/pitch/ (menos
+resultados.md y diagrama-agente.*).
+Verifica que git config core.hooksPath sea .githooks y que user.name sea el mío. Haz git pull de main.
+La base visual ya existe (tokens en app/globals.css, components/ui, vitrina en /sistema): revísala contra
+la sección 8 y no inventes estilos. Usa el MCP de Figma solo si falta un detalle y anota la llamada.
 Haz el resumen de 5 líneas y espera mi ok. Luego toma la primera tarea pendiente de
-specs/C-interfaz/tareas.md, en su rama, verificando en escritorio (1440) y celular (390) con P01.
-Commits pequeños sin coautoría de IA; al terminar, PR para revisión de A y entrada en memoria/C.md.
+specs/C-interfaz/tareas.md, en su rama (p. ej. hu-09-deploy o hu-17-tarjeta), verificando en escritorio
+(1440) y celular (390) con P01 y P04. Usa los mocks hasta que el motor y /api/* estén en main.
+Antes de cada commit muéstrame el mensaje; commits pequeños sin coautoría de IA.
+Al terminar cada tarea: PR para revisión de Luis Fernando (A), marca la tarea en tareas.md y escribe en memoria/C.md.
 ```
 
 ### 14.5 Cierre de sesión (cualquier computadora)
 
 ```
-Cierra la sesión: corre las pruebas, haz commit y push de lo pendiente, actualiza tareas.md,
-escribe la entrada de hoy en memoria/<mi frente>.md con el formato de la sección 9
+Cierra la sesión: corre npm test, npm run typecheck y npm run lint, haz commit y push de lo pendiente,
+actualiza tareas.md, escribe la entrada de hoy en memoria/<mi frente>.md con el formato de la sección 9
 (incluye el siguiente paso exacto) y muéstrame el último mensaje de commit para confirmar
 que no tiene firmas de IA.
 ```
