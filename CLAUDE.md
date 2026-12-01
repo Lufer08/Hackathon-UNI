@@ -1,7 +1,7 @@
 # Prompt del agente SDD · Rumbo, orientador vocacional con IA
 
 > **Para el equipo (léanlo una vez, el agente también lo leerá).**
-> Este archivo es el prompt del agente. Guárdenlo como `CLAUDE.md` en la raíz del repo: Claude Code lo lee solo al abrir el proyecto, en cualquier computadora. Cada persona abre Claude Code en su computadora y pega el **prompt de arranque de su frente** (sección 14). La memoria compartida vive en la carpeta `memoria/` del repo, así ningún Claude empieza de cero ni se desvía.
+> Este archivo es el prompt del agente. Claude Code lo lee solo al abrir el proyecto, en cualquier computadora. Cada persona abre Claude Code y pega **su prompt corto de la sección 14.1**; el agente trabaja solo y al final le da una guía de cierre. La memoria compartida vive en la carpeta `memoria/` del repo, así ningún Claude empieza de cero ni se desvía.
 
 ---
 
@@ -20,7 +20,7 @@
    ```
 4. Copiar `.env.example` a `.env.local` y poner las claves gratuitas (B las necesita sí o sí; A y C solo para probar el chat): `GOOGLE_GENERATIVE_AI_API_KEY` (Google AI Studio) y `GROQ_API_KEY` (console.groq.com). Nunca se suben al repo.
 5. `npm run dev` y abrir http://localhost:3000/sistema para ver los componentes.
-6. Abrir Claude Code en la raíz del repo (`claude`) y pegar el prompt de arranque de su frente (sección 14).
+6. Abrir Claude Code en la raíz del repo (`claude`) y pegar **su prompt de la sección 14.1**. El agente trabaja solo y al final da una guía de cierre con lo que hay que hacer (normalmente mergear un PR) y cuándo volver a pegar el prompt.
 
 **Tiempo real:** la entrega objetivo es el **martes 1 de diciembre a las 23:59 (Lima)**; la plataforma cierra el miércoles 2 a las 04:00. Lo que no llegue se corta según la sección 12.
 
@@ -136,7 +136,7 @@ Estados: `[ ]` pendiente, `[~]` en curso, `[x]` hecha (con hash corto del commit
 
 ### 4.6 Definition of Done (toda tarea)
 
-- [ ] Está en `main` por un PR revisado por otra persona.
+- [ ] Está en `main` por un PR (aprobado por el revisor si estaba disponible).
 - [ ] Funciona en el link desplegado y en celular.
 - [ ] Se probó con P01 y al menos otro perfil.
 - [ ] Todo en español, sin claves en el código y sin datos reales de menores.
@@ -326,10 +326,10 @@ memoria/
 
 Así no hay conflictos de merge: cada computadora escribe en su archivo, y `ESTADO.md` solo lo actualiza quien hace merge a `main`.
 
-**Al iniciar cada sesión (obligatorio, antes de tocar código):**
+**Al iniciar cada sesión (antes de tocar código):**
 1. Lee `CLAUDE.md`, `memoria/ESTADO.md`, `memoria/DECISIONES.md`, las últimas 3 entradas de tu archivo de frente y tu `specs/<frente>/tareas.md`.
-2. Haz `git pull` de `main`.
-3. Resume en 5 líneas: dónde quedamos, qué tarea sigue, qué bloquea. Espera el "ok" del humano.
+2. Ponte al día con `main` como dice la sección 11.1.
+3. Resume en 5 líneas: dónde quedamos, qué tarea sigue, qué bloquea. Sigue trabajando sin esperar ok (sección 11).
 
 **Al cerrar la sesión, cada 45 minutos o antes de que se llene el contexto:** agrega una entrada a tu archivo y haz commit.
 
@@ -358,9 +358,9 @@ Si la memoria y la spec no coinciden, manda la spec, salvo que haya una decisió
 
 ## 10. GitHub y commits
 
-- **Ramas:** una por tarea con su ID: `hu-02-motor`, `hu-13-dudas`, `sdd-fase-0`.
+- **Ramas:** una por bloque de trabajo (sección 14.2): `a-bloque-1-motor`, `b-bloque-1-api`. Nunca se crea una rama desde otra sin mergear.
 - **Commits:** pequeños y frecuentes (las bases revisan que haya commits dentro del plazo). Formato convencional en español con el ID: `feat(motor): HU-02 puntaje con desglose`, `fix(agente): HU-15 tono con P08`, `docs(sdd): specs del frente C`, `docs(memoria): sesión 4 de B`.
-- **PR:** título con el ID ("HU-02 motor de puntaje"); lo revisa la persona asignada en la sección 6 en menos de 1 hora; merge a `main` como mínimo antes de las 13:00 y antes de las 21:00. Usa `gh` si está disponible.
+- **PR:** uno por bloque, con los IDs en el título. Lo abre el agente y lo mergea el humano con **"Create a merge commit"** (nunca squash), siguiendo la guía de cierre. Si el revisor de la sección 6 está disponible, aprueba antes; si no, se mergea igual (D-012). Merge a `main` como mínimo antes de las 13:00 y antes de las 21:00. Usa `gh` si está disponible.
 - **`main` siempre funciona** y se despliega solo en Vercel. Nunca force push a `main`.
 
 ### 10.1 Sin coautoría de Claude (configurar en la Fase 0)
@@ -389,19 +389,59 @@ if grep -qiE 'co-authored-by:.*(claude|anthropic)|generated with \[?claude|claud
 fi
 ```
 
-3. Antes de cada commit, muestra el mensaje completo al humano. Después de commitear, verifica con `git log -1 --format=%B` que no tenga ninguna firma de IA.
+3. No hace falta pedir ok para cada commit (D-012): el hook bloquea las firmas y, después de commitear, verificas con `git log -1 --format=%B` que no haya ninguna.
 
 ---
 
-## 11. Protocolo de sesión
+## 11. Protocolo de sesión · modo autónomo (D-012)
 
-**Inicio:** leer memoria → `git pull` → resumen de 5 líneas → esperar "ok" → crear o cambiar a la rama de la tarea → marcar la tarea `[~]`.
+El humano pega **un solo prompt corto** (sección 14) y tú haces todo el bloque de trabajo sin pedirle ok. Solo te detienes en los casos de la lista "Detente". Al final le das la **guía de cierre** y él solo hace lo que dice la guía.
 
-**Durante:** una tarea a la vez (máximo 2 en curso por persona); probar con P01 y otro perfil; commits pequeños.
+### 11.1 Inicio (sin esperar ok)
+1. `git status`. Si hay cambios sin commitear de una tarea de tu frente, corre las verificaciones y commitéalos en esa rama.
+2. `git fetch origin`. Decide la rama:
+   - Si estás en una rama de tu frente que **todavía no está en `main`** (su PR sigue abierto o no tiene PR): quédate en ella y haz `git merge origin/main`. Tus commits nuevos se suman al mismo PR.
+   - Si no (estás en `main` o tu rama ya se mergeó): `git checkout main && git pull` y crea la rama del bloque que sigue (nombre en la sección 14.2, p. ej. `a-bloque-2-datos`).
+   - Nunca crees una rama a partir de otra rama sin mergear.
+   - Si encuentras varias ramas o PR abiertos de tu frente (de sesiones anteriores), júntalos en la rama más reciente con `git merge`, deja un solo PR abierto contra `main` y cierra los demás con un comentario que diga dónde quedó su trabajo.
+3. Lee `memoria/ESTADO.md`, `memoria/DECISIONES.md`, las últimas 3 entradas de tu bitácora y tu `specs/<frente>/tareas.md`.
+4. Escribe un resumen de 5 líneas (dónde quedamos, qué bloque y tareas siguen, qué bloquea) y **sigue trabajando sin esperar respuesta**.
 
-**Fin:** pruebas → commit → push → PR → marcar `[x]` con hash → entrada en `memoria/<frente>.md` → si hiciste merge a `main`, actualizar `memoria/ESTADO.md`.
+### 11.2 Trabajo
+- Toma las tareas de tu bloque actual (sección 14.2) en orden. Si una depende de otro frente que aún no está en `main`, usa los mocks.
+- Por cada tarea:
+  1. Márcala `[~]`.
+  2. Implementa.
+  3. Corre `npm test`, `npm run typecheck`, `npm run lint` y `npm run build`.
+  4. Haz commit con mensaje convencional en español y su ID. Sin pedir ok: el hook bloquea firmas de IA, y después verificas con `git log -1 --format=%B`.
+  5. Márcala `[x]` con el hash y haz push.
+- El bloque termina cuando haces todas sus tareas, cuando llevas unas 2 horas o cuando el contexto se está llenando. Lo que pase primero.
 
-**Detente y pregunta si:** la tarea no está en `tareas.md`; necesitas tocar otra carpeta o el contrato; un dato no está en el CSV; la spec contradice a Figma; vas a agregar una dependencia; algo lleva más de 2 horas sin avanzar.
+### 11.3 Detente (y explica en la guía de cierre) solo si
+Necesitas tocar una carpeta de otro frente o algo compartido (`lib/contratos.ts`, `lib/sesion.ts`, `package.json`, `next.config.ts`). Un dato no está en el CSV ni en `data/muestra/`. La spec contradice al Figma. Hace falta una dependencia nueva. Falta una clave o un permiso. Algo lleva más de 2 horas sin avanzar.
+
+En esos casos commitea lo hecho y ve directo al cierre con la pregunta.
+
+### 11.4 Cierre (automático)
+1. Escribe la entrada de la sesión en `memoria/<frente>.md` (formato de la sección 9) y haz commit.
+2. Haz push.
+3. Si la rama no tiene PR, ábrelo contra `main`:
+   - Título con los IDs: "HU-02 HU-03 motor de puntaje y pruebas".
+   - Descripción: qué hace, cómo probarlo, resultado de las 4 verificaciones y "Mergear con *Create a merge commit*, no squash".
+   - Sin firmas de IA.
+4. Termina tu respuesta con la **guía de cierre**, exactamente con este formato:
+
+```markdown
+## Guía de cierre · Computadora <letra> · <fecha hora>
+**Hice:** T-x-xx, T-x-xx · PR #N <enlace> · verificaciones ✔
+**Tu turno (en orden):**
+1. Abre <enlace del PR> → "Merge pull request" → "Create a merge commit" → "Confirm merge" → "Delete branch".
+   (Si <revisor> está disponible, que lo apruebe antes; si no, mergea tú.)
+2. <Solo si hace falta: un paso humano concreto, p. ej. crear una clave o avisar a alguien qué quedó listo.>
+3. Para seguir, escribe /clear y pega otra vez tu prompt de la sección 14.1.
+**Preguntas para ti:** <ninguna, o la pregunta que te detuvo>
+**Siguiente bloque:** <nombre y tareas>
+```
 
 ---
 
@@ -446,82 +486,60 @@ Rúbrica primera ronda: prototipo funcional 25 · problema y reto 20 · uso de a
 
 ## 14. Prompts de arranque (copiar y pegar en Claude Code)
 
-Cada persona pega **solo el suyo**. Los tres son equivalentes en carga: 11 o 12 tareas y 2 o 3 pantallas.
+### 14.1 El prompt de cada persona (siempre el mismo)
 
-### 14.1 Fase 0 (SDD)
+Cada persona pega **solo el suyo**, al empezar y cada vez que la guía de cierre se lo pida (antes, `/clear`). No hay que pegar nada más: el agente sabe qué sigue por `tareas.md` y la memoria.
 
-**Hecha** (rama `sdd-fase-0`, computadora A). No se vuelve a correr. Si hay que cambiar una spec, se hace en un PR pequeño con su decisión en `memoria/DECISIONES.md`.
-
-### 14.2 Computadora A · Luis Fernando Reyes · Datos, Motor y pantallas 06 y 08
-
+**Computadora A · Luis Fernando Reyes**
 ```
-Lee CLAUDE.md, memoria/ESTADO.md, memoria/DECISIONES.md, memoria/A.md, specs/00-constitucion.md,
-specs/01-producto/plan.md y specs/A-datos-motor/ (spec, plan, tareas).
-Eres el agente del frente A (Datos, Motor y pantallas de apoyo). Solo editas: data/, lib/motor/, tests/,
-scripts/, README.md, app/comparar/, app/estudiantes/, components/comparar/, components/estudiantes/
-y docs/pitch/resultados.md.
-Verifica que git config core.hooksPath sea .githooks y que user.name sea el mío. Haz git pull de main.
-Haz el resumen de 5 líneas y espera mi ok. Luego toma la primera tarea pendiente de
-specs/A-datos-motor/tareas.md, en su rama (p. ej. hu-01-csv), con pruebas (npm test) usando P01 y P02.
-El motor va primero (T-A-01 a T-A-05): B y C dependen de él. Las pantallas 06 y 08 replican el Figma con
-los tokens y components/ui, con datos ficticios de data/muestra/ (esFicticio: true) y sin enviar ni guardar
-nada en servidor.
-Antes de cada commit muéstrame el mensaje; commits pequeños sin coautoría de IA.
-Al terminar cada tarea: PR para revisión de Stiv (B), marca la tarea en tareas.md y escribe en memoria/A.md.
+Soy la computadora A (Luis Fernando Reyes, frente A). Lee CLAUDE.md y trabaja en modo autónomo
+según la sección 11 con tu bloque de la sección 14.2. No me pidas ok; al terminar dame la guía de cierre.
 ```
 
-### 14.3 Computadora B · Stiv Celio · Agente IA y pantallas 03 y 07
-
+**Computadora B · Stiv Celio**
 ```
-Lee CLAUDE.md, memoria/ESTADO.md, memoria/DECISIONES.md, memoria/B.md, specs/00-constitucion.md,
-specs/01-producto/plan.md y specs/B-agente-ia/ (spec, plan, tareas).
-Eres el agente del frente B (Agente IA y chats). Solo editas: lib/agente/, prompts/, app/api/,
-app/conversacion/, app/caminos/[id]/dudas/, components/chat/, mocks/respuestas/ y docs/pitch/diagrama-agente.*
-Verifica que git config core.hooksPath sea .githooks y que user.name sea el mío. Haz git pull de main.
-Verifica que .env.local tenga GOOGLE_GENERATIVE_AI_API_KEY y GROQ_API_KEY (no las muestres ni las subas).
-Usa mocks/perfil-P01.json y mocks/recomendaciones-P01.json hasta que el motor real esté en main.
-Haz el resumen de 5 líneas y espera mi ok. Luego toma la primera tarea pendiente de
-specs/B-agente-ia/tareas.md, en su rama (p. ej. hu-04-modelo), probando con P01, P08 y P10.
-Usa AI SDK con Gemini y respaldo Groq (D-002); revisa la documentación en node_modules/ai antes de usar una API.
-El agente nunca inventa carreras: valida cada carreraId y cada etiqueta contra el motor.
-Las pantallas 03 y 07 replican el Figma con los tokens y components/ui.
-Antes de cada commit muéstrame el mensaje; commits pequeños sin coautoría de IA.
-Al terminar cada tarea: PR para revisión de Ricardo (C), marca la tarea en tareas.md y escribe en memoria/B.md.
+Soy la computadora B (Stiv Celio, frente B). Lee CLAUDE.md y trabaja en modo autónomo
+según la sección 11 con tu bloque de la sección 14.2. No me pidas ok; al terminar dame la guía de cierre.
 ```
 
-### 14.4 Computadora C · Ricardo Sulca · Interfaz, deploy y pitch (pantallas 01, 04 y 05)
-
+**Computadora C · Ricardo Sulca**
 ```
-Lee CLAUDE.md, memoria/ESTADO.md, memoria/DECISIONES.md, memoria/C.md, specs/00-constitucion.md,
-specs/01-producto/plan.md y specs/C-interfaz/ (spec, plan, tareas).
-Eres el agente del frente C (Interfaz, deploy y pitch). Solo editas: app/page.tsx, app/layout.tsx,
-app/globals.css, app/fonts/, app/sistema/, app/caminos/page.tsx, app/caminos/[id]/page.tsx (no la carpeta
-dudas/), components/ui/, components/inicio/, components/caminos/, public/ y docs/pitch/ (menos
-resultados.md y diagrama-agente.*).
-Verifica que git config core.hooksPath sea .githooks y que user.name sea el mío. Haz git pull de main.
-La base visual ya existe (tokens en app/globals.css, components/ui, vitrina en /sistema): revísala contra
-la sección 8 y no inventes estilos. Usa el MCP de Figma solo si falta un detalle y anota la llamada.
-Haz el resumen de 5 líneas y espera mi ok. Luego toma la primera tarea pendiente de
-specs/C-interfaz/tareas.md, en su rama (p. ej. hu-09-deploy o hu-17-tarjeta), verificando en escritorio
-(1440) y celular (390) con P01 y P04. Usa los mocks hasta que el motor y /api/* estén en main.
-Antes de cada commit muéstrame el mensaje; commits pequeños sin coautoría de IA.
-Al terminar cada tarea: PR para revisión de Luis Fernando (A), marca la tarea en tareas.md y escribe en memoria/C.md.
+Soy la computadora C (Ricardo Sulca, frente C). Lee CLAUDE.md y trabaja en modo autónomo
+según la sección 11 con tu bloque de la sección 14.2. No me pidas ok; al terminar dame la guía de cierre.
 ```
 
-### 14.5 Cierre de sesión (cualquier computadora)
+### 14.2 Bloques de cada frente
 
-```
-Cierra la sesión: corre npm test, npm run typecheck y npm run lint, haz commit y push de lo pendiente,
-actualiza tareas.md, escribe la entrada de hoy en memoria/<mi frente>.md con el formato de la sección 9
-(incluye el siguiente paso exacto) y muéstrame el último mensaje de commit para confirmar
-que no tiene firmas de IA.
-```
+Un bloque es igual a una rama y un PR. Se hacen en orden; el agente toma el primero que tenga tareas pendientes. Solo edita las carpetas de su frente (sección 5).
 
-### 14.6 Integración (17:00 del martes, una computadora)
+| Frente | Bloque y rama | Tareas | Listo para los demás |
+| --- | --- | --- | --- |
+| A | 1 · `a-bloque-1-motor` | T-A-01 a T-A-05 (01 hecha) | Motor real: B y C dejan los mocks |
+| A | 2 · `a-bloque-2-datos` | T-A-07, T-A-06 | Datos ficticios y herramientas del agente |
+| A | 3 · `a-bloque-3-pantallas` | T-A-08, T-A-09 | Pantallas 06 Comparar y 08 Estudiantes |
+| A | 4 · `a-bloque-4-cierre` | T-A-10, T-A-11 | Tabla de resultados, costo y README |
+| B | 1 · `b-bloque-1-api` | T-B-01 a T-B-05 | `/api/chat`, `/api/recomendar`, `/api/perfiles` |
+| B | 2 · `b-bloque-2-conversacion` | T-B-06, T-B-07 | Pantalla 03 Te conozco |
+| B | 3 · `b-bloque-3-dudas` | T-B-08, T-B-09, T-B-10 | Pantalla 07 Dudas, resumen para papás y cuidado |
+| B | 4 · `b-bloque-4-plan-b` | T-B-11, T-B-12 | Plan B sin API y diagrama |
+| C | 1 · `c-bloque-1-inicio` | T-C-02, T-C-03, T-C-04 (+ T-C-01 guiado) | Inicio y "Probar con un perfil" |
+| C | 2 · `c-bloque-2-caminos` | T-C-05, T-C-06 | Pantallas 04 Caminos y 05 Detalle |
+| C | 3 · `c-bloque-3-movil` | T-C-07, T-C-11 | Responsive fino y voz (Could) |
+| C | 4 · `c-bloque-4-pitch` | T-C-08, T-C-09, T-C-10 | Frases, slides y video (con ayuda humana) |
+
+T-C-01 (Vercel) necesita la cuenta del humano: el agente lo guía paso a paso en la guía de cierre y anota el link en `memoria/ESTADO.md`.
+
+**Revisores:** A lo revisa B, B lo revisa C, C lo revisa A. Si el revisor no está disponible, el dueño del frente mergea igual siguiendo la guía; la revisión puede hacerse después (D-012).
+
+### 14.3 Fase 0 (SDD)
+
+**Hecha** (rama `sdd-fase-0`, computadora A). No se vuelve a correr.
+
+### 14.4 Integración (17:00 del martes, una computadora)
 
 ```
 Lee memoria/ y specs/01-producto/tareas.md. Integra en una rama hu-19-integracion:
 quita los mocks, conecta /api/recomendar al motor real y verifica que los 10 perfiles
 corran de punta a punta en el link de Vercel. Anota en memoria/ESTADO.md qué funciona,
-qué no y el plan B activo. No agregues funciones nuevas.
+qué no y el plan B activo. No agregues funciones nuevas. Al terminar dame la guía de cierre.
 ```
