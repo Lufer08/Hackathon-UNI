@@ -73,3 +73,16 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Bloqueos: Vercel sin link (T-C-01, HU-19 en el link, video). Frases de entrevistas: las tiene que traer el equipo.
 - Pruebas: `npm test` ✔ (86) · typecheck ✔ · lint ✔ · build ✔ · P01 y P02 en Comparar ✔ · agenda completa en 390 px ✔ · clon limpio ✔
 - Llamadas a Figma usadas: 0
+
+## 2026-12-01 16:33 · Ricardo Sulca · turno 4 · paso Q9 (parte que no depende de humanos)
+- Objetivo: adelantar el pitch sin inventar nada.
+- Hecho:
+  - Capturas reales de P01 (y de la conversación de P08) en `docs/pitch/capturas/`.
+  - T-C-09 [~]: borrador de slides de 7 páginas en `docs/pitch/slides/slides.html` → `docs/pitch/slides.pdf`, con los tokens y las fuentes de la app. La slide 2 tiene recuadros amarillos "FRASE REAL PENDIENTE" (b0cf48d).
+  - T-C-10 [~]: `docs/pitch/guion-video.md` (1 minuto con P01, por tiempos) y `docs/pitch/guion-pitch.md` (4 minutos y respuestas a "¿por qué no ML?", "¿quién paga?" y otras, de la propuesta) (053158f).
+  - Plantilla `docs/pitch/frases.md` con el formato y la regla de no inventar.
+- Para regenerar el PDF: `chrome --headless=new --no-pdf-header-footer --print-to-pdf=<ruta>/docs/pitch/slides.pdf file:///<ruta>/docs/pitch/slides/slides.html` (el comando completo está en el comentario del HTML). Si cambian datos, rehacer las capturas.
+- Siguiente paso exacto: pegar las frases reales en `docs/pitch/frases.md` y en la slide 2, regenerar el PDF, revisarlo entre los 3 y grabar el video en el link siguiendo el guion.
+- Bloqueos: Vercel sin link; frases reales (humano).
+- Pruebas: sin cambios de código en este turno (86 pruebas siguen en verde).
+- Llamadas a Figma usadas: 0
