@@ -10,3 +10,13 @@ Solo escribe aquí la computadora A. Entradas nuevas al final, con el formato de
 - Bloqueos / necesito de otro frente: nada para empezar. B debe validar la tabla de mapeo de intereses (D-011).
 - Pruebas: `npm test` ✔ (3) · `npm run typecheck` ✔ · `npm run lint` ✔ · `npm run build` ✔
 - Llamadas a Figma usadas: 0 en esta sesión (el diseño ya estaba resumido en CLAUDE.md).
+
+## 2026-11-30 22:55 · Computadora A · sesión 2
+- Objetivo: T-A-01 (HU-01)
+- Hecho: `lib/motor/csv.ts` (`leerCsv`, `lista`, `cargarCarreras`, `obtenerEtiquetas`) + `lib/motor/index.ts` + `tests/csv.test.ts` · commit 41f770a · PR #2 para revisión de Stiv (B).
+- Decisiones: ninguna nueva.
+- Siguiente paso exacto: T-A-02 en la rama `hu-01b-perfiles`, creada desde `hu-01-csv` (el PR #2 aún no está mergeado; cuando se mergee, actualizar la rama con `main`).
+- Riesgo: en Vercel, `data/*.csv` podría no incluirse en las rutas `/api/*` al leerse con `fs`. Si al probar el deploy falla con ENOENT, proponer en un PR pequeño agregar a `next.config.ts` `outputFileTracingIncludes: { '/*': ['./data/**/*'] }` con la decisión D-012 (archivo compartido: acuerdo de los 3). No se cambia ahora.
+- Bloqueos / necesito de otro frente: revisión del PR #2 (B).
+- Pruebas: `npm test` ✔ (9) · `npm run typecheck` ✔ · `npm run lint` ✔ · `npm run build` ✔
+- Llamadas a Figma usadas: 0
