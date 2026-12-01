@@ -1,0 +1,98 @@
+[
+  {
+    "carreraId": "C27",
+    "nombre": "Desarrollo de Software",
+    "puntaje": 87,
+    "desglose": {
+      "intereses": 40,
+      "notas": 22,
+      "preferencias": 15,
+      "preocupacion": 10
+    },
+    "motivos": [
+      "interés 'programar' coincide",
+      "AD en Matemática, curso relacionado",
+      "dura 3 años: preferías una carrera corta",
+      "pensión desde S/ 0: te preocupa el costo"
+    ],
+    "datos": {
+      "tipo": "Programa técnico",
+      "duracionAnios": 3,
+      "requisitos": [
+        "Secundaria completa",
+        "evaluación de ingreso"
+      ],
+      "salidas": [
+        "Programación",
+        "Soporte de aplicaciones",
+        "Pruebas de software"
+      ],
+      "pensionMin": 0,
+      "pensionMax": 900
+    }
+  },
+  {
+    "carreraId": "C28",
+    "nombre": "Redes y Computación en la Nube",
+    "puntaje": 81,
+    "desglose": {
+      "intereses": 35,
+      "notas": 21,
+      "preferencias": 15,
+      "preocupacion": 10
+    },
+    "motivos": [
+      "interés 'tecnología' coincide",
+      "AD en Matemática y A en Inglés, cursos relacionados",
+      "dura 3 años: preferías una carrera corta",
+      "pensión desde S/ 0: te preocupa el costo"
+    ],
+    "datos": {
+      "tipo": "Programa técnico",
+      "duracionAnios": 3,
+      "requisitos": [
+        "Secundaria completa",
+        "evaluación de ingreso"
+      ],
+      "salidas": [
+        "Administración de redes",
+        "Soporte en la nube",
+        "Infraestructura"
+      ],
+      "pensionMin": 0,
+      "pensionMax": 900
+    }
+  },
+  {
+    "carreraId": "C01",
+    "nombre": "Ingeniería de Sistemas",
+    "puntaje": 76,
+    "desglose": {
+      "intereses": 40,
+      "notas": 23,
+      "preferencias": 3,
+      "preocupacion": 10
+    },
+    "motivos": [
+      "interés 'tecnología' coincide",
+      "AD en Matemática y A en Inglés, cursos relacionados",
+      "dura 5 años: más de lo que preferías",
+      "hay opción pública desde S/ 0"
+    ],
+    "datos": {
+      "tipo": "Carrera universitaria",
+      "duracionAnios": 5,
+      "requisitos": [
+        "Secundaria completa",
+        "examen de admisión"
+      ],
+      "salidas": [
+        "Desarrollo de software",
+        "Análisis de sistemas",
+        "Gestión de proyectos TI"
+      ],
+      "pensionMin": 0,
+      "pensionMax": 2200
+    }
+  }
+]

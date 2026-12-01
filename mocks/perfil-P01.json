@@ -1,0 +1,34 @@
+{
+  "id": "P01",
+  "edad": 16,
+  "grado": "5.° de secundaria",
+  "ciudad": "Lima",
+  "intereses": [
+    "tecnología",
+    "programar"
+  ],
+  "fortalezas": [
+    "lógica",
+    "paciencia"
+  ],
+  "notas": {
+    "Matemática": "AD",
+    "Comunicación": "A",
+    "Ciencia y Tecnología": "A",
+    "Ciencias Sociales": "B",
+    "Inglés": "A",
+    "Arte y Cultura": "B",
+    "Educación para el Trabajo": "B"
+  },
+  "preferencias": {
+    "duracion": "corta",
+    "tipo": "indiferente"
+  },
+  "preferenciaTexto": "carrera corta para trabajar pronto",
+  "presupuestoMensual": 800,
+  "preocupaciones": [
+    "costo"
+  ],
+  "preocupacionTexto": "que la universidad sea muy cara",
+  "_nota": "MOCK de la Fase 0: intereses 'videojuegos' mapeado a 'tecnología' (lista cerrada). El motor real (A) reemplaza este archivo."
+}
