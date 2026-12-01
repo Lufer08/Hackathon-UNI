@@ -1,0 +1,82 @@
+[
+  {
+    "esFicticio": true,
+    "ciudad": "Lima",
+    "region": "Lima",
+    "cercanas": [
+      "Huancayo",
+      "Trujillo"
+    ]
+  },
+  {
+    "esFicticio": true,
+    "ciudad": "Arequipa",
+    "region": "Arequipa",
+    "cercanas": [
+      "Puno",
+      "Cusco"
+    ]
+  },
+  {
+    "esFicticio": true,
+    "ciudad": "Trujillo",
+    "region": "La Libertad",
+    "cercanas": [
+      "Chiclayo",
+      "Lima"
+    ]
+  },
+  {
+    "esFicticio": true,
+    "ciudad": "Cusco",
+    "region": "Cusco",
+    "cercanas": [
+      "Puno",
+      "Arequipa"
+    ]
+  },
+  {
+    "esFicticio": true,
+    "ciudad": "Piura",
+    "region": "Piura",
+    "cercanas": [
+      "Chiclayo",
+      "Trujillo"
+    ]
+  },
+  {
+    "esFicticio": true,
+    "ciudad": "Huancayo",
+    "region": "Junín",
+    "cercanas": [
+      "Lima"
+    ]
+  },
+  {
+    "esFicticio": true,
+    "ciudad": "Iquitos",
+    "region": "Loreto",
+    "cercanas": [
+      "Lima"
+    ],
+    "nota": "Iquitos se conecta con el resto del país por avión o por río: estudiar fuera implica mudarse."
+  },
+  {
+    "esFicticio": true,
+    "ciudad": "Chiclayo",
+    "region": "Lambayeque",
+    "cercanas": [
+      "Trujillo",
+      "Piura"
+    ]
+  },
+  {
+    "esFicticio": true,
+    "ciudad": "Puno",
+    "region": "Puno",
+    "cercanas": [
+      "Arequipa",
+      "Cusco"
+    ]
+  }
+]

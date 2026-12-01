@@ -1,0 +1,5072 @@
+[
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C01-AP",
+    "carreraId": "C01",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-03",
+    "fechaIdeal": "2027-01-27",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C01-BP",
+    "carreraId": "C01",
+    "nombre": "Universidad Pública B",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-08",
+    "fechaIdeal": "2027-02-01",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C01-CR",
+    "carreraId": "C01",
+    "nombre": "Universidad Privada C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 1 000 – 1 600 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-18",
+    "fechaIdeal": "2026-12-14",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C01-DR",
+    "carreraId": "C01",
+    "nombre": "Universidad Privada D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 1 600 – 2 200 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-23",
+    "fechaIdeal": "2026-12-19",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C02-AP",
+    "carreraId": "C02",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-04",
+    "fechaIdeal": "2027-01-28",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C02-EP",
+    "carreraId": "C02",
+    "nombre": "Universidad Pública E",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-09",
+    "fechaIdeal": "2027-02-02",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C02-FR",
+    "carreraId": "C02",
+    "nombre": "Universidad Privada F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 1 100 – 1 750 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-19",
+    "fechaIdeal": "2026-12-15",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C02-GR",
+    "carreraId": "C02",
+    "nombre": "Universidad Privada G",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "S/ 1 750 – 2 400 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-24",
+    "fechaIdeal": "2026-12-20",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C03-AR",
+    "carreraId": "C03",
+    "nombre": "Universidad Privada A",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "S/ 900 – 1 300 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-10",
+    "fechaIdeal": "2026-12-06",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C03-HR",
+    "carreraId": "C03",
+    "nombre": "Universidad Privada H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 1 300 – 1 700 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-15",
+    "fechaIdeal": "2026-12-11",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C03-IR",
+    "carreraId": "C03",
+    "nombre": "Universidad Privada I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 1 700 – 2 100 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-20",
+    "fechaIdeal": "2026-12-16",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C03-BR",
+    "carreraId": "C03",
+    "nombre": "Universidad Privada B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 2 100 – 2 500 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-25",
+    "fechaIdeal": "2026-12-21",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C04-AR",
+    "carreraId": "C04",
+    "nombre": "Universidad Privada A",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "S/ 900 – 1 300 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-11",
+    "fechaIdeal": "2026-12-07",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C04-CR",
+    "carreraId": "C04",
+    "nombre": "Universidad Privada C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 1 300 – 1 650 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-16",
+    "fechaIdeal": "2026-12-12",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C04-DR",
+    "carreraId": "C04",
+    "nombre": "Universidad Privada D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 1 650 – 2 050 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-21",
+    "fechaIdeal": "2026-12-17",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C04-ER",
+    "carreraId": "C04",
+    "nombre": "Universidad Privada E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 2 050 – 2 400 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-26",
+    "fechaIdeal": "2026-12-22",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C05-AP",
+    "carreraId": "C05",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-07",
+    "fechaIdeal": "2027-01-31",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C05-FP",
+    "carreraId": "C05",
+    "nombre": "Universidad Pública F",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-12",
+    "fechaIdeal": "2027-02-05",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C05-GR",
+    "carreraId": "C05",
+    "nombre": "Universidad Privada G",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "S/ 1 000 – 1 600 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-22",
+    "fechaIdeal": "2026-12-18",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C05-HR",
+    "carreraId": "C05",
+    "nombre": "Universidad Privada H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 1 600 – 2 200 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-27",
+    "fechaIdeal": "2026-12-23",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C06-AP",
+    "carreraId": "C06",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-08",
+    "fechaIdeal": "2027-02-01",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C06-IP",
+    "carreraId": "C06",
+    "nombre": "Universidad Pública I",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-13",
+    "fechaIdeal": "2027-02-06",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C06-BR",
+    "carreraId": "C06",
+    "nombre": "Universidad Privada B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 1 050 – 1 700 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-23",
+    "fechaIdeal": "2026-12-19",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C06-CR",
+    "carreraId": "C06",
+    "nombre": "Universidad Privada C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 1 700 – 2 300 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-08",
+    "fechaIdeal": "2026-12-04",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C07-AP",
+    "carreraId": "C07",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-09",
+    "fechaIdeal": "2027-02-02",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C07-DP",
+    "carreraId": "C07",
+    "nombre": "Universidad Pública D",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-14",
+    "fechaIdeal": "2027-02-07",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C07-ER",
+    "carreraId": "C07",
+    "nombre": "Universidad Privada E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 1 100 – 1 750 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-24",
+    "fechaIdeal": "2026-12-20",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C07-FR",
+    "carreraId": "C07",
+    "nombre": "Universidad Privada F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 1 750 – 2 400 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-09",
+    "fechaIdeal": "2026-12-05",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C08-AP",
+    "carreraId": "C08",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-10",
+    "fechaIdeal": "2027-02-03",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C08-GP",
+    "carreraId": "C08",
+    "nombre": "Universidad Pública G",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-15",
+    "fechaIdeal": "2027-02-08",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C08-HR",
+    "carreraId": "C08",
+    "nombre": "Universidad Privada H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 1 000 – 1 600 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-25",
+    "fechaIdeal": "2026-12-21",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C08-IR",
+    "carreraId": "C08",
+    "nombre": "Universidad Privada I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 1 600 – 2 200 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-10",
+    "fechaIdeal": "2026-12-06",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C09-AP",
+    "carreraId": "C09",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-11",
+    "fechaIdeal": "2027-02-04",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C09-BP",
+    "carreraId": "C09",
+    "nombre": "Universidad Pública B",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-16",
+    "fechaIdeal": "2027-02-09",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C09-CR",
+    "carreraId": "C09",
+    "nombre": "Universidad Privada C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 850 – 1 400 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-26",
+    "fechaIdeal": "2026-12-22",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C09-FR",
+    "carreraId": "C09",
+    "nombre": "Universidad Privada F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 1 400 – 1 900 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-11",
+    "fechaIdeal": "2026-12-07",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C10-AP",
+    "carreraId": "C10",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-12",
+    "fechaIdeal": "2027-02-05",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C10-EP",
+    "carreraId": "C10",
+    "nombre": "Universidad Pública E",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-17",
+    "fechaIdeal": "2027-02-10",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C10-FR",
+    "carreraId": "C10",
+    "nombre": "Universidad Privada F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 1 050 – 1 700 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-27",
+    "fechaIdeal": "2026-12-23",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C10-GR",
+    "carreraId": "C10",
+    "nombre": "Universidad Privada G",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "S/ 1 700 – 2 300 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-12",
+    "fechaIdeal": "2026-12-08",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C11-AP",
+    "carreraId": "C11",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "7 años (14 ciclos)",
+    "proximoExamen": "2027-03-13",
+    "fechaIdeal": "2027-02-06",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C11-HP",
+    "carreraId": "C11",
+    "nombre": "Universidad Pública H",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "7 años (14 ciclos)",
+    "proximoExamen": "2027-03-18",
+    "fechaIdeal": "2027-02-11",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C11-IR",
+    "carreraId": "C11",
+    "nombre": "Universidad Privada I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 2 050 – 3 300 al mes",
+    "duracion": "7 años (14 ciclos)",
+    "proximoExamen": "2027-01-08",
+    "fechaIdeal": "2026-12-04",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C11-BR",
+    "carreraId": "C11",
+    "nombre": "Universidad Privada B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 3 300 – 4 500 al mes",
+    "duracion": "7 años (14 ciclos)",
+    "proximoExamen": "2027-01-13",
+    "fechaIdeal": "2026-12-09",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C12-AP",
+    "carreraId": "C12",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-14",
+    "fechaIdeal": "2027-02-07",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C12-CP",
+    "carreraId": "C12",
+    "nombre": "Universidad Pública C",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-19",
+    "fechaIdeal": "2027-02-12",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C12-DR",
+    "carreraId": "C12",
+    "nombre": "Universidad Privada D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 800 – 1 300 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-09",
+    "fechaIdeal": "2026-12-05",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C12-ER",
+    "carreraId": "C12",
+    "nombre": "Universidad Privada E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 1 300 – 1 800 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-14",
+    "fechaIdeal": "2026-12-10",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C13-AP",
+    "carreraId": "C13",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-15",
+    "fechaIdeal": "2027-02-08",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C13-FP",
+    "carreraId": "C13",
+    "nombre": "Universidad Pública F",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-20",
+    "fechaIdeal": "2027-02-13",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C13-GR",
+    "carreraId": "C13",
+    "nombre": "Universidad Privada G",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "S/ 900 – 1 450 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-10",
+    "fechaIdeal": "2026-12-06",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C13-HR",
+    "carreraId": "C13",
+    "nombre": "Universidad Privada H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 1 450 – 2 000 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-15",
+    "fechaIdeal": "2026-12-11",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C14-AP",
+    "carreraId": "C14",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-16",
+    "fechaIdeal": "2027-02-09",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C14-IP",
+    "carreraId": "C14",
+    "nombre": "Universidad Pública I",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-21",
+    "fechaIdeal": "2027-02-14",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C14-BR",
+    "carreraId": "C14",
+    "nombre": "Universidad Privada B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 1 350 – 2 200 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-11",
+    "fechaIdeal": "2026-12-07",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C14-CR",
+    "carreraId": "C14",
+    "nombre": "Universidad Privada C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 2 200 – 3 000 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-16",
+    "fechaIdeal": "2026-12-12",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C15-AP",
+    "carreraId": "C15",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-17",
+    "fechaIdeal": "2027-02-10",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C15-DP",
+    "carreraId": "C15",
+    "nombre": "Universidad Pública D",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-22",
+    "fechaIdeal": "2027-02-15",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C15-ER",
+    "carreraId": "C15",
+    "nombre": "Universidad Privada E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 850 – 1 400 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-12",
+    "fechaIdeal": "2026-12-08",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C15-FR",
+    "carreraId": "C15",
+    "nombre": "Universidad Privada F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 1 400 – 1 900 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-17",
+    "fechaIdeal": "2026-12-13",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C16-AP",
+    "carreraId": "C16",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-18",
+    "fechaIdeal": "2027-02-11",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C16-GP",
+    "carreraId": "C16",
+    "nombre": "Universidad Pública G",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-03",
+    "fechaIdeal": "2027-01-27",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C16-HR",
+    "carreraId": "C16",
+    "nombre": "Universidad Privada H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 950 – 1 550 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-13",
+    "fechaIdeal": "2026-12-09",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C16-IR",
+    "carreraId": "C16",
+    "nombre": "Universidad Privada I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 1 550 – 2 100 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-18",
+    "fechaIdeal": "2026-12-14",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C17-AP",
+    "carreraId": "C17",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-19",
+    "fechaIdeal": "2027-02-12",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C17-IP",
+    "carreraId": "C17",
+    "nombre": "Universidad Pública I",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-04",
+    "fechaIdeal": "2027-01-28",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C17-BR",
+    "carreraId": "C17",
+    "nombre": "Universidad Privada B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 800 – 1 300 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-14",
+    "fechaIdeal": "2026-12-10",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C17-CR",
+    "carreraId": "C17",
+    "nombre": "Universidad Privada C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 1 300 – 1 800 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-19",
+    "fechaIdeal": "2026-12-15",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C18-AP",
+    "carreraId": "C18",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-20",
+    "fechaIdeal": "2027-02-13",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C18-EP",
+    "carreraId": "C18",
+    "nombre": "Universidad Pública E",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-05",
+    "fechaIdeal": "2027-01-29",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C18-FR",
+    "carreraId": "C18",
+    "nombre": "Universidad Privada F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 1 150 – 1 850 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-15",
+    "fechaIdeal": "2026-12-11",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C18-GR",
+    "carreraId": "C18",
+    "nombre": "Universidad Privada G",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "S/ 1 850 – 2 500 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-20",
+    "fechaIdeal": "2026-12-16",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C19-AR",
+    "carreraId": "C19",
+    "nombre": "Universidad Privada A",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "S/ 700 – 1 150 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-26",
+    "fechaIdeal": "2026-12-22",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C19-HR",
+    "carreraId": "C19",
+    "nombre": "Universidad Privada H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 1 150 – 1 550 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-11",
+    "fechaIdeal": "2026-12-07",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C19-IR",
+    "carreraId": "C19",
+    "nombre": "Universidad Privada I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 1 550 – 2 000 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-16",
+    "fechaIdeal": "2026-12-12",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C19-BR",
+    "carreraId": "C19",
+    "nombre": "Universidad Privada B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 2 000 – 2 400 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-21",
+    "fechaIdeal": "2026-12-17",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C20-AR",
+    "carreraId": "C20",
+    "nombre": "Universidad Privada A",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "S/ 700 – 1 150 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-27",
+    "fechaIdeal": "2026-12-23",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C20-CR",
+    "carreraId": "C20",
+    "nombre": "Universidad Privada C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 1 150 – 1 600 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-12",
+    "fechaIdeal": "2026-12-08",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C20-DR",
+    "carreraId": "C20",
+    "nombre": "Universidad Privada D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 1 600 – 2 050 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-17",
+    "fechaIdeal": "2026-12-13",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C20-ER",
+    "carreraId": "C20",
+    "nombre": "Universidad Privada E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 2 050 – 2 500 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-22",
+    "fechaIdeal": "2026-12-18",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C21-AP",
+    "carreraId": "C21",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "6 años (12 ciclos)",
+    "proximoExamen": "2027-03-03",
+    "fechaIdeal": "2027-01-27",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C21-FP",
+    "carreraId": "C21",
+    "nombre": "Universidad Pública F",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "6 años (12 ciclos)",
+    "proximoExamen": "2027-03-08",
+    "fechaIdeal": "2027-02-01",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C21-GR",
+    "carreraId": "C21",
+    "nombre": "Universidad Privada G",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "S/ 1 000 – 1 600 al mes",
+    "duracion": "6 años (12 ciclos)",
+    "proximoExamen": "2027-01-18",
+    "fechaIdeal": "2026-12-14",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C21-HR",
+    "carreraId": "C21",
+    "nombre": "Universidad Privada H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 1 600 – 2 200 al mes",
+    "duracion": "6 años (12 ciclos)",
+    "proximoExamen": "2027-01-23",
+    "fechaIdeal": "2026-12-19",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C22-AP",
+    "carreraId": "C22",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-04",
+    "fechaIdeal": "2027-01-28",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C22-IP",
+    "carreraId": "C22",
+    "nombre": "Universidad Pública I",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-09",
+    "fechaIdeal": "2027-02-02",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C22-BR",
+    "carreraId": "C22",
+    "nombre": "Universidad Privada B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 1 000 – 1 600 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-19",
+    "fechaIdeal": "2026-12-15",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C22-CR",
+    "carreraId": "C22",
+    "nombre": "Universidad Privada C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 1 600 – 2 200 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-24",
+    "fechaIdeal": "2026-12-20",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C23-AP",
+    "carreraId": "C23",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-05",
+    "fechaIdeal": "2027-01-29",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C23-DP",
+    "carreraId": "C23",
+    "nombre": "Universidad Pública D",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-10",
+    "fechaIdeal": "2027-02-03",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C23-ER",
+    "carreraId": "C23",
+    "nombre": "Universidad Privada E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 550 – 900 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-20",
+    "fechaIdeal": "2026-12-16",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C23-FR",
+    "carreraId": "C23",
+    "nombre": "Universidad Privada F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 900 – 1 200 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-25",
+    "fechaIdeal": "2026-12-21",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C24-AP",
+    "carreraId": "C24",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-06",
+    "fechaIdeal": "2027-01-30",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C24-GP",
+    "carreraId": "C24",
+    "nombre": "Universidad Pública G",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-11",
+    "fechaIdeal": "2027-02-04",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C24-HR",
+    "carreraId": "C24",
+    "nombre": "Universidad Privada H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 600 – 950 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-21",
+    "fechaIdeal": "2026-12-17",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C24-IR",
+    "carreraId": "C24",
+    "nombre": "Universidad Privada I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 950 – 1 300 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-26",
+    "fechaIdeal": "2026-12-22",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C25-AP",
+    "carreraId": "C25",
+    "nombre": "Universidad Pública A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-07",
+    "fechaIdeal": "2027-01-31",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C25-BP",
+    "carreraId": "C25",
+    "nombre": "Universidad Pública B",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-03-12",
+    "fechaIdeal": "2027-02-05",
+    "otrasFormasIngreso": [
+      "Primeros puestos de secundaria",
+      "Centro preuniversitario",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Comedor universitario",
+      "Seguro de salud estudiantil",
+      "Bolsa de trabajo"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C25-CR",
+    "carreraId": "C25",
+    "nombre": "Universidad Privada C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 1 200 – 1 950 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-22",
+    "fechaIdeal": "2026-12-18",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C25-DR",
+    "carreraId": "C25",
+    "nombre": "Universidad Privada D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 1 950 – 2 700 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-27",
+    "fechaIdeal": "2026-12-23",
+    "otrasFormasIngreso": [
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C26-AR",
+    "carreraId": "C26",
+    "nombre": "Universidad Privada A",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "S/ 600 – 1 050 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-13",
+    "fechaIdeal": "2026-12-09",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C26-ER",
+    "carreraId": "C26",
+    "nombre": "Universidad Privada E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 1 050 – 1 450 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-18",
+    "fechaIdeal": "2026-12-14",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C26-FR",
+    "carreraId": "C26",
+    "nombre": "Universidad Privada F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 1 450 – 1 900 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-23",
+    "fechaIdeal": "2026-12-19",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "SUNEDU (licenciamiento) y la web oficial de la universidad",
+    "id": "C26-GR",
+    "carreraId": "C26",
+    "nombre": "Universidad Privada G",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "S/ 1 900 – 2 300 al mes",
+    "duracion": "5 años (10 ciclos)",
+    "proximoExamen": "2027-01-08",
+    "fechaIdeal": "2026-12-04",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Evaluación preferente para 5.° de secundaria",
+      "Primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Bolsa de trabajo y prácticas",
+      "Tutoría y apoyo psicológico",
+      "Intercambio estudiantil"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C27-AP",
+    "carreraId": "C27",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-09",
+    "fechaIdeal": "2027-02-02",
+    "otrasFormasIngreso": [
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C27-HP",
+    "carreraId": "C27",
+    "nombre": "Instituto Público H",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-14",
+    "fechaIdeal": "2027-02-07",
+    "otrasFormasIngreso": [
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C27-IR",
+    "carreraId": "C27",
+    "nombre": "Instituto Privado I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 400 – 650 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-19",
+    "fechaIdeal": "2027-01-15",
+    "otrasFormasIngreso": [
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C27-BR",
+    "carreraId": "C27",
+    "nombre": "Instituto Privado B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 650 – 900 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-04",
+    "fechaIdeal": "2026-12-31",
+    "otrasFormasIngreso": [
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C28-AP",
+    "carreraId": "C28",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-10",
+    "fechaIdeal": "2027-02-03",
+    "otrasFormasIngreso": [
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C28-CP",
+    "carreraId": "C28",
+    "nombre": "Instituto Público C",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-15",
+    "fechaIdeal": "2027-02-08",
+    "otrasFormasIngreso": [
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C28-DR",
+    "carreraId": "C28",
+    "nombre": "Instituto Privado D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 400 – 650 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-20",
+    "fechaIdeal": "2027-01-16",
+    "otrasFormasIngreso": [
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C28-ER",
+    "carreraId": "C28",
+    "nombre": "Instituto Privado E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 650 – 900 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-05",
+    "fechaIdeal": "2027-01-01",
+    "otrasFormasIngreso": [
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C29-AP",
+    "carreraId": "C29",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-11",
+    "fechaIdeal": "2027-02-04",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C29-FP",
+    "carreraId": "C29",
+    "nombre": "Instituto Público F",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-16",
+    "fechaIdeal": "2027-02-09",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C29-GR",
+    "carreraId": "C29",
+    "nombre": "Instituto Privado G",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "S/ 300 – 500 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-21",
+    "fechaIdeal": "2027-01-17",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C29-HR",
+    "carreraId": "C29",
+    "nombre": "Instituto Privado H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 500 – 700 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-06",
+    "fechaIdeal": "2027-01-02",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C30-AR",
+    "carreraId": "C30",
+    "nombre": "Instituto Privado A",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "S/ 350 – 500 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-12",
+    "fechaIdeal": "2027-01-08",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C30-IR",
+    "carreraId": "C30",
+    "nombre": "Instituto Privado I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 500 – 650 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-17",
+    "fechaIdeal": "2027-01-13",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C30-BR",
+    "carreraId": "C30",
+    "nombre": "Instituto Privado B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 650 – 750 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-22",
+    "fechaIdeal": "2027-01-18",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C30-CR",
+    "carreraId": "C30",
+    "nombre": "Instituto Privado C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 750 – 900 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-07",
+    "fechaIdeal": "2027-01-03",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C31-AP",
+    "carreraId": "C31",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-13",
+    "fechaIdeal": "2027-02-06",
+    "otrasFormasIngreso": [
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C31-DP",
+    "carreraId": "C31",
+    "nombre": "Instituto Público D",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-18",
+    "fechaIdeal": "2027-02-11",
+    "otrasFormasIngreso": [
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C31-ER",
+    "carreraId": "C31",
+    "nombre": "Instituto Privado E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 450 – 750 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-03",
+    "fechaIdeal": "2026-12-30",
+    "otrasFormasIngreso": [
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C31-FR",
+    "carreraId": "C31",
+    "nombre": "Instituto Privado F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 750 – 1 000 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-08",
+    "fechaIdeal": "2027-01-04",
+    "otrasFormasIngreso": [
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C32-AP",
+    "carreraId": "C32",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-14",
+    "fechaIdeal": "2027-02-07",
+    "otrasFormasIngreso": [
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C32-GP",
+    "carreraId": "C32",
+    "nombre": "Instituto Público G",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-19",
+    "fechaIdeal": "2027-02-12",
+    "otrasFormasIngreso": [
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C32-HR",
+    "carreraId": "C32",
+    "nombre": "Instituto Privado H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 500 – 800 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-04",
+    "fechaIdeal": "2026-12-31",
+    "otrasFormasIngreso": [
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C32-IR",
+    "carreraId": "C32",
+    "nombre": "Instituto Privado I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 800 – 1 100 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-09",
+    "fechaIdeal": "2027-01-05",
+    "otrasFormasIngreso": [
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C33-AP",
+    "carreraId": "C33",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-15",
+    "fechaIdeal": "2027-02-08",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C33-BP",
+    "carreraId": "C33",
+    "nombre": "Instituto Público B",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-20",
+    "fechaIdeal": "2027-02-13",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C33-CR",
+    "carreraId": "C33",
+    "nombre": "Instituto Privado C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 400 – 650 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-05",
+    "fechaIdeal": "2027-01-01",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C33-DR",
+    "carreraId": "C33",
+    "nombre": "Instituto Privado D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 650 – 900 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-10",
+    "fechaIdeal": "2027-01-06",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C34-AP",
+    "carreraId": "C34",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-16",
+    "fechaIdeal": "2027-02-09",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C34-EP",
+    "carreraId": "C34",
+    "nombre": "Instituto Público E",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-21",
+    "fechaIdeal": "2027-02-14",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C34-FR",
+    "carreraId": "C34",
+    "nombre": "Instituto Privado F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 300 – 500 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-06",
+    "fechaIdeal": "2027-01-02",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C34-GR",
+    "carreraId": "C34",
+    "nombre": "Instituto Privado G",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Iquitos",
+    "pensionRef": "S/ 500 – 700 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-11",
+    "fechaIdeal": "2027-01-07",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C35-AP",
+    "carreraId": "C35",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-17",
+    "fechaIdeal": "2027-02-10",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C35-HP",
+    "carreraId": "C35",
+    "nombre": "Instituto Público H",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-22",
+    "fechaIdeal": "2027-02-15",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C35-IR",
+    "carreraId": "C35",
+    "nombre": "Instituto Privado I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 700 – 1 100 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-07",
+    "fechaIdeal": "2027-01-03",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C35-BR",
+    "carreraId": "C35",
+    "nombre": "Instituto Privado B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 1 100 – 1 500 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-12",
+    "fechaIdeal": "2027-01-08",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C36-AP",
+    "carreraId": "C36",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-18",
+    "fechaIdeal": "2027-02-11",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C36-CP",
+    "carreraId": "C36",
+    "nombre": "Instituto Público C",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-03",
+    "fechaIdeal": "2027-01-27",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C36-DR",
+    "carreraId": "C36",
+    "nombre": "Instituto Privado D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 350 – 600 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-08",
+    "fechaIdeal": "2027-01-04",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C36-ER",
+    "carreraId": "C36",
+    "nombre": "Instituto Privado E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 600 – 800 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-13",
+    "fechaIdeal": "2027-01-09",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C37-AP",
+    "carreraId": "C37",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-19",
+    "fechaIdeal": "2027-02-12",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C37-IP",
+    "carreraId": "C37",
+    "nombre": "Instituto Público I",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-04",
+    "fechaIdeal": "2027-01-28",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C37-DR",
+    "carreraId": "C37",
+    "nombre": "Instituto Privado D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 300 – 500 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-09",
+    "fechaIdeal": "2027-01-05",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C37-HR",
+    "carreraId": "C37",
+    "nombre": "Instituto Privado H",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Chiclayo",
+    "pensionRef": "S/ 500 – 700 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-14",
+    "fechaIdeal": "2027-01-10",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C38-AP",
+    "carreraId": "C38",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-20",
+    "fechaIdeal": "2027-02-13",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C38-IP",
+    "carreraId": "C38",
+    "nombre": "Instituto Público I",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-05",
+    "fechaIdeal": "2027-01-29",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C38-BR",
+    "carreraId": "C38",
+    "nombre": "Instituto Privado B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 400 – 650 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-10",
+    "fechaIdeal": "2027-01-06",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C38-CR",
+    "carreraId": "C38",
+    "nombre": "Instituto Privado C",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Trujillo",
+    "pensionRef": "S/ 650 – 900 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-15",
+    "fechaIdeal": "2027-01-11",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C39-AR",
+    "carreraId": "C39",
+    "nombre": "Instituto Privado A",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "S/ 350 – 550 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-21",
+    "fechaIdeal": "2027-01-17",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C39-DR",
+    "carreraId": "C39",
+    "nombre": "Instituto Privado D",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "S/ 550 – 750 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-06",
+    "fechaIdeal": "2027-01-02",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C39-ER",
+    "carreraId": "C39",
+    "nombre": "Instituto Privado E",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Piura",
+    "pensionRef": "S/ 750 – 900 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-11",
+    "fechaIdeal": "2027-01-07",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C39-FR",
+    "carreraId": "C39",
+    "nombre": "Instituto Privado F",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Huancayo",
+    "pensionRef": "S/ 900 – 1 100 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-16",
+    "fechaIdeal": "2027-01-12",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C40-AP",
+    "carreraId": "C40",
+    "nombre": "Instituto Público A",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Lima",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-22",
+    "fechaIdeal": "2027-02-15",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C40-DP",
+    "carreraId": "C40",
+    "nombre": "Instituto Público D",
+    "gestion": "publica",
+    "licenciada": true,
+    "sede": "Cusco",
+    "pensionRef": "Sin pensión (pública)",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-03-07",
+    "fechaIdeal": "2027-01-31",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Exoneración por primeros puestos de secundaria",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Exoneración de matrícula por rendimiento"
+    ],
+    "descuentos": [],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C40-BR",
+    "carreraId": "C40",
+    "nombre": "Instituto Privado B",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Arequipa",
+    "pensionRef": "S/ 400 – 650 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-12",
+    "fechaIdeal": "2027-01-08",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "5 % por pago adelantado del ciclo"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  },
+  {
+    "esFicticio": true,
+    "fuenteSugerida": "MINEDU (licenciamiento de institutos) y la web oficial del instituto",
+    "id": "C40-IR",
+    "carreraId": "C40",
+    "nombre": "Instituto Privado I",
+    "gestion": "privada",
+    "licenciada": true,
+    "sede": "Puno",
+    "pensionRef": "S/ 650 – 900 al mes",
+    "duracion": "3 años (6 semestres)",
+    "proximoExamen": "2027-02-17",
+    "fechaIdeal": "2027-01-13",
+    "otrasFormasIngreso": [
+      "Sin examen de admisión: inscripción con secundaria completa",
+      "Ingreso directo con entrevista",
+      "Traslado externo"
+    ],
+    "becas": [
+      "Beca 18 (PRONABEC), si cumples los requisitos",
+      "Beca por rendimiento académico"
+    ],
+    "descuentos": [
+      "10 % por hermanos estudiando",
+      "Pensión según ingreso familiar"
+    ],
+    "beneficios": [
+      "Prácticas en empresas desde el 3.er semestre",
+      "Bolsa de trabajo",
+      "Certificación por módulos"
+    ],
+    "mallaUrl": "#malla-ficticia"
+  }
+]

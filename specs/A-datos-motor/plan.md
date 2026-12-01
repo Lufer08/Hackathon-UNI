@@ -18,7 +18,9 @@ lib/motor/
   puntaje.ts          # 4 factores + motivos
   preocupacion.ts     # reglas de los 8 tipos
   herramientas.ts     # verCarrera, opcionesCerca, infoBecas, infoExtra, resumenPapas
-  muestra.ts          # lectura de data/muestra/*.json
+  muestra.ts          # data/muestra/*.json importados (sin fs, usable en cliente): infoExtra, opcionesComparadas, estudiantesGuia
+  fechas.ts           # fechaLarga(iso), pura
+scripts/generar-muestra.mjs   # genera data/muestra/ desde el CSV (determinista)
 data/muestra/
   info-carreras.json  # InfoExtraCarrera[] para las 40 carreras (esFicticio: true)
   universidades.json  # OpcionComparada[] (3 a 4 por carrera, nombres genéricos)

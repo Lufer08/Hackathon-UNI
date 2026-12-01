@@ -12,9 +12,9 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: A · depende de: T-A-03 · hecho cuando: `npm test` pasa en CI local
 - [x] T-A-05 · HU-11 · Reglas de preocupación para los 8 tipos y prueba de los 10 perfiles · 51b6eb3
       dueño: A · depende de: T-A-03 · hecho cuando: cada perfil cumple su fila de la tabla de la propuesta
-- [ ] T-A-06 · Herramientas `verCarrera`, `infoBecas`, `infoExtra`, `resumenPapas` · HU-12 `opcionesCerca`
+- [x] T-A-06 · Herramientas `verCarrera`, `infoBecas`, `infoExtra`, `resumenPapas` · HU-12 `opcionesCerca` · 9fb830b
       dueño: A · depende de: T-A-03, T-A-07 · hecho cuando: B puede importarlas desde `lib/motor` y un id inválido da `null`
-- [ ] T-A-07 · Datos ficticios en `data/muestra/` (info-carreras, universidades, estudiantes, opciones-ciudad) con `esFicticio: true`
+- [x] T-A-07 · Datos ficticios en `data/muestra/` (info-carreras, universidades, estudiantes, opciones-ciudad) con `esFicticio: true` · 5e1e627
       dueño: A · depende de: T-A-01 · hecho cuando: `tests/muestra.test.ts` valida ids contra el CSV y la marca ficticia
 - [ ] T-A-08 · HU-29 · Pantalla 06 Comparar universidades funcional (chips, tabla, quitar y agregar hasta 3)
       dueño: A · depende de: T-A-07 · hecho cuando: se ve como el Figma en 1440 y 390 con P01 (C27) y P02 (C12)
