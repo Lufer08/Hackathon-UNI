@@ -91,10 +91,10 @@ export function TarjetaCamino({ numero, recomendacion: r, sueldoRef }: Props) {
           </Dato>
         </div>
         <div className="mt-auto flex flex-col gap-2.5 pt-1 sm:flex-row">
-          <BotonEnlace href={`/caminos/${r.carreraId}`} tamano="M" icono="flecha" className="flex-1">
+          <BotonEnlace href={`/caminos/${r.carreraId}`} tamano="M" icono="flecha" className="w-full sm:flex-1">
             Ver detalle
           </BotonEnlace>
-          <BotonEnlace href={`/caminos/${r.carreraId}/dudas`} tipo="secundario" tamano="M" className="flex-1">
+          <BotonEnlace href={`/caminos/${r.carreraId}/dudas`} tipo="secundario" tamano="M" className="w-full sm:flex-1">
             Tengo dudas
           </BotonEnlace>
         </div>

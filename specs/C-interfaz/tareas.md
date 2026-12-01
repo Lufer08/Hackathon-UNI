@@ -10,9 +10,9 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: C · depende de: — · hecho cuando: `/sistema` muestra la tarjeta igual al Figma con datos de `mocks/recomendaciones-P01.json`
 - [x] T-C-03 · Pantalla 01 Inicio (navbar, hero con foto, sellos, cómo funciona, por qué confiar, llamado, pie con Beca 18)
       dueño: C · depende de: T-C-02 · hecho cuando: se ve como el Figma en 1440 y 390
-- [~] T-C-04 · HU-08 · Menú "Probar con un perfil de ejemplo" (P01 a P10) que salta a `/caminos`
+- [x] T-C-04 · HU-08 · Menú "Probar con un perfil de ejemplo" (P01 a P10) que salta a `/caminos`
       dueño: C · depende de: T-C-03, T-B-05 (mock hasta entonces) · hecho cuando: P01 llega a sus 3 caminos en un clic
-- [ ] T-C-05 · HU-17 · Pantalla 04 Tus 3 caminos (Así te entendí, 3 tarjetas, nota de pesos)
+- [x] T-C-05 · HU-17 · Pantalla 04 Tus 3 caminos (Así te entendí, 3 tarjetas, nota de pesos)
       dueño: C · depende de: T-C-02 · hecho cuando: P01 y P04 se ven bien en celular sin scroll horizontal
 - [ ] T-C-06 · HU-18 · Pantalla 05 Detalle (ficha, sueldo ref., cuándo postular, porqué contraído, pros y contras, lateral)
       dueño: C · depende de: T-C-05, T-A-06 (mock hasta entonces) · hecho cuando: `/caminos/C27` se ve como el Figma y un id inválido muestra el aviso
