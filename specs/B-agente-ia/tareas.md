@@ -20,7 +20,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: T-B-01, T-A-06 (mock hasta entonces) · hecho cuando: "¿cómo se lo explico a mis papás?" da duración, costo, trabajo y Beca 18
 - [x] T-B-09 · Pantalla 07 Dudas (`/caminos/[id]/dudas`): camino elegido, sugerencias, chat, pastillas de datos · 436ab94
       dueño: B · depende de: T-B-08 · hecho cuando: se ve como el Figma en 1440 y 390 con P01 (C27)
-- [ ] T-B-10 · HU-15 + HU-16 · Cuidado del menor (P08) y repreguntas para el indeciso (P10), con tarjeta de cuidado
+- [x] T-B-10 · HU-15 + HU-16 · Cuidado del menor (P08) y repreguntas para el indeciso (P10), con tarjeta de cuidado
       dueño: B · depende de: T-B-02 · hecho cuando: P08 recibe respuesta cuidadosa y P10 llega a 3 caminos sin presión
 - [ ] T-B-11 · HU-23 · Plan B: respuestas guardadas en `mocks/respuestas/` y `DEMO_OFFLINE=1`
       dueño: B · depende de: T-B-04, T-B-08 · hecho cuando: con la API apagada P01 recorre todo el flujo
