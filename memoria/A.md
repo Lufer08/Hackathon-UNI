@@ -20,3 +20,13 @@ Solo escribe aquí la computadora A. Entradas nuevas al final, con el formato de
 - Bloqueos / necesito de otro frente: revisión del PR #2 (B).
 - Pruebas: `npm test` ✔ (9) · `npm run typecheck` ✔ · `npm run lint` ✔ · `npm run build` ✔
 - Llamadas a Figma usadas: 0
+
+## 2026-11-30 23:05 · Computadora A · sesión 2 (cont.)
+- Objetivo: T-A-02 (HU-01b)
+- Hecho: `lib/motor/normalizar.ts` (`perfilesEjemplo`, `perfilEjemplo`, `MAPEO_INTERESES`, `normalizarIntereses`, `normalizarPreferencia`, `normalizarPreocupacion`, `validarPerfil`) + `tests/perfiles.test.ts` · commit 9827c92 · PR #3 (base `main`).
+- HU-01 (PR #2) se mergeó a `main` sin la revisión de Stiv por la hora; él lo revisa mañana. Rama `hu-01-csv` borrada; `hu-01b-perfiles` se actualizó con `origin/main`.
+- Decisiones: mapeo de intereses de D-011 (videojuegos → tecnología, programar · música → creatividad · videos → medios · varias cosas → se descarta, más sinónimos del chat). Falta que B lo valide.
+- Siguiente paso exacto: T-A-03 (motor de 4 factores) en `hu-02-motor`, creada desde `hu-01b-perfiles` mientras el PR #3 no se mergee.
+- Bloqueos / necesito de otro frente: revisión de los PR #2 y #3 (B) y validación del mapeo.
+- Pruebas: `npm test` ✔ (20) · typecheck ✔ · lint ✔ · build ✔
+- Llamadas a Figma usadas: 0
