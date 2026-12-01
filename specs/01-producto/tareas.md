@@ -13,6 +13,23 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
 - [x] T-0-05 · HU-00 · `lib/contratos.ts`, `lib/sesion.ts`, mocks de P01 y prueba de datos · 903b34f
 - [x] T-0-06 · HU-00 · Specs SDD, memoria y CLAUDE.md actualizado (este PR)
 
+## Avance de la cola (modo relevo, CLAUDE.md 14.2)
+
+Lo actualiza quien termina un paso. El detalle de cada tarea (con su hash) está en el `tareas.md` de su frente.
+
+| Paso | Estado | Tareas |
+| --- | --- | --- |
+| Q1 · Inicio y perfil de ejemplo | ✔ hecho | T-B-05, T-C-02, T-C-03, T-C-04 |
+| Q2 · Caminos y detalle | ✔ hecho | T-C-05, T-C-06 |
+| Q3 · Dudas con IA | ✔ hecho | T-B-01, T-B-08, T-B-09 |
+| Q4 · Conversación | en curso | T-B-02, T-B-03, T-B-04, T-B-06, T-B-07, T-B-10 |
+| Q5 · Plan B e integración | pendiente | T-B-11, HU-19 |
+| Q6 · Comparar y Estudiantes | pendiente | T-A-08, T-A-09 |
+| Q7 · Celular fino | pendiente | T-C-07 |
+| Q8 · Cierre técnico | pendiente | T-A-10, T-A-11, T-B-12 |
+| Q9 · Pitch | pendiente | T-C-08, T-C-09, T-C-10 |
+| Q10 · Voz (Could) | pendiente | T-C-11 |
+
 ## Reparto (equitativo: 11 a 12 tareas y 2 o 3 pantallas por persona)
 
 | Frente | Persona | Tareas | Pantallas del Figma |
