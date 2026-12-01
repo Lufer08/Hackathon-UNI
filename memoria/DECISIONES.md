@@ -1,0 +1,54 @@
+# Decisiones
+
+Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una nueva que diga "reemplaza a D-xxx".
+
+## D-001 · 2026-11-30 · Stack
+- Contexto: el plan proponía Next.js + TypeScript en Vercel.
+- Decisión: Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4, desplegado en Vercel. Fuentes Lexend, Figtree y DM Mono incluidas en `app/fonts` (licencia OFL) para no depender de internet. Pruebas con Vitest.
+- Quién: Luis Fernando (A) con OK del equipo · Afecta a: todos
+
+## D-002 · 2026-11-30 · Modelos gratuitos con respaldo
+- Contexto: el reto pide herramientas gratuitas; una sola API es un punto de falla en la demo.
+- Decisión: AI SDK (`ai`) con Gemini (Google AI Studio, capa gratuita) como principal y Groq (capa gratuita) de respaldo ante error o límite. Claves `GOOGLE_GENERATIVE_AI_API_KEY` y `GROQ_API_KEY` solo en `.env.local` y Vercel.
+- Quién: Luis Fernando (A) · Afecta a: B
+
+## D-003 · 2026-11-30 · Dependencias de la Fase 0
+- Decisión: `ai`, `@ai-sdk/google`, `@ai-sdk/groq`, `zod`, `papaparse` (+ tipos) y `vitest`. Cualquier otra dependencia requiere una decisión nueva.
+- Quién: Luis Fernando (A) · Afecta a: todos
+
+## D-004 · 2026-11-30 · Estado solo en el navegador
+- Contexto: "No guardamos tus datos" (principio 4 de la propuesta).
+- Decisión: perfil, recomendaciones, conversación, camino elegido y cita simulada viven en `sessionStorage` (`lib/sesion.ts`). El servidor no guarda nada ni usa base de datos.
+- Quién: Luis Fernando (A) · Afecta a: todos
+
+## D-005 · 2026-11-30 · Comparar y Habla con un estudiante: funcionales con datos ficticios
+- Contexto: el Figma incluye ambas pantallas; no hay datos reales ni tiempo para conseguirlos, y es una demo.
+- Decisión: las dos pantallas son funcionales (filtrar, quitar o agregar opciones, agendar) pero con datos ficticios en `data/muestra/*.json`, cada registro con `esFicticio: true` y etiqueta "Datos ficticios" en pantalla. Nombres genéricos ("Universidad Pública A"), sin ranking. La agenda es simulada: no envía correos ni guarda nada en servidor. El sueldo referencial y las fechas de admisión de la demo también son ficticios.
+- Quién: Luis Fernando (A, PO interino) · Afecta a: A, C
+
+## D-006 · 2026-11-30 · Resumen para papás dentro del chat
+- Contexto: el Figma quitó el botón y el envío por WhatsApp.
+- Decisión: HU-14 se cumple como respuesta del chat de dudas cuando el estudiante lo pide. Sin botón proactivo y sin WhatsApp.
+- Quién: PO · Afecta a: B, C
+
+## D-007 · 2026-11-30 · `/api/resumen-papas` se absorbe en `/api/dudas`
+- Decisión: no existe una ruta aparte; `POST /api/dudas` detecta el pedido y usa `resumenPapas` del motor.
+- Quién: Luis Fernando (A) · Afecta a: B
+
+## D-008 · 2026-11-30 · Reparto equitativo de pantallas y PO interino
+- Contexto: el plan original cargaba todas las pantallas en C; Ricardo no está disponible esta noche.
+- Decisión: A construye 06 Comparar y 08 Estudiantes; B construye 03 Te conozco y 07 Dudas; C construye 01 Inicio (+02), 04 Caminos y 05 Detalle, más deploy y pitch. Carpetas por dueño en `specs/01-producto/plan.md`. Luis Fernando actúa como PO interino hasta que Ricardo retome, y resolvió las diferencias propuesta/Figma como dice `specs/01-producto/alcance-demo.md`.
+- Quién: Luis Fernando (A) · Afecta a: todos
+
+## D-009 · 2026-11-30 · El diseño se replica del Figma
+- Decisión: no se inventan pantallas, colores ni componentes. Todo sale del Figma (E314wzK5jSbGiPDoIcJpqU) y de los tokens ya montados. Los textos de ejemplo del Figma no son datos: en la web, carreras y puntajes salen del CSV y del motor (p. ej., el Figma dice "Redes y Seguridad Informática", pero en el CSV la carrera es C28 "Redes y Computación en la Nube").
+- Quién: Luis Fernando (A) · Afecta a: todos
+
+## D-010 · 2026-11-30 · Contratos ajustados al CSV
+- Decisión: `lib/contratos.ts` usa las columnas reales del CSV: `Carrera` con listas (`requisitos`, `cursosRelacionados`, `interesesAfines`, `salidasLaborales`) y pensiones mínima y máxima; `Perfil` agrega `edad`, `grado`, `fortalezas`, `presupuestoMensual`, `preferenciaTexto` y `preocupacionTexto`; `Recomendacion.datos` lleva listas. Tipos de datos ficticios con `esFicticio: true` (en lugar de `esMuestra`). Se agregan `ChatRequest/Response`, `DudasRequest/Response` y `Cita`.
+- Quién: Luis Fernando (A) · Afecta a: todos
+
+## D-011 · 2026-11-30 · Intereses fuera de la lista cerrada
+- Contexto: algunos perfiles del CSV traen intereses que no están en `intereses_afines` (videojuegos, música, videos, varias cosas, etc.).
+- Decisión: A mantiene una tabla de mapeo explícita en `lib/motor/normalizar.ts` (p. ej., videojuegos → tecnología, programar); lo que no se pueda mapear se descarta. Nunca se agrega una etiqueta nueva. B usa la misma tabla al extraer el perfil.
+- Quién: Luis Fernando (A) · Afecta a: A, B
