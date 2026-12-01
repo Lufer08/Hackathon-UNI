@@ -22,8 +22,8 @@ Lo actualiza quien termina un paso. El detalle de cada tarea (con su hash) está
 | Q1 · Inicio y perfil de ejemplo | ✔ hecho | T-B-05, T-C-02, T-C-03, T-C-04 |
 | Q2 · Caminos y detalle | ✔ hecho | T-C-05, T-C-06 |
 | Q3 · Dudas con IA | ✔ hecho | T-B-01, T-B-08, T-B-09 |
-| Q4 · Conversación | en curso | T-B-02, T-B-03, T-B-04, T-B-06, T-B-07, T-B-10 |
-| Q5 · Plan B e integración | pendiente | T-B-11, HU-19 |
+| Q4 · Conversación | ✔ hecho | T-B-02, T-B-03, T-B-04, T-B-06, T-B-07, T-B-10 |
+| Q5 · Plan B e integración | casi: T-B-11 ✔; HU-19 ✔ en local (10/10), falta repetirlo en el link de Vercel | T-B-11, HU-19 |
 | Q6 · Comparar y Estudiantes | pendiente | T-A-08, T-A-09 |
 | Q7 · Celular fino | pendiente | T-C-07 |
 | Q8 · Cierre técnico | pendiente | T-A-10, T-A-11, T-B-12 |

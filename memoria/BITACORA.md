@@ -38,3 +38,24 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Bloqueos: Vercel sigue sin link (T-C-01, a mano).
 - Pruebas: `npm test` ✔ (72) · typecheck ✔ · lint ✔ · build ✔ · P01 ✔ (flujo completo con Gemini) · P04 ✔ (caminos y detalle en 390 px) · P08 ✔ (dudas con cuidado) · C99 → aviso ✔
 - Llamadas a Figma usadas: 0
+
+## 2026-12-01 15:58 · Ricardo Sulca · turno 2 · pasos Q4 y Q5
+- Objetivo: Q4 (Conversación) y Q5 (plan B e integración).
+- Hecho (todo en `main` con las 4 verificaciones en verde, 85 pruebas):
+  - Avance de la cola Q1 a Q10 en `specs/01-producto/tareas.md` (72a8ec7).
+  - T-B-02 prompt del Momento 1 en `prompts/conversacion.ts` (e4c988a). Los prompts van en `.ts`, no `.md`, para que viajen con el build.
+  - T-B-03 `lib/agente/extraer.ts`: zod, lista cerrada + mapeo D-011 y preocupación tipificada con las reglas del motor (09bbe59).
+  - T-B-06 `lib/agente/explicar.ts`: "Te puede interesar X porque…" desde los motivos, con los hechos en contra aparte ("Ten en cuenta"). En dudas, "¿por qué me lo sugieres?" responde con esto (c94971b).
+  - T-B-04 `/api/chat`: saludo sin modelo, cierre controlado por el servidor, tope de 10 turnos y cuidado garantizado si hay angustia (728e3c1).
+  - T-B-07 `/conversacion`: chips, "Entendí →", panel "Lo que voy entendiendo de ti", tarjeta de cuidado, "Empezar de nuevo" y cierre con los 3 caminos y su explicación (58ee20e). T-B-10 verificado con P08 y P10 (3984a92).
+  - T-B-11 plan B sin IA: entrevista guiada (`lib/agente/offline.ts`, D-016) (f41da82).
+  - HU-19 en local: 10/10 perfiles con `next build` + `next start`.
+- Decisiones: D-016 (plan B con entrevista guiada; reemplaza las respuestas guardadas en `mocks/respuestas/`; spec de HU-23 ajustada).
+- Notas para el siguiente:
+  - Con IA real, P01, P08 y P10 cierran en 6 turnos. Una vez Gemini falló y respondió Groq sin problema.
+  - El servidor de desarrollo se rompe si se corre `npm run build` mientras está vivo (error "Jest worker…"): reiniciarlo.
+  - En celular, el panel "Lo que voy entendiendo" no se muestra; la tarjeta de cuidado sí, dentro del chat. Revisar en T-C-07.
+- Siguiente paso exacto: Q6 · T-A-08 (`/comparar?carrera=`), luego T-A-09 (`/estudiantes`). Los datos ya están en `lib/motor/muestra.ts` (`opcionesComparadas`, `estudiantesGuia`).
+- Bloqueos: Vercel sin link (T-C-01). HU-19 en el link depende de eso.
+- Pruebas: `npm test` ✔ (85) · typecheck ✔ · lint ✔ · build ✔ · P01 ✔ P08 ✔ P10 ✔ (charla con IA y sin IA) · 10/10 en producción local
+- Llamadas a Figma usadas: 0
