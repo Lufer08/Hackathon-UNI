@@ -12,4 +12,14 @@ export {
 export { PESOS_POR_DEFECTO, type Pesos } from "./pesos";
 export { puntuar, puntuarTodas, recomendar } from "./puntaje";
 export { prosContras, type ProsContras } from "./pros-contras";
+export {
+  infoBecas,
+  opcionesCerca,
+  resumenPapas,
+  verCarrera,
+  type InfoBecas,
+  type OpcionesCerca,
+  type ResumenPapas,
+} from "./herramientas";
 export { ciudadMuestra, estudiantesGuia, infoExtra, opcionesComparadas, type CiudadMuestra } from "./muestra";
+export { fechaLarga } from "./fechas";
