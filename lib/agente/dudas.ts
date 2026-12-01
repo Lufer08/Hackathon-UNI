@@ -3,10 +3,11 @@
 import { generateText, Output } from "ai";
 import { z } from "zod";
 import type { Carrera, DudasRequest, DudasResponse, MensajeChat, Perfil } from "../contratos";
-import { infoBecas, infoExtra, opcionesCerca, resumenPapas, verCarrera } from "../motor";
+import { infoBecas, infoExtra, opcionesCerca, puntuar, resumenPapas, verCarrera } from "../motor";
 import { PROMPT_DUDAS } from "../../prompts/dudas";
+import { explicar } from "./explicar";
 import { conRespaldo, SinModeloError } from "./modelo";
-import { esPedidoPapas, hayAngustia, sinTildes } from "./pedidos";
+import { esPedidoPorque, esPedidoPapas, hayAngustia, sinTildes } from "./pedidos";
 
 export { esPedidoPapas, hayAngustia };
 
@@ -139,6 +140,10 @@ export async function responderDuda({ carreraId, pregunta, perfil, historial = [
   const carrera = verCarrera(carreraId);
   if (!carrera) return null;
   if (esPedidoPapas(pregunta)) return { ...respuestaPapas(carreraId, perfil), fuente: "motor" };
+  if (esPedidoPorque(pregunta)) {
+    // HU-06: el porqué sale del desglose del motor, no del modelo.
+    return { respuesta: explicar(puntuar(carrera, perfil)), fuente: "motor" };
+  }
 
   try {
     const { resultado, proveedor } = await conRespaldo((model, abortSignal) =>

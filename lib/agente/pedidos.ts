@@ -13,3 +13,8 @@ export function hayAngustia(pregunta: string): boolean {
     sinTildes(pregunta),
   );
 }
+
+/** "¿Por qué me lo sugieres?" y variantes (HU-06). */
+export function esPedidoPorque(pregunta: string): boolean {
+  return /por ?que (me )?(lo |la |esta |este )?(sugier|recomiend|salio|aparec)/.test(sinTildes(pregunta));
+}

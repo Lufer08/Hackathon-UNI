@@ -12,7 +12,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: T-B-02, T-B-03 · hecho cuando: la ruta responde en local y en la vista previa de Vercel
 - [x] T-B-05 · `POST /api/recomendar` y `GET /api/perfiles` (llaman al motor) · d179c53
       dueño: B · depende de: — · hecho cuando: con P01 devuelve el mismo top 3 que el motor
-- [ ] T-B-06 · HU-06 · Explicación de cada camino desde el desglose (`lib/agente/explicar.ts`)
+- [x] T-B-06 · HU-06 · Explicación de cada camino desde el desglose (`lib/agente/explicar.ts`)
       dueño: B · depende de: T-B-01 · hecho cuando: cada frase cita un factor y no hay carreras fuera del CSV
 - [ ] T-B-07 · Pantalla 03 Te conozco (`/conversacion`): chat, chips, "Entendí →", panel lateral, cierre a `/caminos`
       dueño: B · depende de: T-B-04 · hecho cuando: se ve como el Figma en 1440 y 390 y P01 llega a sus caminos
