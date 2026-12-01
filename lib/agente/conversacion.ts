@@ -7,6 +7,7 @@ import { promptConversacion } from "../../prompts/conversacion";
 import { aPerfil, avance, esquemaTurno, limpiar } from "./extraer";
 import { conRespaldo, SinModeloError } from "./modelo";
 import { hayAngustia } from "./pedidos";
+import { turnoSinModelo } from "./offline";
 import { SALUDO } from "./saludo";
 
 /** Tope de mensajes del estudiante: al llegar, se cierra con lo que haya (plan de B). */
@@ -58,11 +59,9 @@ export async function turnoConversacion(mensajes: MensajeChat[]): Promise<Result
     proveedor = r.proveedor;
   } catch (error) {
     if (!(error instanceof SinModeloError)) console.error("chat:", error);
-    return {
-      respuesta:
-        "Ahora mismo no puedo conversar (el servicio de IA no responde). Mientras tanto, puedes volver al inicio y probar con un perfil de ejemplo para ver cómo funciona.",
-      fuente: "sin-modelo",
-    };
+    // Plan B (D-016): entrevista guiada sin IA con las mismas reglas del motor.
+    const r = turnoSinModelo(mensajes);
+    return { ...r, respuesta: conCuidado(r.respuesta, mensajes), fuente: "sin-modelo" };
   }
 
   const limpio = limpiar(turno.perfil);

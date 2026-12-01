@@ -80,11 +80,38 @@ describe("POST /api/chat", () => {
     expect(r.headers.get("x-rumbo-fuente")).toBe("saludo");
     expect(((await r.json()) as ChatResponse).opciones).toEqual(SALUDO.opciones);
   });
-  it("sin modelo responde con honestidad y no inventa un perfil", async () => {
-    const r = await post({ mensajes: [{ rol: "rumbo", texto: SALUDO.respuesta }, { rol: "estudiante", texto: "me gusta programar" }] });
-    const d = (await r.json()) as ChatResponse;
-    expect(d.perfil).toBeUndefined();
-    expect(d.respuesta).toMatch(/perfil de ejemplo/);
+  /** Simula una charla completa contra la ruta, respondiendo en orden. */
+  async function charla(respuestas: string[]) {
+    const mensajes: { rol: "estudiante" | "rumbo"; texto: string }[] = [];
+    let d = (await (await post({ mensajes })).json()) as ChatResponse;
+    for (const texto of respuestas) {
+      mensajes.push({ rol: "rumbo", texto: d.respuesta }, { rol: "estudiante", texto });
+      d = (await (await post({ mensajes })).json()) as ChatResponse;
+      if (d.perfil) break;
+    }
+    return d;
+  }
+
+  it("plan B (D-016): P01 recorre la charla sin IA y llega a Desarrollo de Software", async () => {
+    const d = await charla(["Videojuegos o tecnología, me gusta programar", "Matemática AD, Comunicación A", "Corta, me da igual el tipo", "Lima", "Que la universidad sea muy cara"]);
+    expect(d.perfil).toBeDefined();
+    expect(validarPerfil(d.perfil!)).toEqual([]);
+    expect(d.perfil).toMatchObject({ ciudad: "Lima", notas: { Matemática: "AD" }, preocupaciones: ["costo"], preferencias: { duracion: "corta" } });
+    expect(recomendar(d.perfil!)[0].carreraId).toBe("C27");
+  });
+  it("plan B: P10 dice que no sabe, recibe una repregunta con ejemplos y llega a 3 caminos", async () => {
+    const mensajes = [{ rol: "rumbo", texto: SALUDO.respuesta }, { rol: "estudiante", texto: "No sé, la verdad" }];
+    const r = (await (await post({ mensajes })).json()) as ChatResponse;
+    expect(r.respuesta).toMatch(/normal/);
+    expect(r.opciones!.length).toBeGreaterThan(2);
+    const d = await charla(["No sé todavía", "Dibujar", "Arte y Cultura A", "Me da igual", "Lima", "Siento que todos ya decidieron menos yo"]);
+    expect(d.perfil!.preocupaciones).toEqual(["indecision"]);
+    expect(recomendar(d.perfil!)).toHaveLength(3);
+  });
+  it("plan B: P08 con presión familiar recibe una respuesta cuidadosa", async () => {
+    const d = await charla(["Me gusta debatir y leer", "Comunicación AD", "Universidad, me da igual la duración", "Chiclayo", "Mis papás quieren que estudie Medicina y siento mucha presión"]);
+    expect(d.respuesta).toMatch(/psicólogo/);
+    expect(d.perfil!.preocupaciones).toEqual(["familia"]);
   });
   it("rechaza cuerpos inválidos", async () => {
     expect((await post({})).status).toBe(400);

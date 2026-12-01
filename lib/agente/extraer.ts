@@ -39,7 +39,7 @@ export type Borrador = Turno["perfil"];
 
 const clave = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
 const CURSO_POR_CLAVE = new Map(CURSOS.map((c) => [clave(c), c]));
-const ALIAS_CURSO: Record<string, string> = {
+export const ALIAS_CURSO: Record<string, string> = {
   matematicas: "Matemática",
   mate: "Matemática",
   lenguaje: "Comunicación",

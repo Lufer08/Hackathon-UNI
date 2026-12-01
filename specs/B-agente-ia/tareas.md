@@ -22,7 +22,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: T-B-08 · hecho cuando: se ve como el Figma en 1440 y 390 con P01 (C27)
 - [x] T-B-10 · HU-15 + HU-16 · Cuidado del menor (P08) y repreguntas para el indeciso (P10), con tarjeta de cuidado
       dueño: B · depende de: T-B-02 · hecho cuando: P08 recibe respuesta cuidadosa y P10 llega a 3 caminos sin presión
-- [ ] T-B-11 · HU-23 · Plan B: respuestas guardadas en `mocks/respuestas/` y `DEMO_OFFLINE=1`
+- [x] T-B-11 · HU-23 · Plan B sin IA con `DEMO_OFFLINE=1` o sin proveedores: entrevista guiada y dudas por palabras clave (D-016)
       dueño: B · depende de: T-B-04, T-B-08 · hecho cuando: con la API apagada P01 recorre todo el flujo
 - [ ] T-B-12 · HU-24 · Diagrama del agente para la slide (`docs/pitch/diagrama-agente.*`)
       dueño: B · depende de: T-B-08 · hecho cuando: C lo tiene en las slides

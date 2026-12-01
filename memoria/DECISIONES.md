@@ -78,3 +78,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: al probar las claves, `gemini-2.5-flash` ya no está disponible para cuentas nuevas (404), `gemini-3.5-flash` devolvía 503 por alta demanda y `llama-3.3-70b-versatile` ya no existe en Groq.
 - Decisión: `lib/agente/modelo.ts` usa `gemini-3.5-flash-lite` (≈1,5 s, salida estructurada OK) y, de respaldo, `openai/gpt-oss-120b` en Groq (≈1 s). Se pueden cambiar con `MODELO_GEMINI` y `MODELO_GROQ` sin tocar código. Cada proveedor tiene 15 s como máximo (`MODELO_ESPERA_MS`); si ninguno responde, se usa el plan B sin IA. Sin dependencias nuevas.
 - Quién: Ricardo Sulca (turno de relevo) · Afecta a: B
+
+## D-016 · 2026-12-01 · Plan B sin IA: entrevista guiada en lugar de respuestas guardadas (cambia HU-23)
+- Contexto: las respuestas guardadas en `mocks/respuestas/` solo cubrían P01, P08 y P10 con textos fijos. Si el estudiante escribía otra cosa, la charla se rompía en la demo.
+- Decisión: con `DEMO_OFFLINE=1`, un 429 o la caída de Gemini y Groq, `/api/chat` hace una entrevista guiada sin IA (`lib/agente/offline.ts`). Son 5 preguntas fijas con chips, en el mismo orden que el prompt. Las respuestas se leen con las reglas del motor: lista cerrada + mapeo D-011, notas por curso, `normalizarPreferencia` y `normalizarPreocupacion`. Intereses y ciudad se repreguntan hasta tenerlos; el resto se repregunta una sola vez y, si no se entiende, queda vacío. Nunca se inventa nada. `/api/dudas` ya respondía sin IA por palabras clave (T-B-08). El cuidado del menor se garantiza igual (`conCuidado`). No hace falta la carpeta `mocks/respuestas/`.
+- Quién: Ricardo Sulca (turno de relevo) · Afecta a: B

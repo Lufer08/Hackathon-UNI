@@ -66,7 +66,7 @@ Cálculo de puntajes (A), datos ficticios (A), landing, caminos y detalle (C). E
 
 ### HU-23 · Plan B sin API (Must)
 - Criterios:
-  - Con `DEMO_OFFLINE=1`, error 429 o caída de ambos proveedores, `/api/chat` y `/api/dudas` responden con respuestas guardadas en `mocks/respuestas/` para P01 (completo), P08 y P10, y con un mensaje honesto para el resto.
+  - Con `DEMO_OFFLINE=1`, error 429 o caída de ambos proveedores, `/api/chat` sigue con una entrevista guiada sin IA (preguntas fijas con chips y lectura con las reglas del motor) y `/api/dudas` responde por palabras clave con los datos del CSV, y dice "No lo sé" cuando no tiene el dato (D-016, reemplaza las respuestas guardadas en `mocks/respuestas/`). Sirve para P01, P08, P10 y cualquier estudiante.
   - `/api/recomendar` no depende del modelo: siempre usa el motor.
   - Con la API apagada, P01 recorre todo el flujo.
 
