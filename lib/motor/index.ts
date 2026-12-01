@@ -11,3 +11,4 @@ export {
 } from "./normalizar";
 export { PESOS_POR_DEFECTO, type Pesos } from "./pesos";
 export { puntuar, puntuarTodas, recomendar } from "./puntaje";
+export { prosContras, type ProsContras } from "./pros-contras";

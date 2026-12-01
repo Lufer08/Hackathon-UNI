@@ -30,3 +30,24 @@ Solo escribe aquí la computadora A. Entradas nuevas al final, con el formato de
 - Bloqueos / necesito de otro frente: revisión de los PR #2 y #3 (B) y validación del mapeo.
 - Pruebas: `npm test` ✔ (20) · typecheck ✔ · lint ✔ · build ✔
 - Llamadas a Figma usadas: 0
+
+## 2026-11-30 23:15 · Computadora A · sesión 2 (cont.)
+- Objetivo: T-A-03 (HU-02) y T-A-04 (HU-03)
+- Hecho: `lib/motor/pesos.ts`, `lib/motor/puntaje.ts` (`puntuar`, `puntuarTodas`, `recomendar`), `lib/motor/preocupacion.ts` (costo y duración) + `tests/motor.test.ts` · commit f9c14b3 · PR #4 (base `main`, rama `hu-02-motor` creada desde `hu-01b-perfiles`).
+- Resultados: P01 → C27 72, C28 72, C01 65 · P02 → C34 93, C12 87, C15 73. Los puntajes reales son más bajos que los del mock (avisado en el PR a B y C).
+- Decisiones: criterios del motor en el PR #4 (intereses = coincidencias / mín(perfil, carrera); "indiferente" no resta; sin notas = neutro, respuesta a la pregunta abierta de la spec).
+- Siguiente paso exacto: T-A-05 (reglas de los 6 tipos que faltan: familia, mudanza, elegir_mal, notas, no_existe_en_ciudad, indecision) y prueba de los 10 perfiles, en `hu-11-preocupacion` desde `hu-02-motor`.
+- Bloqueos / necesito de otro frente: revisión de los PR #2, #3 y #4 (B). Mergear en orden #3 → #4.
+- Pruebas: `npm test` ✔ (29) · typecheck ✔ · lint ✔ · build ✔
+- Llamadas a Figma usadas: 0
+
+## 2026-11-30 23:20 · Computadora A · sesión 3 (modo autónomo, bloque 1)
+- Objetivo: cerrar el bloque 1 (`a-bloque-1-motor`) con T-A-05 (HU-11).
+- Hecho: reglas de los 8 tipos en `lib/motor/preocupacion.ts`, diversidad de áreas para indecisión en `recomendar`, `lib/motor/pros-contras.ts` (`prosContras`, puro) y pruebas de P03 a P10 en `tests/motor.test.ts` · commit 51b6eb3. Spec de HU-11 actualizada con las reglas. Los PR #2 a #4 ya estaban en `main`; la rama `hu-11-preocupacion` se renombró a `a-bloque-1-motor` (D-012).
+- Decisiones: la preocupación solo suma en carreras con algún interés en común (P08 no sube Medicina; P04 no recibe carreras ajenas). El presupuesto no da puntos (el contrato dice que es informativo y no filtra). no_existe_en_ciudad y la parte "en tu ciudad" de mudanza las responde `opcionesCerca` (bloque 2): el CSV no tiene ciudades.
+- Resultados: P03 → C26, C25, C39 · P04 → C40, C20 (solo 2 carreras comparten sus intereses) · P05 → C36, C16, C35 · P06 → C32, C29, C31 · P07 → C09 · P08 → C21, C18 (sin C11) · P09 → C17, C37, C18 · P10 → C22, C19, C26 (3 áreas).
+- Aviso para C: `prosContras` se importa desde `lib/motor/pros-contras` (no desde `lib/motor`, que lee archivos con fs y no va en componentes cliente).
+- Siguiente paso exacto: después del merge, rama `a-bloque-2-datos` desde `main`: T-A-07 (`data/muestra/*.json` + `tests/muestra.test.ts`) y luego T-A-06 (`lib/motor/herramientas.ts` con `verCarrera`, `opcionesCerca`, `infoBecas`, `infoExtra`, `resumenPapas`).
+- Bloqueos / necesito de otro frente: ninguno. B sigue pendiente de validar el mapeo de intereses (D-011).
+- Pruebas: `npm test` ✔ (42) · typecheck ✔ · lint ✔ · build ✔ · los 10 perfiles ✔
+- Llamadas a Figma usadas: 0
