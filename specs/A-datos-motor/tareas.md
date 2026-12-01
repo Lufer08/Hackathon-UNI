@@ -4,7 +4,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
 
 - [x] T-A-01 · HU-01 · Leer los 2 CSV (BOM, listas con `; `) y `obtenerEtiquetas()` · 41f770a (PR #2)
       dueño: A · depende de: — · hecho cuando: `cargarCarreras()` da 40 carreras tipadas y la prueba pasa
-- [ ] T-A-02 · HU-01b · Normalizar P01 a P10 a `Perfil` (mapeo de intereses, preferencias y preocupaciones) y `perfilesEjemplo()`
+- [x] T-A-02 · HU-01b · Normalizar P01 a P10 a `Perfil` (mapeo de intereses, preferencias y preocupaciones) y `perfilesEjemplo()` · 9827c92 (PR #3)
       dueño: A · depende de: T-A-01 · hecho cuando: los 10 perfiles validan y P01 coincide con el mock
 - [ ] T-A-03 · HU-02 · Motor de 4 factores con pesos configurables, desglose y motivos
       dueño: A · depende de: T-A-02 · hecho cuando: P01 tiene C27 en su top 3 y puntaje = suma del desglose
