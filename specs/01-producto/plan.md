@@ -49,6 +49,8 @@ sessionStorage: perfil, recomendaciones, conversación, camino elegido, cita sim
 
 ## Carpetas y dueños
 
+> Desde D-013 (modo relevo) esta tabla indica quién diseñó cada parte; cualquiera con el turno puede continuarla.
+
 | Carpeta o archivo | Dueño |
 | --- | --- |
 | `data/`, `data/muestra/`, `lib/motor/`, `tests/`, `scripts/`, `README.md`, `app/comparar/`, `app/estudiantes/`, `components/comparar/`, `components/estudiantes/`, `docs/pitch/resultados.md` | A · Luis Fernando Reyes |

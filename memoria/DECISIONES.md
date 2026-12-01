@@ -57,3 +57,14 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: pedir ok en cada commit y pasar prompts de un lado a otro confundía al equipo y frenaba el avance.
 - Decisión: cada persona pega siempre el mismo prompt corto (CLAUDE.md 14.1). El agente trabaja un bloque completo (14.2) sin pedir ok: implementa, verifica, commitea, hace push y abre un PR por bloque. Solo se detiene en los casos de la sección 11.3. Al terminar da una guía de cierre: el humano mergea el PR con "Create a merge commit" (nunca squash) y vuelve a pegar su prompt. La revisión de la otra persona se hace si está disponible y no bloquea el merge por el plazo. El hook sigue bloqueando las firmas de IA. El riesgo de Vercel anotado en memoria/A.md, cuando se proponga, tomará el siguiente número libre.
 - Quién: Luis Fernando (A, PO interino) · Afecta a: todos
+
+## D-013 · 2026-12-01 · Modo relevo: una cola para todo el equipo y un turno a la vez (reemplaza la parte de bloques y PR de D-012)
+- Contexto: los tokens de cada persona se acaban en momentos distintos. Con el reparto por frentes, uno se quedaba esperando mientras quedaba trabajo de otro sin hacer.
+- Decisión:
+  - Hay una sola cola ordenada (CLAUDE.md 14.2) y trabaja una persona a la vez, con candado en `memoria/TURNO.md`.
+  - Quien tiene tokens pega el prompt único (14.1). Su Claude toma el turno, sigue desde donde quedó el anterior (`memoria/BITACORA.md`) y puede hacer tareas de cualquier frente.
+  - Hace commits directos a `main`, uno por tarea, solo con `npm test`, typecheck, lint y build en verde. Sin ramas ni PR.
+  - Al terminar suelta el turno y da una guía con el aviso para el grupo.
+  - Si alguien se queda sin tokens a la mitad, lo hecho hasta la última tarea ya está en `main` y el siguiente usa el prompt de relevo.
+  - Se mantienen: sin firmas de IA, no inventar datos, réplica del Figma y datos ficticios con etiqueta.
+- Quién: Luis Fernando (A, PO interino) · Afecta a: todos

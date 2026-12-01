@@ -1,7 +1,7 @@
 # Prompt del agente SDD · Rumbo, orientador vocacional con IA
 
 > **Para el equipo (léanlo una vez, el agente también lo leerá).**
-> Este archivo es el prompt del agente. Claude Code lo lee solo al abrir el proyecto, en cualquier computadora. Cada persona abre Claude Code y pega **su prompt corto de la sección 14.1**; el agente trabaja solo y al final le da una guía de cierre. La memoria compartida vive en la carpeta `memoria/` del repo, así ningún Claude empieza de cero ni se desvía.
+> Este archivo es el prompt del agente. Claude Code lo lee solo al abrir el proyecto, en cualquier computadora. Trabaja **una persona a la vez** (modo relevo, D-013): quien tenga tokens abre Claude Code y pega **el prompt de la sección 14.1**; su Claude toma el turno, sigue la cola del equipo desde donde quedó el anterior y al final le da una guía de cierre. La memoria compartida vive en la carpeta `memoria/` del repo, así ningún Claude empieza de cero ni se desvía.
 
 ---
 
@@ -20,7 +20,7 @@
    ```
 4. Copiar `.env.example` a `.env.local` y poner las claves gratuitas (B las necesita sí o sí; A y C solo para probar el chat): `GOOGLE_GENERATIVE_AI_API_KEY` (Google AI Studio) y `GROQ_API_KEY` (console.groq.com). Nunca se suben al repo.
 5. `npm run dev` y abrir http://localhost:3000/sistema para ver los componentes.
-6. Abrir Claude Code en la raíz del repo (`claude`) y pegar **su prompt de la sección 14.1**. El agente trabaja solo y al final da una guía de cierre con lo que hay que hacer (normalmente mergear un PR) y cuándo volver a pegar el prompt.
+6. Cuando en el grupo avisen "turno libre" (o al empezar, si nadie tiene el turno), abrir Claude Code en la raíz del repo (`claude`) y pegar **el prompt de la sección 14.1**. Claude trabaja solo, hace los commits a tu nombre y al final te da una guía de cierre con lo que hay que avisar al grupo.
 
 **Tiempo real:** la entrega objetivo es el **martes 1 de diciembre a las 23:59 (Lima)**; la plataforma cierra el miércoles 2 a las 04:00. Lo que no llegue se corta según la sección 12.
 
@@ -56,10 +56,10 @@ Cuando dos fuentes se contradigan, gana la de número menor, salvo que `memoria/
 
 ## 3. Reglas inquebrantables
 
-1. **Spec primero, código después.** Ningún cambio de comportamiento sin que esté en `specs/`. Si hace falta algo nuevo: actualiza la spec en un PR pequeño, pide aprobación y recién programa.
+1. **Spec primero, código después.** Ningún cambio de comportamiento sin que esté en `specs/`. Si hace falta algo nuevo: detente, explícalo en la guía de cierre y espera la decisión del equipo antes de programarlo.
 2. **Sin coautoría de Claude.** Nunca agregues `Co-Authored-By: Claude…`, "Generated with Claude Code", enlaces de sesión ni ninguna firma de IA en commits, PRs, issues o código. El autor es la persona de esta computadora (su `git config`). Detalle técnico en la sección 10.
-3. **Un frente, una carpeta.** Solo editas las carpetas de tu frente (sección 6). Si necesitas algo de otro frente, lo anotas en tu memoria como bloqueo y lo pides; no editas su carpeta.
-4. **Lo compartido es sagrado.** `lib/contratos.ts`, `lib/sesion.ts`, `package.json`, `next.config.ts` y `specs/01-producto/` solo cambian con acuerdo de los 3, registrado en `DECISIONES.md`.
+3. **Una persona a la vez** (D-013). Solo trabajas si tienes el turno en `memoria/TURNO.md` (sección 11). Con el turno puedes tomar cualquier tarea de la cola, sea del frente que sea.
+4. **Lo compartido se cambia con cuidado.** `lib/contratos.ts`, `lib/sesion.ts`, `package.json`, `next.config.ts` y `specs/01-producto/` solo cambian si la tarea lo exige, con la decisión registrada en `DECISIONES.md` en el mismo commit y mencionada en la guía de cierre.
 5. **No inventar.** Solo carreras del CSV. Costos, sueldos, fechas, descuentos y universidades que no vengan de datos reales se muestran con su etiqueta: "Referencial", "Datos ficticios", "Datos de muestra" o "No lo sé".
 6. **Cuidar al menor.** No guardar datos personales. No decidir por el estudiante. Si detecta angustia o presión familiar, responder con cuidado y sugerir tutor o psicólogo del colegio. Solo perfiles ficticios; nunca datos reales de menores.
 7. **Neutralidad.** Ninguna universidad paga por aparecer. Sin rankings de "la mejor universidad".
@@ -93,7 +93,7 @@ specs/
 | Fase | Quién | Salida | Tiempo máximo |
 | --- | --- | --- | --- |
 | 0 · SDD | **Hecha** el lunes 30 por la computadora A | `specs/` completo + `memoria/` creada + repo con estructura, base visual, contratos y mocks | Hecha |
-| 1 · Construcción | Cada computadora en su frente | Código de sus tareas, con pruebas y commits; merges antes de las 13:00 | Desde ya hasta las 17:00 del martes |
+| 1 · Construcción | Por turnos, quien tenga tokens (modo relevo, D-013) | La cola Q1 a Q4 en `main`, con pruebas y commits; Q1 a Q3 antes de las 13:00 | Desde ya hasta las 17:00 del martes |
 | 2 · Integración | Los 3 | Flujo real, sin mocks, en el link de Vercel | 17:00 a 20:00 |
 | 3 · Congelamiento | Los 3 | Solo correcciones; README, video y slides | 20:00 a 23:00 |
 
@@ -136,7 +136,7 @@ Estados: `[ ]` pendiente, `[~]` en curso, `[x]` hecha (con hash corto del commit
 
 ### 4.6 Definition of Done (toda tarea)
 
-- [ ] Está en `main` por un PR (aprobado por el revisor si estaba disponible).
+- [ ] Está en `main` con las 4 verificaciones en verde.
 - [ ] Funciona en el link desplegado y en celular.
 - [ ] Se probó con P01 y al menos otro perfil.
 - [ ] Todo en español, sin claves en el código y sin datos reales de menores.
@@ -174,15 +174,17 @@ La tabla completa de dueños está en `specs/01-producto/plan.md`.
 
 **Stack decidido (D-001 a D-003):** Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4 en Vercel; AI SDK con **Gemini** (principal) y **Groq** (respaldo), ambos en capa gratuita; `zod` para salida estructurada; `papaparse` para los CSV; Vitest para pruebas; motor como funciones puras en TypeScript; voz con Web Speech API (opcional). Next.js 16 y AI SDK 7 cambian APIs respecto de versiones anteriores: antes de usar una, revisa su documentación en `node_modules/`.
 
-**Comandos:** `npm run dev` · `npm test` · `npm run typecheck` · `npm run lint` · `npm run build` (los 4 últimos deben pasar antes de cada PR).
+**Comandos:** `npm run dev` · `npm test` · `npm run typecheck` · `npm run lint` · `npm run build` (los 4 últimos deben pasar antes de cada push).
 
 ---
 
 ## 6. Separación por computadoras (frentes)
 
-Cada computadora trabaja **un solo frente**. El reparto es equitativo (D-008): cada persona tiene 11 o 12 tareas y 2 o 3 pantallas del Figma.
+> **Desde D-013 rige el modo relevo:** esta tabla muestra el reparto original (quién diseñó cada parte), pero cualquiera puede tomar cualquier tarea de la cola cuando tiene el turno (secciones 11 y 14.2).
 
-| Computadora | Frente | Pantallas del Figma | Historias | Sus PR los revisa |
+Reparto original (D-008): cada persona tenía 11 o 12 tareas y 2 o 3 pantallas del Figma.
+
+| Computadora | Frente | Pantallas del Figma | Historias | Revisor original |
 | --- | --- | --- | --- | --- |
 | A: Luis Fernando Reyes (@Lufer08) | Datos, Motor y pantallas de apoyo (+ Scrum Master, PO interino) | 06 Comparar · 08 Habla con un estudiante | HU-01, 02, 03, 11, 12, 20, 21, 22, 29, 30 | B |
 | B: Stiv Celio (@Body124235) | Agente IA y chats | 03 Te conozco · 07 Dudas | HU-04, 05, 06, 13, 14, 15, 16, 23, 24 | C |
@@ -190,7 +192,7 @@ Cada computadora trabaja **un solo frente**. El reparto es equitativo (D-008): c
 
 Todos: HU-00 (hecha en la Fase 0), HU-19 (integración real), HU-28 (ensayo del pitch). Las tareas de cada uno están en `specs/<frente>/tareas.md` y el mapa en `specs/01-producto/tareas.md`.
 
-**Cómo se avanza sin esperar a nadie:** B y C usan `mocks/perfil-P01.json` y `mocks/recomendaciones-P01.json` hasta que el motor real esté en `main`. Los componentes base (`components/ui`) ya existen: A y B los usan; si falta una variante, se la piden a C (o la proponen en un PR pequeño que revisa C).
+**El motor real y los datos ficticios ya están en `main`**, así que los mocks solo quedan como respaldo de pruebas. Los componentes base (`components/ui`) ya existen y los usa cualquier pantalla; si falta una variante, se agrega ahí siguiendo el Figma.
 
 ### 6.1 Frente A · Datos, Motor y pantallas de apoyo
 - Cargar los CSV, lista cerrada de etiquetas de intereses y normalización de P01 a P10 (D-011).
@@ -319,22 +321,24 @@ Páginas: `🎨 Sistema de diseño` (Componentes y Fundamentos), `🖥️ Web ·
 
 ```
 memoria/
+  TURNO.md        # candado: quién tiene el turno y qué paso de la cola sigue (D-013)
+  BITACORA.md     # una entrada por turno, de cualquier persona; lo más nuevo al final
   ESTADO.md       # foto actual: qué funciona en el link, qué falta, bloqueos (máx. 40 líneas)
   DECISIONES.md   # D-001, D-002… solo se agregan, nunca se borran
-  A.md  B.md  C.md   # bitácora de cada frente; cada computadora escribe SOLO en la suya
+  A.md  B.md  C.md   # historia de la primera noche; ya no se escriben
 ```
 
-Así no hay conflictos de merge: cada computadora escribe en su archivo, y `ESTADO.md` solo lo actualiza quien hace merge a `main`.
+Como trabaja una sola persona a la vez, no hay conflictos: quien tiene el turno escribe en `TURNO.md`, `BITACORA.md` y, si hace falta, `ESTADO.md`.
 
 **Al iniciar cada sesión (antes de tocar código):**
-1. Lee `CLAUDE.md`, `memoria/ESTADO.md`, `memoria/DECISIONES.md`, las últimas 3 entradas de tu archivo de frente y tu `specs/<frente>/tareas.md`.
-2. Ponte al día con `main` como dice la sección 11.1.
+1. Ponte al día y toma el turno como dice la sección 11.1.
+2. Lee `memoria/ESTADO.md`, `memoria/DECISIONES.md`, las últimas 3 entradas de `memoria/BITACORA.md` y los `tareas.md` del paso de la cola que sigue.
 3. Resume en 5 líneas: dónde quedamos, qué tarea sigue, qué bloquea. Sigue trabajando sin esperar ok (sección 11).
 
-**Al cerrar la sesión, cada 45 minutos o antes de que se llene el contexto:** agrega una entrada a tu archivo y haz commit.
+**Al soltar el turno** (sección 11.4): agrega una entrada en `memoria/BITACORA.md` y haz commit.
 
 ```markdown
-## 2026-12-01 10:40 · Computadora B · sesión 4
+## 2026-12-01 10:40 · Stiv Celio · turno 4 · paso Q3
 - Objetivo: T-B-03 (HU-05)
 - Hecho: extracción de Perfil validada contra etiquetas del CSV (lib/agente/extraer.ts) · commits a1b2c3d, d4e5f6a
 - Decisiones: D-006 (resumen para papás va por /api/dudas)
@@ -358,9 +362,9 @@ Si la memoria y la spec no coinciden, manda la spec, salvo que haya una decisió
 
 ## 10. GitHub y commits
 
-- **Ramas:** una por bloque de trabajo (sección 14.2): `a-bloque-1-motor`, `b-bloque-1-api`. Nunca se crea una rama desde otra sin mergear.
+- **Modo relevo (D-013): sin ramas ni PR.** Quien tiene el turno hace commits directos a `main`, uno por tarea, solo con las 4 verificaciones en verde, y `git pull --rebase` antes de cada push.
 - **Commits:** pequeños y frecuentes (las bases revisan que haya commits dentro del plazo). Formato convencional en español con el ID: `feat(motor): HU-02 puntaje con desglose`, `fix(agente): HU-15 tono con P08`, `docs(sdd): specs del frente C`, `docs(memoria): sesión 4 de B`.
-- **PR:** uno por bloque, con los IDs en el título. Lo abre el agente y lo mergea el humano con **"Create a merge commit"** (nunca squash), siguiendo la guía de cierre. Si el revisor de la sección 6 está disponible, aprueba antes; si no, se mergea igual (D-012). Merge a `main` como mínimo antes de las 13:00 y antes de las 21:00. Usa `gh` si está disponible.
+- **Revisión:** la hace el siguiente turno. Al tomarlo, Claude lee la bitácora y, si ve algo roto del turno anterior, lo arregla primero y lo anota.
 - **`main` siempre funciona** y se despliega solo en Vercel. Nunca force push a `main`.
 
 ### 10.1 Sin coautoría de Claude (configurar en la Fase 0)
@@ -389,58 +393,75 @@ if grep -qiE 'co-authored-by:.*(claude|anthropic)|generated with \[?claude|claud
 fi
 ```
 
-3. No hace falta pedir ok para cada commit (D-012): el hook bloquea las firmas y, después de commitear, verificas con `git log -1 --format=%B` que no haya ninguna.
+3. No hace falta pedir ok para cada commit (D-012, D-013): el hook bloquea las firmas y, después de commitear, verificas con `git log -1 --format=%B` que no haya ninguna.
 
 ---
 
-## 11. Protocolo de sesión · modo autónomo (D-012)
+## 11. Protocolo de sesión · modo relevo (D-013)
 
-El humano pega **un solo prompt corto** (sección 14) y tú haces todo el bloque de trabajo sin pedirle ok. Solo te detienes en los casos de la lista "Detente". Al final le das la **guía de cierre** y él solo hace lo que dice la guía.
+Hay **una sola cola de trabajo para todo el equipo** (sección 14.2) y **trabaja una persona a la vez**. Quien tiene tokens disponibles pega el prompt (sección 14.1). Su Claude toma el turno, sigue desde donde quedó el anterior, hace commits directos a `main` y, al terminar, suelta el turno para el siguiente. No hay ramas, PR ni merges que hacer a mano.
 
-### 11.1 Inicio (sin esperar ok)
-1. `git status`. Si hay cambios sin commitear de una tarea de tu frente, corre las verificaciones y commitéalos en esa rama.
-2. `git fetch origin`. Decide la rama:
-   - Si estás en una rama de tu frente que **todavía no está en `main`** (su PR sigue abierto o no tiene PR): quédate en ella y haz `git merge origin/main`. Tus commits nuevos se suman al mismo PR.
-   - Si no (estás en `main` o tu rama ya se mergeó): `git checkout main && git pull` y crea la rama del bloque que sigue (nombre en la sección 14.2, p. ej. `a-bloque-2-datos`).
-   - Nunca crees una rama a partir de otra rama sin mergear.
-   - Si encuentras varias ramas o PR abiertos de tu frente (de sesiones anteriores), júntalos en la rama más reciente con `git merge`, deja un solo PR abierto contra `main` y cierra los demás con un comentario que diga dónde quedó su trabajo.
-3. Lee `memoria/ESTADO.md`, `memoria/DECISIONES.md`, las últimas 3 entradas de tu bitácora y tu `specs/<frente>/tareas.md`.
-4. Escribe un resumen de 5 líneas (dónde quedamos, qué bloque y tareas siguen, qué bloquea) y **sigue trabajando sin esperar respuesta**.
+El candado es `memoria/TURNO.md`. Lo que cada turno hizo queda en `memoria/BITACORA.md`.
 
-### 11.2 Trabajo
-- Toma las tareas de tu bloque actual (sección 14.2) en orden. Si una depende de otro frente que aún no está en `main`, usa los mocks.
+### 11.1 Tomar el turno (sin esperar ok)
+1. **Lo local.** Corre `git status`. Si hay cambios sin commitear de un turno anterior tuyo que se cortó, no los pierdas: `git stash push -m "respaldo <fecha hora>"`. Avísalo en la guía de cierre.
+2. **Ponte al día.** `git checkout main && git pull`. Si queda una rama o un PR abierto del modo anterior:
+   - Si pasa las 4 verificaciones, mergéala a `main` con `git merge`, haz push y cierra el PR con un comentario.
+   - Si no las pasa, no la mergees y avísalo en la guía.
+3. **Lee `memoria/TURNO.md`.**
+   - **`OCUPADO` por otra persona** (y el prompt no dice que esa persona ya paró): no toques nada. Termina con la guía corta de la sección 11.5.
+   - **`LIBRE`, `OCUPADO` a tu nombre, o el prompt dice que el otro ya paró:** escribe `Estado: OCUPADO`, `Quién:` (tu `git config user.name`), `Desde:` (hora de Lima), el paso de la cola y la tarea en curso. Commit `chore(turno): toma <nombre>` y `git push`. Si el push falla porque alguien empujó antes, haz `git pull` y vuelve a leer este archivo.
+4. **Lee el contexto:** `memoria/ESTADO.md`, `memoria/DECISIONES.md`, las últimas 3 entradas de `memoria/BITACORA.md` y el `tareas.md` de las tareas que vas a hacer.
+5. Escribe un resumen de 5 líneas (dónde quedó el equipo, qué paso y tareas siguen, qué bloquea) y **sigue trabajando sin esperar respuesta**.
+
+### 11.2 Trabajo (commits directos a `main`)
+- Toma las tareas pendientes del primer paso de la cola (14.2) que tenga alguna, en orden. Para saber qué está hecho, mira los `[x]` de los `tareas.md` y la bitácora.
+- Puedes editar cualquier carpeta que la tarea necesite. La sección 5 dice quién la creó, para pedirle ayuda si hace falta. Si cambias algo compartido (`lib/contratos.ts`, `lib/sesion.ts`, `package.json`, `next.config.ts`), registra la decisión en `DECISIONES.md` en el mismo commit.
 - Por cada tarea:
-  1. Márcala `[~]`.
-  2. Implementa.
-  3. Corre `npm test`, `npm run typecheck`, `npm run lint` y `npm run build`.
-  4. Haz commit con mensaje convencional en español y su ID. Sin pedir ok: el hook bloquea firmas de IA, y después verificas con `git log -1 --format=%B`.
-  5. Márcala `[x]` con el hash y haz push.
-- El bloque termina cuando haces todas sus tareas, cuando llevas unas 2 horas o cuando el contexto se está llenando. Lo que pase primero.
+  1. Implementa.
+  2. Corre `npm test`, `npm run typecheck`, `npm run lint` y `npm run build`.
+  3. Marca la tarea `[x]` en su `tareas.md`.
+  4. Actualiza `Tarea en curso` en `TURNO.md` con la siguiente.
+  5. Haz commit con mensaje convencional y el ID de la tarea.
+  6. `git pull --rebase` y `git push`.
+- **Nunca hagas push con una verificación en rojo**, y nunca force push. Así, si se te acaban los tokens a la mitad, todo lo hecho hasta la última tarea ya está en `main` y el siguiente sigue desde ahí.
+- Si terminas el paso y te queda margen, sigue con el siguiente paso de la cola. Para (y suelta el turno) al terminar un paso cuando lleves unas 2 horas o el contexto se esté llenando.
+- Respeta los horarios de la sección 4.2. Desde las 20:00 solo correcciones.
 
-### 11.3 Detente (y explica en la guía de cierre) solo si
-Necesitas tocar una carpeta de otro frente o algo compartido (`lib/contratos.ts`, `lib/sesion.ts`, `package.json`, `next.config.ts`). Un dato no está en el CSV ni en `data/muestra/`. La spec contradice al Figma. Hace falta una dependencia nueva. Falta una clave o un permiso. Algo lleva más de 2 horas sin avanzar.
+### 11.3 Detente (suelta el turno y explica en la guía) solo si
+- Un dato no está en el CSV ni en `data/muestra/`.
+- La spec contradice al Figma.
+- Hace falta una dependencia nueva.
+- Falta una clave o un permiso.
+- Una verificación no pasa y no sabes cómo arreglarla.
+- Algo lleva más de 2 horas sin avanzar.
 
-En esos casos commitea lo hecho y ve directo al cierre con la pregunta.
+Antes de soltar el turno, commitea solo lo que esté en verde.
 
-### 11.4 Cierre (automático)
-1. Escribe la entrada de la sesión en `memoria/<frente>.md` (formato de la sección 9) y haz commit.
-2. Haz push.
-3. Si la rama no tiene PR, ábrelo contra `main`:
-   - Título con los IDs: "HU-02 HU-03 motor de puntaje y pruebas".
-   - Descripción: qué hace, cómo probarlo, resultado de las 4 verificaciones y "Mergear con *Create a merge commit*, no squash".
-   - Sin firmas de IA.
-4. Termina tu respuesta con la **guía de cierre**, exactamente con este formato:
+### 11.4 Soltar el turno (automático)
+1. Agrega tu entrada en `memoria/BITACORA.md` (formato de la sección 9). Incluye el "siguiente paso exacto" y el paso de la cola que sigue.
+2. En `memoria/TURNO.md` pon `Estado: LIBRE`, `Quién: —`, el paso que sigue y la hora.
+3. Si cambió algo visible (pantallas, link de Vercel, plan B), actualiza `memoria/ESTADO.md`.
+4. Commit `chore(turno): suelta <nombre>`, `git pull --rebase` y `git push`.
+5. Termina con la guía de cierre:
 
 ```markdown
-## Guía de cierre · Computadora <letra> · <fecha hora>
-**Hice:** T-x-xx, T-x-xx · PR #N <enlace> · verificaciones ✔
-**Tu turno (en orden):**
-1. Abre <enlace del PR> → "Merge pull request" → "Create a merge commit" → "Confirm merge" → "Delete branch".
-   (Si <revisor> está disponible, que lo apruebe antes; si no, mergea tú.)
-2. <Solo si hace falta: un paso humano concreto, p. ej. crear una clave o avisar a alguien qué quedó listo.>
-3. Para seguir, escribe /clear y pega otra vez tu prompt de la sección 14.1.
-**Preguntas para ti:** <ninguna, o la pregunta que te detuvo>
-**Siguiente bloque:** <nombre y tareas>
+## Guía de cierre · <nombre> · <fecha hora>
+**Hice:** T-x-xx, T-x-xx · commits en main: <hashes> · verificaciones ✔
+**Turno:** LIBRE
+**Copia y pega en el grupo:** "Turno libre. Hice <resumen en una línea>. Sigue <Qx · nombre del paso>. El que tenga tokens, que lo tome."
+**Paso humano (solo si hace falta):** <p. ej. probar el link en el celular, crear una clave, exportar una imagen>
+**Preguntas para ti:** <ninguna, o la que te detuvo>
+```
+
+### 11.5 Si el turno está ocupado
+No cambies nada en el repo. Responde solo esto:
+
+```markdown
+## Turno ocupado
+<Nombre> tiene el turno desde <hora> (su último commit fue a las <hora>).
+- Si está trabajando: espera a que avise "turno libre" y vuelve a pegar tu prompt.
+- Si ya paró (se le acabaron los tokens o se fue): que lo confirme en el grupo y pega el prompt de relevo de la sección 14.1.
 ```
 
 ---
@@ -484,62 +505,45 @@ Rúbrica primera ronda: prototipo funcional 25 · problema y reto 20 · uso de a
 
 ---
 
-## 14. Prompts de arranque (copiar y pegar en Claude Code)
+## 14. Prompts (copiar y pegar en Claude Code)
 
-### 14.1 El prompt de cada persona (siempre el mismo)
+### 14.1 Los únicos dos prompts (iguales para los tres)
 
-Cada persona pega **solo el suyo**, al empezar y cada vez que la guía de cierre se lo pida (antes, `/clear`). No hay que pegar nada más: el agente sabe qué sigue por `tareas.md` y la memoria.
-
-**Computadora A · Luis Fernando Reyes**
+**Prompt normal.** Se pega al empezar y cada vez que alguien avisa "turno libre". Antes, escribe `/clear`.
 ```
-Soy la computadora A (Luis Fernando Reyes, frente A). Lee CLAUDE.md y trabaja en modo autónomo
-según la sección 11 con tu bloque de la sección 14.2. No me pidas ok; al terminar dame la guía de cierre.
+Lee CLAUDE.md y trabaja en modo relevo (sección 11): toma el turno si está libre y continúa la cola
+del equipo desde donde quedó. No me pidas ok; al terminar suelta el turno y dame la guía de cierre.
 ```
 
-**Computadora B · Stiv Celio**
+**Prompt de relevo.** Se usa solo cuando el turno quedó ocupado por alguien que ya paró (se le acabaron los tokens o se fue) y lo confirmó en el grupo. Cambia `<Nombre>` por el nombre de esa persona.
 ```
-Soy la computadora B (Stiv Celio, frente B). Lee CLAUDE.md y trabaja en modo autónomo
-según la sección 11 con tu bloque de la sección 14.2. No me pidas ok; al terminar dame la guía de cierre.
-```
-
-**Computadora C · Ricardo Sulca**
-```
-Soy la computadora C (Ricardo Sulca, frente C). Lee CLAUDE.md y trabaja en modo autónomo
-según la sección 11 con tu bloque de la sección 14.2. No me pidas ok; al terminar dame la guía de cierre.
+<Nombre> ya paró y no va a seguir por ahora. Lee CLAUDE.md, toma su turno en modo relevo (sección 11)
+y continúa desde donde quedó. No me pidas ok; al terminar suelta el turno y dame la guía de cierre.
 ```
 
-### 14.2 Bloques de cada frente
+Claude sabe quién eres por tu `git config user.name`, así que no hace falta decir tu nombre.
 
-Un bloque es igual a una rama y un PR. Se hacen en orden; el agente toma el primero que tenga tareas pendientes. Solo edita las carpetas de su frente (sección 5).
+### 14.2 La cola del equipo (en orden)
 
-| Frente | Bloque y rama | Tareas | Listo para los demás |
+Claude toma el primer paso que tenga tareas pendientes. El orden prioriza que el flujo de P01 funcione de punta a punta en el link lo antes posible.
+
+| Paso | Nombre | Tareas | Con esto queda |
 | --- | --- | --- | --- |
-| A | 1 · `a-bloque-1-motor` | T-A-01 a T-A-05 (01 hecha) | Motor real: B y C dejan los mocks |
-| A | 2 · `a-bloque-2-datos` | T-A-07, T-A-06 | Datos ficticios y herramientas del agente |
-| A | 3 · `a-bloque-3-pantallas` | T-A-08, T-A-09 | Pantallas 06 Comparar y 08 Estudiantes |
-| A | 4 · `a-bloque-4-cierre` | T-A-10, T-A-11 | Tabla de resultados, costo y README |
-| B | 1 · `b-bloque-1-api` | T-B-01 a T-B-05 | `/api/chat`, `/api/recomendar`, `/api/perfiles` |
-| B | 2 · `b-bloque-2-conversacion` | T-B-06, T-B-07 | Pantalla 03 Te conozco |
-| B | 3 · `b-bloque-3-dudas` | T-B-08, T-B-09, T-B-10 | Pantalla 07 Dudas, resumen para papás y cuidado |
-| B | 4 · `b-bloque-4-plan-b` | T-B-11, T-B-12 | Plan B sin API y diagrama |
-| C | 1 · `c-bloque-1-inicio` | T-C-02, T-C-03, T-C-04 (+ T-C-01 guiado) | Inicio y "Probar con un perfil" |
-| C | 2 · `c-bloque-2-caminos` | T-C-05, T-C-06 | Pantallas 04 Caminos y 05 Detalle |
-| C | 3 · `c-bloque-3-movil` | T-C-07, T-C-11 | Responsive fino y voz (Could) |
-| C | 4 · `c-bloque-4-pitch` | T-C-08, T-C-09, T-C-10 | Frases, slides y video (con ayuda humana) |
+| Q1 | Inicio y perfil de ejemplo | T-B-05, T-C-02, T-C-03, T-C-04 | Rutas `/api/recomendar` y `/api/perfiles`; Inicio con el menú P01 a P10 |
+| Q2 | Caminos y detalle | T-C-05, T-C-06 | P01 → 3 caminos → detalle |
+| Q3 | Dudas con IA | T-B-01, T-B-08, T-B-09 | Chat de dudas y resumen para papás (completa el flujo Must) |
+| Q4 | Conversación | T-B-02, T-B-03, T-B-04, T-B-06, T-B-07, T-B-10 | Pantalla 03 Te conozco, explicación y cuidado (P08, P10) |
+| Q5 | Plan B e integración | T-B-11 y HU-19 | Demo sin API y los 10 perfiles probados en el link |
+| Q6 | Comparar y Estudiantes | T-A-08, T-A-09 | Pantallas 06 y 08 con datos ficticios |
+| Q7 | Celular fino | T-C-07 | Responsive revisado en 390 px |
+| Q8 | Cierre técnico | T-A-10, T-A-11, T-B-12 | Tabla de resultados, costo, README y diagrama |
+| Q9 | Pitch | T-C-08, T-C-09, T-C-10 | Frases reales, slides y video (con ayuda humana) |
+| Q10 | Voz (Could) | T-C-11 | Solo si todo lo anterior está hecho a las 14:00 |
 
-T-C-01 (Vercel) necesita la cuenta del humano: el agente lo guía paso a paso en la guía de cierre y anota el link en `memoria/ESTADO.md`.
+**T-C-01 (Vercel)** lo hace una persona a mano con su cuenta. El primer turno después de que exista el link lo anota en `memoria/ESTADO.md`.
 
-**Revisores:** A lo revisa B, B lo revisa C, C lo revisa A. Si el revisor no está disponible, el dueño del frente mergea igual siguiendo la guía; la revisión puede hacerse después (D-012).
+**Horarios:** a las 13:00 deberían estar Q1 a Q3. A las 17:00, Q5. Desde las 20:00, solo correcciones y pitch.
 
 ### 14.3 Fase 0 (SDD)
 
-**Hecha** (rama `sdd-fase-0`, computadora A). No se vuelve a correr.
-
-### 14.4 Integración (17:00 del martes, una computadora)
-
-```
-Lee memoria/ y specs/01-producto/tareas.md. Integra en una rama hu-19-integracion:
-quita los mocks, conecta /api/recomendar al motor real y verifica que los 10 perfiles
-corran de punta a punta en el link de Vercel. Anota en memoria/ESTADO.md qué funciona,
-qué no y el plan B activo. No agregues funciones nuevas. Al terminar dame la guía de cierre.
-```
+**Hecha.** No se vuelve a correr.
