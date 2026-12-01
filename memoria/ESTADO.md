@@ -1,4 +1,4 @@
-# Estado · actualizado 2026-12-01 15:58 por Ricardo Sulca
+# Estado · actualizado 2026-12-01 16:18 por Ricardo Sulca
 
 ## Qué funciona
 - Base Next.js 16 + Tailwind 4 que compila (`npm run build`), con tokens y componentes del Figma en `/sistema`.

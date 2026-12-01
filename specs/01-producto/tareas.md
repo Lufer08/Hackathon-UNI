@@ -24,11 +24,11 @@ Lo actualiza quien termina un paso. El detalle de cada tarea (con su hash) está
 | Q3 · Dudas con IA | ✔ hecho | T-B-01, T-B-08, T-B-09 |
 | Q4 · Conversación | ✔ hecho | T-B-02, T-B-03, T-B-04, T-B-06, T-B-07, T-B-10 |
 | Q5 · Plan B e integración | casi: T-B-11 ✔; HU-19 ✔ en local (10/10), falta repetirlo en el link de Vercel | T-B-11, HU-19 |
-| Q6 · Comparar y Estudiantes | pendiente | T-A-08, T-A-09 |
-| Q7 · Celular fino | pendiente | T-C-07 |
-| Q8 · Cierre técnico | pendiente | T-A-10, T-A-11, T-B-12 |
-| Q9 · Pitch | pendiente | T-C-08, T-C-09, T-C-10 |
-| Q10 · Voz (Could) | pendiente | T-C-11 |
+| Q6 · Comparar y Estudiantes | ✔ hecho | T-A-08, T-A-09 |
+| Q7 · Celular fino | ✔ hecho (falta probar en un celular real) | T-C-07 |
+| Q8 · Cierre técnico | ✔ hecho | T-A-10, T-A-11, T-B-12 |
+| Q9 · Pitch | pendiente: necesita frases reales de entrevistas (humano) | T-C-08, T-C-09, T-C-10 |
+| Q10 · Voz (Could) | fuera: no estaba todo listo a las 14:00 | T-C-11 |
 
 ## Reparto (equitativo: 11 a 12 tareas y 2 o 3 pantallas por persona)
 

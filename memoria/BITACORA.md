@@ -59,3 +59,17 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Bloqueos: Vercel sin link (T-C-01). HU-19 en el link depende de eso.
 - Pruebas: `npm test` ✔ (85) · typecheck ✔ · lint ✔ · build ✔ · P01 ✔ P08 ✔ P10 ✔ (charla con IA y sin IA) · 10/10 en producción local
 - Llamadas a Figma usadas: 0
+
+## 2026-12-01 16:18 · Ricardo Sulca · turno 3 · pasos Q6, Q7 y Q8
+- Objetivo: Q6 (Comparar y Estudiantes), Q7 (celular fino) y Q8 (cierre técnico).
+- Hecho (todo en `main`, 86 pruebas, 4 verificaciones en verde):
+  - T-A-08 `/comparar?carrera=`: chips con los 3 caminos + lista de las 40 carreras; tabla de hasta 3 opciones con quitar y agregar; "Datos ficticios", "Ninguna paga por aparecer", sin ranking y sin sueldo (8842d8f).
+  - T-A-09 `/estudiantes`: tarjetas por carrera y agenda día → hora → pregunta → correo del adulto → permiso → "Cita simulada para la demo". La cita va solo a `sessionStorage` y sin el correo; no hay llamadas a servidor (e6d3b80).
+  - T-C-07 celular: barra fija "Elegir este camino" en el Detalle y resumen de avance en la conversación (1a52664).
+  - T-A-10 `docs/pitch/resultados.md` generado desde el motor con `tests/resultados.test.ts`; la prueba avisa si queda desactualizado (49fe104).
+  - T-B-12 `docs/pitch/diagrama-agente.mmd` + `.png` para la slide (099816f).
+  - T-A-11 `docs/pitch/costo.md` con tokens medidos (≈ 8 000 de entrada y 1 500 de salida por conversación): S/ 0 con la capa gratuita, ≈ S/ 0,02 con Gemini de pago. Precios de agregadores, hay que confirmarlos en las páginas oficiales. README final probado con un clon limpio sin claves: instala, pasa las pruebas, compila y funciona con el plan B (86a1a7f).
+- Siguiente paso exacto: Q9 · T-C-08 (frases reales en `docs/pitch/frases.md`, nunca inventarlas), luego T-C-09 (slides con `docs/pitch/`) y T-C-10 (video).
+- Bloqueos: Vercel sin link (T-C-01, HU-19 en el link, video). Frases de entrevistas: las tiene que traer el equipo.
+- Pruebas: `npm test` ✔ (86) · typecheck ✔ · lint ✔ · build ✔ · P01 y P02 en Comparar ✔ · agenda completa en 390 px ✔ · clon limpio ✔
+- Llamadas a Figma usadas: 0
