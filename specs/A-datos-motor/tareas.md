@@ -16,7 +16,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: A · depende de: T-A-03, T-A-07 · hecho cuando: B puede importarlas desde `lib/motor` y un id inválido da `null`
 - [x] T-A-07 · Datos ficticios en `data/muestra/` (info-carreras, universidades, estudiantes, opciones-ciudad) con `esFicticio: true` · 5e1e627
       dueño: A · depende de: T-A-01 · hecho cuando: `tests/muestra.test.ts` valida ids contra el CSV y la marca ficticia
-- [ ] T-A-08 · HU-29 · Pantalla 06 Comparar universidades funcional (chips, tabla, quitar y agregar hasta 3)
+- [x] T-A-08 · HU-29 · Pantalla 06 Comparar universidades funcional (chips, tabla, quitar y agregar hasta 3)
       dueño: A · depende de: T-A-07 · hecho cuando: se ve como el Figma en 1440 y 390 con P01 (C27) y P02 (C12)
 - [ ] T-A-09 · HU-30 · Pantalla 08 Habla con un estudiante funcional (lista, agenda simulada, confirmación)
       dueño: A · depende de: T-A-07 · hecho cuando: la cita queda solo en `sessionStorage` y no hay llamadas a servidor
