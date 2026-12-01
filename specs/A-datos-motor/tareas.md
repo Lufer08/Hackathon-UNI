@@ -18,7 +18,7 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: A · depende de: T-A-01 · hecho cuando: `tests/muestra.test.ts` valida ids contra el CSV y la marca ficticia
 - [x] T-A-08 · HU-29 · Pantalla 06 Comparar universidades funcional (chips, tabla, quitar y agregar hasta 3) · 8842d8f
       dueño: A · depende de: T-A-07 · hecho cuando: se ve como el Figma en 1440 y 390 con P01 (C27) y P02 (C12)
-- [x] T-A-09 · HU-30 · Pantalla 08 Habla con un estudiante funcional (lista, agenda simulada, confirmación)
+- [x] T-A-09 · HU-30 · Pantalla 08 Habla con un estudiante funcional (lista, agenda simulada, confirmación) · e6d3b80
       dueño: A · depende de: T-A-07 · hecho cuando: la cita queda solo en `sessionStorage` y no hay llamadas a servidor
 - [ ] T-A-10 · HU-20 · Generar desde el motor `docs/pitch/resultados.md` con los 10 perfiles
       dueño: A · depende de: T-A-05 · hecho cuando: la tabla está lista para la slide

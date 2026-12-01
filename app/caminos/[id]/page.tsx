@@ -88,7 +88,7 @@ async function ContenidoDetalle({ params }: { params: Promise<{ id: string }> })
   const beneficios = otros.some((b) => b.startsWith("Beca 18")) ? otros : [beca.nombre, ...otros];
 
   return (
-      <main className="mx-auto flex w-full max-w-[1200px] flex-col gap-6 px-4 py-6 md:px-12 md:py-8">
+      <main className="mx-auto flex w-full max-w-[1200px] flex-col gap-6 px-4 pt-6 pb-28 md:px-12 md:pt-8 lg:pb-8">
         <VolverACaminos />
 
         {/* Hero del camino */}
@@ -232,6 +232,10 @@ async function ContenidoDetalle({ params }: { params: Promise<{ id: string }> })
               </Tarjeta>
             ) : null}
           </aside>
+        </div>
+        {/* Celular: la acción principal siempre a mano (T-C-07) */}
+        <div className="fixed inset-x-0 bottom-0 z-20 border-t border-borde-sutil bg-fondo-base/95 p-4 backdrop-blur lg:hidden">
+          <ElegirCamino carreraId={carrera.id} />
         </div>
       </main>
   );

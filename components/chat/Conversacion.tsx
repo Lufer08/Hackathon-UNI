@@ -12,6 +12,12 @@ import { PanelEntendido, TarjetaCuidado } from "./PanelEntendido";
 // Figma 03 · Te conozco (HU-04). Se monta solo en el navegador: lee y guarda la charla en sessionStorage (D-004).
 
 const AVANCE_VACIO = SALUDO.avance!;
+const RESUMEN = [
+  ["intereses", "Gustos"],
+  ["fortalezas", "Cursos"],
+  ["preferencias", "Preferencias"],
+  ["preocupacion", "Preocupación"],
+] as const;
 
 export function Conversacion() {
   const [mensajes, setMensajes] = useState<MensajeChat[]>(() => {
@@ -89,6 +95,17 @@ export function Conversacion() {
   return (
     <div className="grid items-start gap-6 lg:grid-cols-[1fr_340px]">
       <section aria-label="Conversación" className="flex min-h-[560px] flex-col overflow-hidden rounded-xl border border-borde-sutil bg-fondo-base">
+        {/* Celular: resumen compacto de "Lo que voy entendiendo de ti" (T-C-07) */}
+        <ul aria-label="Lo que voy entendiendo de ti" className="flex flex-wrap gap-x-4 gap-y-1.5 border-b border-borde-sutil px-4 py-3 texto-pie lg:hidden">
+          {RESUMEN.map(([clave, texto]) => {
+            const listo = final ? true : avance[clave];
+            return (
+              <li key={clave} className={`flex items-center gap-1 ${listo ? "text-camino-3-texto" : "text-texto-3"}`}>
+                <Icono nombre={listo ? "check" : "menos"} tamano={14} /> {texto}
+              </li>
+            );
+          })}
+        </ul>
         <div className="flex flex-1 flex-col gap-4 p-4 md:p-6" aria-live="polite">
           {mensajes.map((m, i) =>
             m.rol === "rumbo" ? (
