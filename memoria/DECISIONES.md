@@ -68,3 +68,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
   - Si alguien se queda sin tokens a la mitad, lo hecho hasta la última tarea ya está en `main` y el siguiente usa el prompt de relevo.
   - Se mantienen: sin firmas de IA, no inventar datos, réplica del Figma y datos ficticios con etiqueta.
 - Quién: Luis Fernando (A, PO interino) · Afecta a: todos
+
+## D-014 · 2026-12-01 · Los CSV de data/ se incluyen en el trazado del despliegue
+- Contexto: `lib/motor/csv.ts` lee `data/*.csv` con `fs` en tiempo de ejecución; en Vercel las funciones solo llevan los archivos que Next.js detecta, y una ruta armada con `process.cwd()` puede quedar fuera.
+- Decisión: `next.config.ts` agrega `outputFileTracingIncludes: { "/*": ["./data/**/*"] }`. Sin dependencias nuevas ni cambios en el motor.
+- Quién: Ricardo Sulca (C, turno de relevo) · Afecta a: A, B, C (deploy)
