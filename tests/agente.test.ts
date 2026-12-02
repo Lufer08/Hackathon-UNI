@@ -38,6 +38,11 @@ describe("extracción del perfil (HU-05)", () => {
     expect(l.notas).toEqual({ Matemática: "AD" });
     expect(l.preocupaciones).toEqual(["indecision"]);
   });
+  it("temer una carrera larga no se guarda como preferir una carrera larga (eval HU-39, P02)", () => {
+    const l = limpiar({ ...vacio, duracion: "larga", preocupaciones: ["duracion"] });
+    expect(l.duracion).toBe("indiferente");
+    expect(limpiar({ ...vacio, duracion: "larga", preocupaciones: ["costo"] }).duracion).toBe("larga");
+  });
   it("no cierra el perfil si falta algo, y con el tope completa preferencias pero nunca intereses ni ciudad", () => {
     const parcial = limpiar({ ...vacio, intereses: ["programar"], ciudad: "Lima" });
     expect(avance(parcial)).toEqual({ intereses: true, fortalezas: false, preferencias: false, preocupacion: false });

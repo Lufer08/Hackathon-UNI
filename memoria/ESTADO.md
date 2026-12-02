@@ -1,28 +1,25 @@
-# Estado · actualizado 2026-12-01 22:37 por Luis Fernando Reyes
+# Estado · actualizado 2026-12-02 por Ricardo Sulca (turno 7, rama `final`)
 
-## Qué funciona (en el link y en local; 91 pruebas, typecheck, lint y build en verde)
-- **Las 8 pantallas del Figma:** 01 Inicio (+02 menú P01–P10), 03 Te conozco (`/conversacion`), 04 Tus 3 caminos, 05 Detalle (`/caminos/[id]`), 06 Comparar (`/comparar`), 07 Dudas (`/caminos/[id]/dudas`) y 08 Habla con un estudiante (`/estudiantes`). Probadas en 1440 y 390 px.
-- **Rutas:** `/api/chat`, `/api/perfiles`, `/api/recomendar` y `/api/dudas`. El servidor no guarda nada (D-004).
-- **IA:** Gemini 3.5 Flash Lite → Groq gpt-oss-120b → plan B sin IA (D-015, D-016). Cuidado del menor garantizado sin depender del modelo (P08). P10 recibe repreguntas sin presión.
-- **Motor** (`lib/motor`): 4 factores, 8 preocupaciones, herramientas y datos ficticios en `data/muestra/` (D-005).
-- **HU-19 en el link (17:20):** los 10 perfiles pasan perfil → 3 caminos (iguales a `resultados.md`, ids del CSV) → detalle → dudas → "No lo sé" → resumen para papás con Beca 18. Las 8 pantallas responden 200. En producción responde Gemini (≈1,5 s por turno); P01 cierra la charla en 4 turnos y P08 recibe la respuesta de cuidado.
-- **Registro adaptable (D-018):** si el estudiante escribe formal, Rumbo responde sobrio; si escribe relajado, sigue cercano. Mismos datos y mismo cuidado.
-- **Dudas:** si el modelo da una fecha o un sueldo sin decir que es ficticio, el servidor agrega el aviso (regla 12).
-- **Entregables en `docs/pitch/`:** `resultados.md` (generado desde el motor; la prueba avisa si queda desactualizado), `costo.md` (tokens medidos; ≈ S/ 0,02 con Gemini de pago, precios por confirmar), `diagrama-agente.png`, borrador `slides.pdf` (7 páginas), `guion-video.md`, `guion-pitch.md` y la plantilla `frases.md`.
-- **README final** probado con un clon limpio sin claves.
-- Se trabaja en **modo relevo** (D-013): una cola, un turno a la vez, commits directos a `main`.
+## Ramas (D-019)
+- `main` congelada en el tag `entrega-r1` (934253c): es lo que se entregó en la ronda 1 y sigue en https://hackathon-uni.vercel.app.
+- `final`: todo lo nuevo de la fase final. Vercel le da un link de **Preview**; para que tenga IA hay que activar las variables de entorno también para Preview (paso humano).
 
-## Qué falta (todo depende de personas)
-- **Frases reales (T-C-08):** en `docs/pitch/frases.md` y en la slide 2. Después regenerar el PDF (comando en `docs/pitch/slides/slides.html`).
-- **Slides (T-C-09):** revisión de los 3.
-- **Video (T-C-10):** grabarlo en el link con `docs/pitch/guion-video.md` y enlazarlo en el README.
-- **Celular real (T-C-07):** abrir https://hackathon-uni.vercel.app en un teléfono y recorrer P01.
-- **Ensayos (HU-28)** a las 20:00 y 22:00, con `docs/pitch/guion-pitch.md`.
-- **Repo:** hacerlo público o compartirlo con el jurado antes de entregar.
-- **Voz (Q10, Could):** fuera, porque no estaba todo listo a las 14:00.
+## Qué funciona en `final` (pruebas, typecheck, lint y build en verde)
+- **Ronda 1 completa:** las 8 pantallas del Figma, los 10 perfiles, plan B sin IA, registro adaptable (D-018).
+- **Dudas como agente con herramientas (HU-31):** compara carreras, busca alternativas, dónde estudiar, simula escenarios y Beca 18; muestra "Rumbo consultó: …". Con plan B también compara.
+- **Simulador "¿Y si…?" (HU-32)** en Tus 3 caminos (`/api/simular`): preocupación, duración, tipo y ciudad, con lo que sube, baja o entra.
+- **Caminos en vivo (HU-33)** en Te conozco: "Por ahora, tus caminos serían…".
+- **Voz (HU-27):** dictado en Te conozco y Dudas con Web Speech API (Chrome/Edge; falta probar en celular real).
+- **Hoja de ruta (HU-34)** `/caminos/[id]/ruta`: pasos según el perfil, marcables e imprimibles.
+- **Resumen para la familia (HU-35)** `/resumen?carrera=&ciudad=`: compartir (Web Share o copiar) e imprimir, sin servidor.
+- **Canal colegios (HU-36, HU-37):** código anónimo `RUMBO1-…` → panel del tutor `/tutor` (aula de ejemplo en `/tutor?ejemplo=1`, CSV, ideas para la tutoría) y página `/colegios`.
+- **Impacto (HU-38):** `/api/evento`, "¿Te ayudó Rumbo?" y `/impacto`. Apagado hasta poner las variables de Upstash.
+- **Confianza (HU-39 a HU-41):** `npm run eval` → `docs/pitch/evals.md`; protocolo de crisis sin modelo (la línea de ayuda solo se muestra si se verifica en `data/fuentes/ayuda.json`); app instalable, "Saltar al contenido" y límite de 30 pedidos por minuto por IP en memoria.
 
-## Link desplegado
-- https://hackathon-uni.vercel.app (T-C-01 ✔). `main` se despliega solo.
+## Qué falta
+- **T-F-13 datos reales:** esperando fuentes (prompt en la guía del turno 7).
+- **T-F-14 pitch de la final:** slides, video y guion con lo nuevo.
+- Pasos humanos en `specs/F-final/tareas.md`: Vercel Preview, Upstash, celular real (voz, compartir, instalar), fecha y bases de la final, piloto con un colegio.
 
 ## Plan B activo
-- Con `DEMO_OFFLINE=1`, o si fallan Gemini y Groq, `/api/chat` hace una entrevista guiada sin IA y `/api/dudas` responde con los datos del CSV. `/api/recomendar` nunca usa IA.
+- Con `DEMO_OFFLINE=1`, o si fallan Gemini y Groq, todo responde sin IA con los datos del CSV. Las crisis y el resumen para papás nunca pasan por el modelo.

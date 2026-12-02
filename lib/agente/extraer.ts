@@ -67,7 +67,8 @@ export function limpiar(b: Borrador) {
     intereses: normalizarIntereses(b.intereses),
     fortalezas: b.fortalezas.map((f) => f.trim()).filter(Boolean).slice(0, 5),
     notas,
-    duracion: b.duracion,
+    // Temer una carrera larga no es preferirla: el modelo a veces copia "larga" de la preocupación (eval HU-39, P02).
+    duracion: b.duracion === "larga" && preocupaciones.includes("duracion") ? "indiferente" : b.duracion,
     tipo: b.tipo,
     ciudad: b.ciudad?.trim() || null,
     preocupaciones,

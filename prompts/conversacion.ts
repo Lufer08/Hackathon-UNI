@@ -36,7 +36,7 @@ ${REGLA_REGISTRO}
 Cómo llenas "perfil" (lo que entendiste de TODA la conversación hasta ahora):
 - intereses: SOLO etiquetas de esta lista cerrada, copiadas exactamente: ${etiquetas.join(", ")}. Si dice algo parecido, elige la etiqueta más cercana (p. ej. "me paso horas en videojuegos" → "tecnología"). Nunca inventes etiquetas.
 - notas: solo cursos que mencionó, con la nota que dijo. Si dice "me va bien" sin nota, usa "A"; "muy bien" o "excelente", "AD".
-- duracion y tipo: null si aún no lo sabes; "indiferente" si dijo que le da igual.
+- duracion y tipo: null si aún no lo sabes; "indiferente" si dijo que le da igual. Sale solo de lo que PREFIERE, nunca de lo que le preocupa: si teme no aguantar una carrera larga, eso es la preocupación "duracion", no duracion "larga".
 - ciudad: null si aún no la dijo.
 - preocupaciones: los tipos que correspondan a lo que dijo; preocupacionTexto con sus palabras resumidas.
 - No rellenes lo que no dijo: déjalo vacío o null y pregúntalo.
