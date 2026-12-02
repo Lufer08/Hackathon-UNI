@@ -10,13 +10,13 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       hecho cuando: el panel muestra "Por ahora" desde el primer interés, con IA y sin IA
 - [x] T-F-04 · HU-27 · Voz en Te conozco y Dudas (Q14) · e86685b · falta probarlo con micrófono real (paso humano)
       hecho cuando: en Chrome se dicta un mensaje; en un navegador sin soporte el botón no aparece
-- [x] T-F-05 · HU-34 · Mi hoja de ruta `/caminos/[id]/ruta` (Q15) · probado P01, P04, P08, P09
+- [x] T-F-05 · HU-34 · Mi hoja de ruta `/caminos/[id]/ruta` (Q15) · 912aaf9 · probado P01, P04, P08, P09
       hecho cuando: P01, P08 y P09 ven pasos distintos según su preocupación; se marcan y se imprimen
 - [x] T-F-06 · HU-35 · Resumen compartible `/resumen` (Q15) · probado en 390 px; compartir en celular real: paso humano
       hecho cuando: el link abre el resumen sin sesión; compartir e imprimir funcionan
-- [ ] T-F-07 · HU-36 · Código anónimo y panel del tutor `/tutor` (Q16)
+- [x] T-F-07 · HU-36 · Código anónimo y panel del tutor `/tutor` (Q16) · `/tutor?ejemplo=1` abre el aula de los 10 perfiles
       hecho cuando: los códigos de los 10 perfiles pegados juntos dan el resumen del aula y el CSV
-- [ ] T-F-08 · HU-37 · Página `/colegios` (Q16)
+- [x] T-F-08 · HU-37 · Página `/colegios` (Q16)
       hecho cuando: se llega desde Inicio y explica la sesión de 45 min, privacidad y costo
 - [ ] T-F-09 · HU-38 · Medición anónima `/api/evento`, "¿Te ayudó?" e `/impacto` (Q17)
       hecho cuando: sin variables no mide y no falla; con Upstash suma contadores por día

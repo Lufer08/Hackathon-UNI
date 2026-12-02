@@ -1,19 +1,21 @@
 "use client";
 
 import { useMontado } from "@/components/caminos/useMontado";
+import { CodigoTutor } from "@/components/tutor/CodigoTutor";
 import { Boton, BotonEnlace, Etiqueta, Icono } from "@/components/ui";
 import type { Perfil } from "@/lib/contratos";
 import type { HojaDeRuta as Ruta } from "@/lib/motor/ruta";
 import { sesion } from "@/lib/sesion";
 import Link from "next/link";
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 // HU-34 · Mi hoja de ruta (D-020: diseñada en código con los tokens del sistema). Los pasos los arma el motor
 // (/api/ruta); lo que marcas vive solo en esta pestaña (sessionStorage).
 
-export function HojaDeRuta({ carreraId, extra }: { carreraId: string; extra?: ReactNode }) {
+export function HojaDeRuta({ carreraId }: { carreraId: string }) {
   const montado = useMontado();
   const perfil = useMemo<Perfil | null>(() => (montado ? sesion.leerPerfil() : null), [montado]);
+  const recomendaciones = useMemo(() => (montado ? sesion.leerRecomendaciones() : null), [montado]);
   const [ruta, setRuta] = useState<Ruta | null>(null);
   const [error, setError] = useState(false);
   const [hechos, setHechos] = useState<string[] | null>(null);
@@ -111,7 +113,7 @@ export function HojaDeRuta({ carreraId, extra }: { carreraId: string; extra?: Re
           );
         })}
       </ol>
-      {extra}
+      {recomendaciones?.length ? <CodigoTutor perfil={perfil} recomendaciones={recomendaciones} /> : null}
       <p className="flex items-center gap-1.5 texto-pie text-texto-3">
         <Icono nombre="candado" tamano={14} /> Lo que marcas se guarda solo en esta pestaña y se borra al cerrarla.
       </p>

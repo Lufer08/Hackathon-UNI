@@ -8,11 +8,14 @@ export function NavbarInicio() {
       <div className="mx-auto flex h-[72px] max-w-[1200px] items-center justify-between gap-6 px-4 md:px-12">
         <Logo />
         <nav aria-label="Secciones del inicio" className="hidden items-center gap-1 lg:flex">
-          <Link href="#como-funciona" className="rounded-full px-3.5 py-2 texto-s font-semibold text-texto-2 hover:bg-fondo-superficie">
+          <Link href="/#como-funciona" className="rounded-full px-3.5 py-2 texto-s font-semibold text-texto-2 hover:bg-fondo-superficie">
             Cómo funciona
           </Link>
-          <Link href="#por-que-confiar" className="rounded-full px-3.5 py-2 texto-s font-semibold text-texto-2 hover:bg-fondo-superficie">
+          <Link href="/#por-que-confiar" className="rounded-full px-3.5 py-2 texto-s font-semibold text-texto-2 hover:bg-fondo-superficie">
             Por qué confiar
+          </Link>
+          <Link href="/colegios" className="rounded-full px-3.5 py-2 texto-s font-semibold text-texto-2 hover:bg-fondo-superficie">
+            Para colegios
           </Link>
         </nav>
         <div className="flex items-center gap-3">

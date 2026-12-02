@@ -152,6 +152,9 @@ export default function Inicio() {
             <p className="texto-s text-texto-3">
               Prototipo del equipo @ALTOKE para el hackathon (track IA y Educación). Los perfiles de ejemplo son ficticios.
             </p>
+            <a href="/colegios" className="flex w-fit items-center gap-1.5 texto-s font-semibold text-primario hover:underline">
+              ¿Eres tutor o director? Rumbo para colegios <Icono nombre="flecha" tamano={16} />
+            </a>
           </div>
           <div className="flex max-w-md flex-col gap-2 rounded-xl bg-sol-suave p-5">
             <span className="flex items-center gap-2 texto-s font-semibold text-texto-sol">
