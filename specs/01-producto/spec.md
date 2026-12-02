@@ -14,7 +14,7 @@ Orientador vocacional con IA para estudiantes de 4.° y 5.° de secundaria (trac
 
 ## Recorrido: 4 momentos
 
-1. **Te conozco** (`/conversacion`): chat normalmente de 6 a 10 turnos que arma el perfil (intereses, fortalezas, preferencias, preocupación); admite hasta 14 mensajes del estudiante si hace preguntas espontáneas (D-019). Atajo: menú "Probar con un perfil de ejemplo" (P01 a P10).
+1. **Te conozco** (`/conversacion`): chat normalmente de 6 a 10 turnos que arma el perfil (intereses, fortalezas, preferencias, preocupación); admite hasta 14 mensajes del estudiante si hace preguntas espontáneas (D-020). Atajo: menú "Probar con un perfil de ejemplo" (P01 a P10).
 2. **Tus 3 caminos** (`/caminos`): resumen "Así te entendí" y 3 tarjetas con puntaje, porqué en una línea y datos del CSV.
 3. **Detalle** (`/caminos/[id]`): ficha, sueldo referencial, cuándo postular, porqué contraído, pros y contras, beneficios y descuentos, dónde estudiar.
 4. **Dudas** (`/caminos/[id]/dudas`): chat sobre el camino elegido; responde con datos, marca lo referencial, dice "No lo sé" y, si el estudiante lo pide, arma el resumen para sus papás.
@@ -37,7 +37,7 @@ Secciones de apoyo (navbar): **Comparar universidades** (`/comparar`) y **Habla 
 
 ## Historias del producto
 
-Las historias HU-00 a HU-28 del plan Scrum se mantienen, con estos cambios (ver `memoria/DECISIONES.md`): HU-14 pasa a ser una respuesta del chat a pedido (D-006); HU-18 "Cómo financiarlo" pasa a "Beneficios y descuentos"; se agregan HU-29 Comparar universidades y HU-30 Habla con un estudiante (D-005), y HU-31 Conversación flexible con RAG y búsqueda web (D-019). El detalle de cada una está en la spec de su frente.
+Las historias HU-00 a HU-28 del plan Scrum se mantienen, con estos cambios (ver `memoria/DECISIONES.md`): HU-14 pasa a ser una respuesta del chat a pedido (D-006); HU-18 "Cómo financiarlo" pasa a "Beneficios y descuentos"; se agregan HU-29 Comparar universidades y HU-30 Habla con un estudiante (D-005), y HU-31 Conversación flexible con RAG y búsqueda web (D-020). El detalle de cada una está en la spec de su frente.
 
 | ID | Historia | Frente | Prioridad |
 | --- | --- | --- | --- |

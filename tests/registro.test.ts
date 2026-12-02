@@ -24,7 +24,7 @@ describe("registro adaptable (D-018)", () => {
   }
 });
 
-describe("conversación flexible (D-019)", () => {
+describe("conversación flexible (D-020)", () => {
   const prompt = promptConversacion(["programar", "tecnología"]);
 
   it("obliga a responder la duda actual antes de retomar el perfil", () => {

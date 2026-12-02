@@ -99,7 +99,7 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Decisión: la web usa el logo oficial. `public/logo-rumbo.png` (ícono y nombre) va en la barra de navegación y en el pie; `public/logo-icono.png` es el avatar de Rumbo en el chat; `app/favicon.ico` y `app/icon.png` van en la pestaña. Se mantiene la misma API de `Logo` y `MarcaRumbo` en `components/ui/Logo.tsx`.
 - Quién: Luis Fernando (PO interino) · Afecta a: todos
 
-## D-019 · 2026-12-01 · Conversación flexible, RAG local y búsqueda web oficial
+## D-020 · 2026-12-01 · Conversación flexible, RAG local y búsqueda web oficial
 - Contexto: el equipo aprobó corregir el comportamiento rígido del chat. El agente ignoraba preguntas espontáneas para continuar un cuestionario fijo y no podía fundamentar dudas actuales.
 - Decisión:
   - Rumbo responde primero el mensaje actual y luego retoma, con naturalidad, como máximo una pregunta pendiente del perfil.

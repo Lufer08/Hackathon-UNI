@@ -212,7 +212,7 @@ Todos: HU-00 (hecha en la Fase 0), HU-19 (integración real), HU-28 (ensayo del 
 - Cuidado del menor (P08) y caso "no sé qué me gusta" (P10).
 - Plan B: respuestas guardadas activadas con `DEMO_OFFLINE=1` o error 429.
 - Rutas `app/api/*` y pantallas **03 Te conozco** y **07 Dudas**. Diagrama del agente para la slide.
-- Corrección aprobada D-019: responder dudas espontáneas antes de retomar el perfil, recuperar conocimiento del catálogo y usar Google Search con fuentes oficiales para datos cambiantes.
+- Corrección aprobada D-020: responder dudas espontáneas antes de retomar el perfil, recuperar conocimiento del catálogo y usar Google Search con fuentes oficiales para datos cambiantes.
 
 ### 6.3 Frente C · Interfaz, deploy y pitch
 - Dueño del sistema visual: tokens y componentes base (ya montados en la Fase 0, revisarlos contra el Figma) y `TarjetaCamino`.

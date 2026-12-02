@@ -14,7 +14,7 @@ El agente conversa con el estudiante, arma su perfil, explica los caminos que ca
 - Pantallas 03 (`/conversacion`) y 07 (`/caminos/[id]/dudas`) con `components/chat/`.
 - Cuidado del menor (P08) y caso indeciso (P10).
 - Diagrama del agente para la slide.
-- Conversación flexible, recuperación local de conocimiento vocacional y búsqueda web oficial (D-019).
+- Conversación flexible, recuperación local de conocimiento vocacional y búsqueda web oficial (D-020).
 
 ## Fuera del alcance
 
@@ -76,7 +76,7 @@ Cálculo de puntajes (A), datos ficticios (A), landing, caminos y detalle (C). E
 ### HU-24 · Diagrama del agente (Must)
 - Imagen en `docs/pitch/diagrama-agente.png` (y su fuente) con el flujo conversación → perfil → motor → explicación → dudas, y las herramientas.
 
-### HU-31 · Conversación flexible con RAG y búsqueda web (Must, D-019)
+### HU-31 · Conversación flexible con RAG y búsqueda web (Must, D-020)
 - Como estudiante, quiero que Rumbo responda mis preguntas espontáneas para sentir que converso con un orientador y no con un formulario.
 - Criterios:
   - Si el estudiante pregunta algo en medio de la entrevista, Rumbo responde primero y luego retoma como máximo una pregunta pendiente; nunca ignora el mensaje para repetir el guion.

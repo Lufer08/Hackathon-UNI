@@ -126,7 +126,7 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
   - Google Search mediante Gemini solo para datos cambiantes (universidades, becas, admisión, costos, licenciamiento y mercado laboral), con hasta cinco enlaces visibles, sanitización de datos personales y degradación segura.
   - Plan B: responde dudas que estén en la biblioteca local antes de continuar la entrevista guiada. El tope sube a 14 mensajes del estudiante.
   - Contratos y UI guardan las fuentes solo en `sessionStorage`; no se agregó base de datos ni se guardan datos del estudiante en el servidor.
-  - Especificaciones, README, D-019 y HU-31 actualizados (eddea41).
+  - Especificaciones, README, D-020 y HU-31 actualizados (e399708).
 - Siguiente paso exacto: Q9 humano (frases reales, revisión de slides, video y prueba en celular real). Después de subir `main`, probar la conversación flexible en el link desplegado.
 - Bloqueos: ninguno técnico. Para la IA real y Google Search se necesitan las claves configuradas en Vercel; sin ellas sigue funcionando el plan B local.
 - Pruebas: `npm test` ✔ (100) · typecheck ✔ · lint ✔ · build ✔ (terminal local, Next generó 95 páginas)

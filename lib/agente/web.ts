@@ -1,4 +1,4 @@
-// Búsqueda web actualizada (D-019). Solo Gemini usa Google Search; si no está disponible,
+// Búsqueda web actualizada (D-020). Solo Gemini usa Google Search; si no está disponible,
 // la conversación continúa con la biblioteca local y el respaldo Groq/plan B.
 import { google } from "@ai-sdk/google";
 import { generateText } from "ai";

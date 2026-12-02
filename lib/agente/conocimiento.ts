@@ -1,4 +1,4 @@
-// Recuperación local (RAG liviano, D-019): busca información relevante en el catálogo validado
+// Recuperación local (RAG liviano, D-020): busca información relevante en el catálogo validado
 // antes de llamar al LLM. No usa datos personales, no agrega dependencias y nunca inventa carreras.
 import type { FuenteChat } from "../contratos";
 import { cargarCarreras, infoBecas } from "../motor";
