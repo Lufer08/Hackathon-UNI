@@ -1,6 +1,6 @@
 import { MenuPerfiles, type ResumenPerfil } from "@/components/inicio/MenuPerfiles";
 import { NavbarInicio } from "@/components/inicio/NavbarInicio";
-import { BotonEnlace, Icono, MarcaRumbo, MOMENTOS, type NombreIcono } from "@/components/ui";
+import { BotonEnlace, Icono, Logo, MOMENTOS, type NombreIcono } from "@/components/ui";
 import { cargarCarreras, infoBecas, perfilesEjemplo } from "@/lib/motor";
 import Image from "next/image";
 import hero from "@/public/hero-estudiante.jpg";
@@ -145,10 +145,7 @@ export default function Inicio() {
       <footer className="border-t border-borde-sutil">
         <div className="mx-auto flex max-w-[1200px] flex-col gap-6 px-4 py-10 md:flex-row md:items-start md:justify-between md:px-12">
           <div className="flex max-w-sm flex-col gap-3">
-            <span className="flex items-center gap-2.5">
-              <MarcaRumbo tamano={28} />
-              <span className="font-titulo text-lg font-bold text-texto">Rumbo</span>
-            </span>
+            <Logo alto={28} />
             <p className="texto-s text-texto-3">
               Prototipo del equipo @ALTOKE para el hackathon (track IA y Educación). Los perfiles de ejemplo son ficticios.
             </p>

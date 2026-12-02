@@ -135,3 +135,9 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: el PO siente que la conversación parece un test (preguntas de formulario, nota con letras, reacciones genéricas).
 - Decisión: HU-43. Se reescriben el prompt, el saludo y el plan B para preguntar con situaciones y dilemas, y se deduce la nota de "me sale fácil" o "me cuesta". `ChatResponse` suma `multiple?: boolean` (contrato compartido): cuando es true, las opciones se marcan varias y se envían juntas. "Asoma un camino" se arma en el navegador con `caminosProvisionales` (sin contrato nuevo). El eval mide el estilo.
 - Quién: PO (C) · Afecta a: B, C
+
+## D-028 · 2026-12-02 · Logo oficial de Rumbo en la web
+- Contexto: el equipo definió el logo oficial (una "R" con un camino azul y una estrella), y ya se usa en las láminas del pitch. La web seguía con la marca provisional de la Fase 0.
+- Decisión: la web usa el logo oficial. `public/logo-rumbo.png` (ícono y nombre) va en la barra de navegación y en el pie; `public/logo-icono.png` es el avatar de Rumbo en el chat; `app/favicon.ico` y `app/icon.png` van en la pestaña. Se mantiene la misma API de `Logo` y `MarcaRumbo` en `components/ui/Logo.tsx`.
+- Nota: en `main` se registró como D-019; en `final` ese número ya era la rama `final`, así que aquí es D-028. Los íconos de la app instalable (HU-41) también salen de `public/logo-icono.png`.
+- Quién: Luis Fernando (PO interino) · Afecta a: todos
