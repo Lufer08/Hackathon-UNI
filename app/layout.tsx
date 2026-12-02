@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   title: "Rumbo · Orientador vocacional con IA",
   description:
     "Conversa, descubre 3 caminos reales con el porqué de cada uno y resuelve tus dudas. No guardamos tus datos.",
-  icons: { icon: "/icono.svg" },
 };
 
 // HU-41: color de la barra del celular cuando Rumbo está instalado.
