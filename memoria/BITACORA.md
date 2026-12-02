@@ -148,3 +148,25 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Pruebas: `npm test` ✔ (128) · typecheck ✔ · lint ✔ · build ✔
 - Llamadas a Figma usadas: 0
 - Agregado 19:40: el cambio de nombre también se aplicó en `main` (5759deb, D-029) porque el link público https://hackathon-uni.vercel.app sale de `main` y seguía mostrando @ALTOKE. Verificado en el link: el pie dice "SECTARIOS DE CLAUDE". 4 verificaciones en verde en `main` (101 pruebas).
+
+## 2026-12-02 13:27 · Luis Fernando Reyes · turno corto · logo oficial
+- Objetivo: reemplazar la marca provisional de la Fase 0 por el logo oficial (pedido del PO).
+- Hecho: `public/logo-rumbo.png` en la barra del inicio, la barra de la app y el pie; `public/logo-icono.png` como avatar de Rumbo en el chat; nuevos `app/favicon.ico` y `app/icon.png`. Revisado en 1440 y 390 px · commit b50d65c.
+- Decisiones: D-019.
+- Siguiente paso exacto: nada de código pendiente. Lo que queda es humano (video, compartir el PDF de las láminas, repo público y entrega antes de las 16:00 del 2/12).
+- Pruebas: `npm test` ✔ (91) · typecheck ✔ · lint ✔ · build ✔
+- Llamadas a Figma usadas: 0
+
+## 2026-12-02 14:24 · Stiv Celio · turno 7 · mejora aprobada T-B-13 / HU-31
+- Objetivo: corregir el chat rígido para que responda preguntas espontáneas como un orientador antes de retomar el perfil.
+- Hecho:
+  - Prompt flexible: responde el mensaje actual, acepta cambios de tema, no convierte una consulta sobre una carrera en interés y hace como máximo una pregunta pendiente por turno.
+  - RAG local sin dependencias nuevas: recuperación léxica de hasta tres carreras desde `data/manantial-carreras.csv` y Beca 18 desde la fuente aprobada.
+  - Fuentes oficiales visibles de SUNEDU, PRONABEC y Mi Carrera aun sin cuota. Google Search mediante Gemini queda opcional (`BUSQUEDA_WEB=1`) para proyectos compatibles, con sanitización de datos personales y degradación segura.
+  - Plan B: responde dudas que estén en la biblioteca local antes de continuar la entrevista guiada. El tope sube a 14 mensajes del estudiante.
+  - Contratos y UI guardan las fuentes solo en `sessionStorage`; no se agregó base de datos ni se guardan datos del estudiante en el servidor.
+  - Especificaciones, README, D-020 y HU-31 actualizados (e399708).
+- Siguiente paso exacto: Q9 humano (frases reales, revisión de slides, video y prueba en celular real). Después de subir `main`, probar la conversación flexible en el link desplegado.
+- Bloqueos: ninguno técnico. La conversación usa Gemini con la clave gratuita; Google Search en Gemini 3.5 requiere una cuota compatible, pero sin ella se muestran fuentes oficiales y continúa el plan B.
+- Pruebas: `npm test` ✔ (101) · typecheck ✔ · lint ✔ · build ✔ (terminal local, Next generó 95 páginas) · producción: Gemini respondió una duda fuera del guion ✔
+- Llamadas a Figma usadas: 0

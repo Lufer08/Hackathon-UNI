@@ -132,7 +132,9 @@ export default function Inicio() {
           <div className="flex flex-col items-start gap-6 rounded-2xl bg-fondo-tinta p-8 md:flex-row md:items-center md:justify-between md:p-12">
             <div className="flex flex-col gap-2">
               <h2 className="texto-h2 text-texto-sobre-oscuro">¿Listo para encontrar tu rumbo?</h2>
-              <p className="texto-m text-texto-sobre-oscuro/80">Son entre 6 y 10 preguntas. No necesitas registrarte.</p>
+              <p className="texto-m text-texto-sobre-oscuro/80">
+                Normalmente son entre 6 y 10 preguntas, con espacio para resolver tus dudas. No necesitas registrarte.
+              </p>
             </div>
             <BotonEnlace href="/conversacion" icono="flecha" className="w-full md:w-auto">
               Empezar a conversar

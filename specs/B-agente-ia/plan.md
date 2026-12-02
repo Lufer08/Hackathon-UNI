@@ -6,6 +6,7 @@
 - D-003: `zod` para la salida estructurada (`generateObject` / `Output.object`) y para validar el `Perfil`.
 - D-004: el historial de la conversación vive en el navegador (`sesion.guardarConversacion`); el servidor no guarda nada.
 - D-007: el resumen para papás se resuelve en `POST /api/dudas`.
+- D-020: recuperación léxica local antes del LLM; fuentes oficiales visibles sin cuota y Google Search opcional (`BUSQUEDA_WEB=1`) solo para información cambiante.
 - AI SDK v7 y Next.js 16 traen cambios: revisar `node_modules/ai/` y `node_modules/next/dist/docs/` antes de usar una API.
 
 ## Archivos
@@ -19,6 +20,8 @@ lib/agente/
   dudas.ts          # pregunta → DudasResponse (incluye resumen para papás)
   cuidado.ts        # señales de angustia y respuesta cuidadosa
   offline.ts        # lectura de mocks/respuestas
+  conocimiento.ts   # recuperación local desde CSV y fuentes aprobadas
+  web.ts            # Google Search con Gemini y fuentes oficiales
 prompts/
   conversacion.md · extraccion.md · explicacion.md · dudas.md · cuidado.md
 app/api/
@@ -52,5 +55,6 @@ Perfiles: P01 (flujo completo), P08 (cuidado), P10 (indeciso).
 | --- | --- |
 | Límite de la capa gratuita | Respaldo a Groq; luego respuestas guardadas |
 | El modelo inventa carreras o datos | El agente recibe solo datos del motor; validación de `carreraId` y etiquetas antes de responder |
-| Conversación demasiado larga | Tope de 10 turnos: al llegar, extrae con lo que tiene y repregunta solo lo que falte |
+| Conversación demasiado larga | Tope de 14 mensajes del estudiante: admite dudas espontáneas y luego extrae con lo que tiene |
 | Tono inadecuado con P08 | Prompt de cuidado aparte y prueba manual con P08 en cada cambio de prompt |
+| Búsqueda web lenta o sin cuota | Tope de 9 s; continúa con RAG local, Groq o plan B sin inventar datos actuales |

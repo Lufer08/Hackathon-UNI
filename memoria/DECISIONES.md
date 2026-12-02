@@ -145,4 +145,15 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 ## D-029 · 2026-12-02 · El equipo se llama SECTARIOS DE CLAUDE
 - Contexto: el equipo cambió de nombre; antes era @ALTOKE.
 - Decisión: todo lo visible usa "SECTARIOS DE CLAUDE": pie de Inicio, README, LICENSE, CLAUDE.md, slides (HTML y PDF) y el encabezado de `docs/fuentes/` (por pedido del PO, aunque esa carpeta no se edita; solo cambia el nombre del equipo, no el contenido). Las entradas antiguas de la memoria quedan como historia.
+
+## D-030 · 2026-12-02 · Conversación flexible, RAG local y búsqueda web oficial
+- Contexto: el equipo aprobó corregir el comportamiento rígido del chat. El agente ignoraba preguntas espontáneas para continuar un cuestionario fijo y no podía fundamentar dudas actuales.
+- Decisión:
+  - Rumbo responde primero el mensaje actual y luego retoma, con naturalidad, como máximo una pregunta pendiente del perfil.
+  - Antes de llamar al LLM recupera fragmentos relevantes del catálogo CSV y de las fuentes aprobadas; esta primera versión usa recuperación léxica local, sin base de datos ni datos personales.
+  - Las consultas que pueden cambiar (universidades, becas, admisión, costos, licenciamiento y mercado laboral) pueden usar Google Search mediante Gemini si `BUSQUEDA_WEB=1` y el proyecto tiene cuota compatible. En el nivel gratuito se muestran enlaces oficiales de SUNEDU, PRONABEC y Mi Carrera; si no alcanza para confirmar el dato, dice que no lo sabe con certeza.
+  - El historial y las fuentes siguen viviendo solo en `sessionStorage`; no se crea una cuenta ni una base de datos del estudiante.
+  - Se amplía el tope a 14 mensajes del estudiante para que una duda espontánea no fuerce el cierre de la entrevista.
+- Quién: equipo, comunicado por Stiv Celio · Afecta a: B y contratos compartidos
+- Nota: en `main` se registró como D-020; se renumeró al juntar `main` en `final` porque D-020 ya existía en `final`. El logo (D-019 en `main`) es el mismo D-028 de `final`.
 - Quién: PO (C) · Afecta a: todos

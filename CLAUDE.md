@@ -204,7 +204,7 @@ Todos: HU-00 (hecha en la Fase 0), HU-19 (integración real), HU-28 (ensayo del 
 
 ### 6.2 Frente B · Agente IA y chats
 - Cliente del modelo con respaldo Gemini → Groq.
-- Prompt de conversación (Momento 1): 6 a 10 turnos, tono para 16 años; extrae intereses, fortalezas (notas), preferencias y preocupación.
+- Prompt de conversación (Momento 1): normalmente 6 a 10 turnos y hasta 14 mensajes del estudiante si surgen dudas; tono para 16 años; extrae intereses, fortalezas (notas), preferencias y preocupación.
 - Extraer el `Perfil` en JSON solo con etiquetas de la lista cerrada (validar contra el CSV).
 - Explicar cada camino a partir del `desglose` (cada frase sale de un factor; nunca carreras fuera del CSV).
 - Momento 4: chat de dudas sobre el camino elegido; si no sabe, lo dice ("No lo sé") y sugiere a quién preguntar.
@@ -212,6 +212,7 @@ Todos: HU-00 (hecha en la Fase 0), HU-19 (integración real), HU-28 (ensayo del 
 - Cuidado del menor (P08) y caso "no sé qué me gusta" (P10).
 - Plan B: respuestas guardadas activadas con `DEMO_OFFLINE=1` o error 429.
 - Rutas `app/api/*` y pantallas **03 Te conozco** y **07 Dudas**. Diagrama del agente para la slide.
+- Corrección aprobada D-020: responder dudas espontáneas antes de retomar el perfil, recuperar conocimiento del catálogo y usar Google Search con fuentes oficiales para datos cambiantes.
 
 ### 6.3 Frente C · Interfaz, deploy y pitch
 - Dueño del sistema visual: tokens y componentes base (ya montados en la Fase 0, revisarlos contra el Figma) y `TarjetaCamino`.
@@ -537,6 +538,7 @@ Claude toma el primer paso que tenga tareas pendientes. El orden prioriza que el
 | Q6 | Comparar y Estudiantes | T-A-08, T-A-09 | Pantallas 06 y 08 con datos ficticios |
 | Q7 | Celular fino | T-C-07 | Responsive revisado en 390 px |
 | Q8 | Cierre técnico | T-A-10, T-A-11, T-B-12 | Tabla de resultados, costo, README y diagrama |
+| Corrección aprobada | Conversación flexible y RAG | T-B-13 | El chat responde fuera del guion, conserva contexto y muestra fuentes |
 | Q9 | Pitch | T-C-08, T-C-09, T-C-10 | Frases reales, slides y video (con ayuda humana) |
 | Q10 | Voz (Could) | T-C-11 | Pasa a T-F-04 en la fase final |
 

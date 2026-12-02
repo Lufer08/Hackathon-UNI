@@ -9,6 +9,7 @@
 - **Dudas como agente con herramientas (HU-31):** compara carreras, busca alternativas, dónde estudiar, simula escenarios y Beca 18; muestra "Rumbo consultó: …". Con plan B también compara.
 - **Simulador "¿Y si…?" (HU-32)** en Tus 3 caminos (`/api/simular`): preocupación, duración, tipo y ciudad, con lo que sube, baja o entra.
 - **Caminos en vivo (HU-33)** en Te conozco: "Por ahora, tus caminos serían…".
+- **Conversación flexible con RAG (D-030, de Stiv):** responde primero las dudas espontáneas con la biblioteca local de carreras y fuentes oficiales (SUNEDU, PRONABEC, Mi Carrera), sin inventar; luego retoma una sola pregunta pendiente.
 - **Charla viva (HU-43, D-027):** Te conozco pregunta con situaciones y dilemas, deduce la nota de "me sale fácil / me cuesta", reacciona como persona (no repite como loro), deja marcar varias opciones, muestra "Asoma un camino →" y cierra con un retrato de 2 frases. El plan B también reacciona y simula "¿Y si…?" en Dudas.
 - **Voz (HU-27):** dictado en Te conozco y Dudas con Web Speech API (Chrome/Edge; falta probar en celular real).
 - **Hoja de ruta (HU-34)** `/caminos/[id]/ruta`: pasos según el perfil, marcables e imprimibles.

@@ -79,6 +79,12 @@ export interface Recomendacion {
 export interface MensajeChat {
   rol: "estudiante" | "rumbo";
   texto: string;
+  fuentes?: FuenteChat[];
+}
+
+export interface FuenteChat {
+  titulo: string;
+  url: string;
 }
 
 /** POST /api/chat (dueño B) */
@@ -93,6 +99,7 @@ export interface ChatResponse {
   avance?: { intereses: boolean; fortalezas: boolean; preferencias: boolean; preocupacion: boolean };
   perfil?: Perfil; // llega cuando la conversación termina
   caminosProvisionales?: { carreraId: string; nombre: string; puntaje: number }[]; // HU-33 (D-022): top 3 del motor con lo entendido hasta ahora
+  fuentes?: FuenteChat[]; // fuentes oficiales cuando se usó búsqueda web o la biblioteca local
 }
 
 /** POST /api/recomendar (motor de A, ruta de B) */

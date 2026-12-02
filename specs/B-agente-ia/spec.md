@@ -14,6 +14,7 @@ El agente conversa con el estudiante, arma su perfil, explica los caminos que ca
 - Pantallas 03 (`/conversacion`) y 07 (`/caminos/[id]/dudas`) con `components/chat/`.
 - Cuidado del menor (P08) y caso indeciso (P10).
 - Diagrama del agente para la slide.
+- Conversación flexible, recuperación local de conocimiento vocacional y búsqueda web oficial (D-020).
 
 ## Fuera del alcance
 
@@ -24,7 +25,7 @@ Cálculo de puntajes (A), datos ficticios (A), landing, caminos y detalle (C). E
 ### HU-04 · Conversación del Momento 1 (Must)
 - Como estudiante, quiero conversar en confianza para que la herramienta me conozca sin llenar un formulario.
 - Criterios:
-  - 6 a 10 turnos en español, tono cercano para 16 años, una pregunta por turno, con `opciones` (chips) cuando ayuden.
+  - Normalmente 6 a 10 turnos en español; puede llegar a 14 mensajes del estudiante si surgen dudas espontáneas. Tono cercano para 16 años, como máximo una pregunta por turno y `opciones` (chips) cuando ayuden.
   - Registro adaptable (D-018): si el estudiante escribe serio o formal, responde sobrio (sin exclamaciones ni frases coloquiales); si escribe relajado, sigue cercano. Siempre claro, sin jerga, con los mismos datos y sin tocar el cuidado del menor.
   - Cubre intereses, fortalezas (cursos y notas), preferencias (duración, tipo, ciudad) y preocupación; `avance` marca qué ya entendió.
   - `entendido` devuelve las etiquetas del último mensaje para la etiqueta "Entendí →" del Figma.
@@ -74,6 +75,17 @@ Cálculo de puntajes (A), datos ficticios (A), landing, caminos y detalle (C). E
 
 ### HU-24 · Diagrama del agente (Must)
 - Imagen en `docs/pitch/diagrama-agente.png` (y su fuente) con el flujo conversación → perfil → motor → explicación → dudas, y las herramientas.
+
+### HU-31 · Conversación flexible con RAG y búsqueda web (Must, D-020)
+- Como estudiante, quiero que Rumbo responda mis preguntas espontáneas para sentir que converso con un orientador y no con un formulario.
+- Criterios:
+  - Si el estudiante pregunta algo en medio de la entrevista, Rumbo responde primero y luego retoma como máximo una pregunta pendiente; nunca ignora el mensaje para repetir el guion.
+  - El servidor recupera hasta tres fragmentos relevantes del catálogo de carreras y los entrega al modelo como contexto. Carreras, duración, intereses, cursos y salidas salen del CSV.
+  - Cuando la consulta depende de información actual (universidades, becas, admisión, costos, licenciamiento o mercado laboral), Gemini puede usar Google Search si está habilitado y hay cuota; siempre se ofrecen las fuentes oficiales conocidas de SUNEDU, PRONABEC o MTPE cuando correspondan.
+  - La respuesta muestra hasta cinco fuentes como enlaces. Si no hay una fuente confiable o la búsqueda falla, dice que no sabe el dato actual y no lo inventa.
+  - La conversación mantiene el perfil ya entendido aunque el estudiante cambie de tema. El tope es 14 mensajes del estudiante para admitir desvíos naturales.
+  - Con `DEMO_OFFLINE=1`, las preguntas que coinciden con la biblioteca local reciben una respuesta breve antes de retomar la entrevista guiada.
+- Pruebas: pregunta por Ingeniería de Sistemas, pregunta actual sobre Beca 18, cambio de tema y continuidad del perfil.
 
 ## Pantallas
 

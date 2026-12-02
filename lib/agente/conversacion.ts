@@ -1,18 +1,20 @@
 // Momento 1 · Te conozco (HU-04): un turno de conversación → ChatResponse. Solo servidor y sin estado:
 // el historial llega del navegador (D-004) y en cada turno se vuelve a extraer el perfil de toda la charla.
 import { generateText, Output } from "ai";
-import type { ChatResponse, MensajeChat } from "../contratos";
+import type { ChatResponse, FuenteChat, MensajeChat } from "../contratos";
 import { obtenerEtiquetas } from "../motor";
-import { promptConversacion } from "../../prompts/conversacion";
+import { conContextoRecuperado, promptConversacion } from "../../prompts/conversacion";
+import { parecePregunta, recuperarConocimiento } from "./conocimiento";
 import { aPerfil, avance, caminosProvisionales, esquemaTurno, limpiar } from "./extraer";
 import { conRespaldo, SinModeloError } from "./modelo";
 import { hayRiesgo, respuestaCrisis } from "./crisis";
 import { hayAngustia } from "./pedidos";
 import { turnoSinModelo } from "./offline";
 import { SALUDO } from "./saludo";
+import { buscarWeb } from "./web";
 
 /** Tope de mensajes del estudiante: al llegar, se cierra con lo que haya (plan de B). */
-export const TOPE_TURNOS = 10;
+export const TOPE_TURNOS = 14;
 
 export { SALUDO };
 
@@ -39,12 +41,24 @@ function conCuidado(respuesta: string, mensajes: MensajeChat[]): string {
 
 export type ResultadoChat = ChatResponse & { fuente: "saludo" | "gemini" | "groq" | "sin-modelo" | "crisis" };
 
+function fuentesUnicas(fuentes: FuenteChat[]): FuenteChat[] {
+  return fuentes.filter((f, i) => fuentes.findIndex((x) => x.url === f.url) === i).slice(0, 5);
+}
+
 export async function turnoConversacion(mensajes: MensajeChat[]): Promise<ResultadoChat> {
   const delEstudiante = mensajes.filter((m) => m.rol === "estudiante").length;
   if (delEstudiante === 0) return { ...SALUDO, fuente: "saludo" };
   // HU-40: ante una señal de riesgo, la respuesta es fija y no pasa por el modelo.
   const ultimo = mensajes.filter((m) => m.rol === "estudiante").at(-1)?.texto ?? "";
   if (hayRiesgo(ultimo)) return { respuesta: respuestaCrisis(), opciones: [], fuente: "crisis" };
+
+  const biblioteca = recuperarConocimiento(ultimo);
+  const web = await buscarWeb(ultimo);
+  const fuentes = fuentesUnicas([...biblioteca.fuentes, ...(web?.fuentes ?? [])]);
+  const instrucciones = conContextoRecuperado(promptConversacion(obtenerEtiquetas()), {
+    biblioteca: biblioteca.texto,
+    web: web?.texto,
+  });
 
   let turno;
   let proveedor: string;
@@ -54,8 +68,8 @@ export async function turnoConversacion(mensajes: MensajeChat[]): Promise<Result
         model,
         abortSignal,
         maxRetries: 0,
-        instructions: promptConversacion(obtenerEtiquetas()),
-        messages: aMensajes(mensajes.slice(-20)),
+        instructions: instrucciones,
+        messages: aMensajes(mensajes.slice(-28)),
         output: Output.object({ schema: esquemaTurno }),
       }),
     );
@@ -65,7 +79,14 @@ export async function turnoConversacion(mensajes: MensajeChat[]): Promise<Result
     if (!(error instanceof SinModeloError)) console.error("chat:", error);
     // Plan B (D-016): entrevista guiada sin IA con las mismas reglas del motor.
     const r = turnoSinModelo(mensajes);
-    return { ...r, respuesta: conCuidado(r.respuesta, mensajes), fuente: "sin-modelo" };
+    const contexto = [web?.texto, biblioteca.resumen].filter(Boolean).join("\n");
+    const respuesta = parecePregunta(ultimo) && contexto ? `Sobre tu pregunta: ${contexto}\n\nPara seguir con tu orientación: ${r.respuesta}` : r.respuesta;
+    return {
+      ...r,
+      respuesta: conCuidado(respuesta, mensajes),
+      ...(fuentes.length ? { fuentes } : {}),
+      fuente: "sin-modelo",
+    };
   }
 
   const limpio = limpiar(turno.perfil);
@@ -77,6 +98,7 @@ export async function turnoConversacion(mensajes: MensajeChat[]): Promise<Result
     entendido: turno.entendido.slice(0, 4),
     avance: av,
     ...(provisionales ? { caminosProvisionales: provisionales } : {}),
+    ...(fuentes.length ? { fuentes } : {}),
     fuente: proveedor as "gemini" | "groq",
   };
 

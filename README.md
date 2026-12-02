@@ -12,7 +12,7 @@ Proyecto del equipo **SECTARIOS DE CLAUDE** para el hackathon, track Manantial (
 
 | Momento | Ruta | Qué pasa |
 | --- | --- | --- |
-| 1 · Te conozco | `/conversacion` | El agente de IA conversa de 6 a 10 turnos y arma el perfil: intereses, cursos fuertes, preferencias, ciudad y preocupación. |
+| 1 · Te conozco | `/conversacion` | El agente responde dudas espontáneas, consulta su biblioteca vocacional y arma el perfil: intereses, cursos fuertes, preferencias, ciudad y preocupación. |
 | 2 · Tus caminos | `/caminos` | Un motor transparente, sin IA, puntúa las 40 carreras del CSV y muestra las 3 mejores. |
 | 3 · Detalle | `/caminos/[id]` | Ficha, cuándo postular, por qué te lo sugerimos (desglose de los 4 factores), pros y contras, beneficios y dónde estudiarlo. |
 | 4 · Dudas | `/caminos/[id]/dudas` | Chat sobre el camino elegido. Responde solo con datos de esa carrera y dice "No lo sé" cuando no tiene el dato. |
@@ -28,6 +28,7 @@ Desde el inicio también se puede **probar con un perfil de ejemplo** (P01 a P10
 - **No guardamos tus datos.** Todo vive en el navegador (`sessionStorage`) y se borra al cerrar la pestaña. No hay base de datos.
 - **Neutral.** Ninguna universidad paga por aparecer y no hay rankings.
 - **No inventa.** Solo recomienda carreras del CSV del reto. Lo que no viene de ahí se marca como "Referencial", "Datos ficticios" o "No lo sé".
+- **Fundamenta.** Recupera información del catálogo antes de responder y, para datos actuales, puede buscar en Google priorizando fuentes oficiales y mostrando sus enlaces.
 - **Cuida al menor.** No decide por el estudiante. Si detecta presión o angustia, responde con cuidado y sugiere hablar con el tutor o el psicólogo del colegio.
 
 ## Correrlo en tu computadora
@@ -49,6 +50,7 @@ En `.env.local` van las claves gratuitas:
 | `GOOGLE_GENERATIVE_AI_API_KEY` | [Google AI Studio](https://aistudio.google.com/apikey) | No, pero sin ella se usa Groq o el plan B |
 | `GROQ_API_KEY` | [console.groq.com](https://console.groq.com/keys) | No: es el respaldo |
 | `DEMO_OFFLINE` | — | `1` fuerza el plan B sin IA |
+| `BUSQUEDA_WEB` | — | Opcional: `1` activa Google Search si el proyecto de Gemini tiene cuota compatible. Sin ella, Rumbo muestra enlaces oficiales de SUNEDU, PRONABEC y Mi Carrera. |
 
 **Sin ninguna clave la app funciona igual** gracias al plan B: la conversación pasa a una entrevista guiada con preguntas y opciones, y las dudas se responden con los datos del CSV. Así que se puede probar sin crear cuentas.
 
@@ -69,6 +71,7 @@ Importa el repo en Vercel (Next.js se detecta solo) y carga las mismas variables
 
 - **Stack:** Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4. AI SDK con **Gemini 3.5 Flash Lite** como modelo principal y **Groq gpt-oss-120b** de respaldo, ambos con capa gratuita (D-002, D-015). `zod` para la salida estructurada, `papaparse` para los CSV y Vitest para las pruebas.
 - **Respaldo en 3 niveles:** Gemini → Groq → plan B sin IA (`lib/agente/modelo.ts`, `lib/agente/offline.ts`). Cada proveedor tiene 15 s como máximo.
+- **RAG y actualidad:** `lib/agente/conocimiento.ts` recupera fragmentos del catálogo y fuentes oficiales; `lib/agente/web.ts` puede usar Google Search con Gemini para datos cambiantes cuando `BUSQUEDA_WEB=1` y el proyecto tiene cuota compatible.
 
 ```
 app/                 pantallas y rutas /api (chat, recomendar, perfiles, dudas)
