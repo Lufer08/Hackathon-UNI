@@ -109,3 +109,17 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Bloqueos: ninguno técnico.
 - Pruebas: `npm test` ✔ (91) · typecheck ✔ · lint ✔ · build ✔ · P01 ✔ · P08 ✔ en el link
 - Llamadas a Figma usadas: 0
+
+## 2026-12-02 18:53 · Ricardo Sulca · turno 7 · fase final, pasos Q11 a Q18 (rama `final`)
+- Objetivo: que Rumbo deje de verse básico. Abrir la fase final (D-019 a D-026) y hacer Q11 a Q18.
+- Hecho (todo en `final`; `main` queda congelada en `entrega-r1`):
+  - SDD de la final: `specs/F-final/` (HU-31 a HU-42), D-019 a D-026, tabla Q11–Q19 en CLAUDE.md (d3e7372).
+  - Q11 HU-31: Dudas con herramientas del motor y "Rumbo consultó" (5a8f80c). Q12 HU-32: simulador "¿Y si…?" (ef18923). Q13 HU-33: caminos en vivo (82a2dbd). Q14 HU-27: dictado por voz (e86685b).
+  - Q15 HU-34 y HU-35: hoja de ruta y resumen compartible para la familia (912aaf9). Q16 HU-36 y HU-37: código anónimo, `/tutor` y `/colegios` (0ab32a9). Q17 HU-38: `/api/evento`, "¿Te ayudó?" e `/impacto` (d6e3e32).
+  - Q18 HU-40 y HU-41: protocolo de crisis sin modelo, app instalable, "Saltar al contenido", límite por IP (e1e0fb4). HU-39: `npm run eval` → `docs/pitch/evals.md`, 19 de 20; arregló que el agente guardara "carrera larga" cuando el estudiante temía una carrera larga (6cdf0c6).
+- Decisiones: D-019 a D-026.
+- Siguiente paso exacto: Q19. T-F-13 espera las fuentes (prompt en la guía de cierre del turno 7); T-F-14 es el pitch de la final con lo nuevo (capturas de `/caminos` con el simulador, `/tutor?ejemplo=1`, `/colegios`, `docs/pitch/evals.md`).
+- Bloqueos: fuentes de datos reales; línea de ayuda verificada (`data/fuentes/ayuda.json`); variables de Vercel Preview y Upstash (personas).
+- Notas: P10 ("no sé qué me gusta") varía entre corridas del eval (Comunicación o Marketing), es esperable. Para capturas: `/tutor?ejemplo=1` abre un aula de ejemplo.
+- Pruebas: `npm test` ✔ (122) · typecheck ✔ · lint ✔ · build ✔ · eval real 19/20 · capturas a 1440 y 390 px
+- Llamadas a Figma usadas: 0

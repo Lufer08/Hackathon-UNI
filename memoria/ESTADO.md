@@ -4,7 +4,7 @@
 - `main` congelada en el tag `entrega-r1` (934253c): es lo que se entregó en la ronda 1 y sigue en https://hackathon-uni.vercel.app.
 - `final`: todo lo nuevo de la fase final. Vercel le da un link de **Preview**; para que tenga IA hay que activar las variables de entorno también para Preview (paso humano).
 
-## Qué funciona en `final` (pruebas, typecheck, lint y build en verde)
+## Qué funciona en `final` (122 pruebas, typecheck, lint y build en verde)
 - **Ronda 1 completa:** las 8 pantallas del Figma, los 10 perfiles, plan B sin IA, registro adaptable (D-018).
 - **Dudas como agente con herramientas (HU-31):** compara carreras, busca alternativas, dónde estudiar, simula escenarios y Beca 18; muestra "Rumbo consultó: …". Con plan B también compara.
 - **Simulador "¿Y si…?" (HU-32)** en Tus 3 caminos (`/api/simular`): preocupación, duración, tipo y ciudad, con lo que sube, baja o entra.
