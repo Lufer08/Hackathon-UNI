@@ -177,6 +177,9 @@ async function ContenidoDetalle({ params }: { params: Promise<{ id: string }> })
               <ElegirCamino carreraId={carrera.id} />
               <p className="texto-s text-texto-2">Te acompañamos con tus dudas sobre este camino. Puedes cambiar de idea cuando quieras.</p>
               <div className="flex flex-col gap-2 border-t border-borde-sutil pt-4">
+                <BotonEnlace href={`/caminos/${carrera.id}/ruta`} tipo="secundario" tamano="M" anchoCompleto>
+                  <Icono nombre="brujula" tamano={18} /> Mi hoja de ruta
+                </BotonEnlace>
                 <BotonEnlace href={`/comparar?carrera=${carrera.id}`} tipo="secundario" tamano="M" anchoCompleto>
                   <Icono nombre="comparar" tamano={18} /> Comparar universidades
                 </BotonEnlace>

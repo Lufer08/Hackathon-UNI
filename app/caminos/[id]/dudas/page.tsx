@@ -65,6 +65,9 @@ async function ContenidoDudas({ params }: { params: Promise<{ id: string }> }) {
                 <BotonEnlace href={`/caminos/${carrera.id}`} tipo="secundario" tamano="M" anchoCompleto>
                   <Icono nombre="atras" tamano={18} /> Ver el detalle
                 </BotonEnlace>
+                <BotonEnlace href={`/caminos/${carrera.id}/ruta`} tipo="secundario" tamano="M" anchoCompleto>
+                  <Icono nombre="brujula" tamano={18} /> Mi hoja de ruta
+                </BotonEnlace>
               </aside>
               <section aria-label="Chat de dudas" className="flex flex-col overflow-hidden rounded-xl border border-borde-sutil bg-fondo-base">
                 <ChatDudas carreraId={carrera.id} nombre={carrera.nombre} />

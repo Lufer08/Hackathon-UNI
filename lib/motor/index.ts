@@ -14,6 +14,7 @@ export {
 export { PESOS_POR_DEFECTO, type Pesos } from "./pesos";
 export { puntuar, puntuarTodas, recomendar } from "./puntaje";
 export { simular, type CaminoSimulado, type Simulacion } from "./simular";
+export { hojaDeRuta, type HojaDeRuta, type PasoRuta } from "./ruta";
 export { prosContras, type ProsContras } from "./pros-contras";
 export {
   infoBecas,

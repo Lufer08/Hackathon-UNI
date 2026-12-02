@@ -4,7 +4,9 @@ import { useMontado } from "@/components/caminos/useMontado";
 import { BotonEnlace, Burbuja, CampoMensaje, Chip, Etiqueta, Icono } from "@/components/ui";
 import type { DudasResponse, MensajeChat, Perfil } from "@/lib/contratos";
 import { esPedidoPapas } from "@/lib/agente/pedidos";
+import { enlaceResumen } from "@/lib/enlaces";
 import { sesion } from "@/lib/sesion";
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 // Figma 07 · Dudas (HU-13, HU-14). El historial vive solo en esta pestaña; nada se guarda en servidor (D-004).
@@ -19,6 +21,7 @@ type Turno =
       datosClave?: string[];
       consultas?: string[];
       copiable?: boolean;
+      compartir?: string;
     };
 
 const SUGERENCIAS = ["¿Cuánto cuesta estudiarla?", "¿De qué voy a trabajar?", "¿Cuándo debería postular?", "¿Dónde la puedo estudiar?"];
@@ -66,10 +69,17 @@ function RespuestaRumbo({ turno }: { turno: Extract<Turno, { rol: "rumbo" }> }) 
             ))}
           </ul>
         ) : null}
-        {(turno.etiqueta || turno.copiable) && (
+        {(turno.etiqueta || turno.copiable || turno.compartir) && (
           <div className="flex flex-wrap items-center justify-between gap-2">
             {turno.etiqueta ? <Etiqueta tipo={turno.etiqueta} /> : <span />}
+            <div className="flex flex-wrap items-center gap-1">
             {turno.copiable && <Copiar texto={turno.texto} />}
+            {turno.compartir && (
+              <Link href={turno.compartir} className="flex min-h-11 items-center gap-1.5 rounded-md px-2 texto-s font-semibold text-primario hover:bg-primario-suave">
+                <Icono nombre="externo" tamano={16} /> Compartir o imprimir
+              </Link>
+            )}
+            </div>
           </div>
         )}
       </div>
@@ -112,6 +122,7 @@ export function ChatDudas({ carreraId, nombre }: { carreraId: string; nombre: st
           datosClave: d.datosClave,
           consultas: d.consultas,
           copiable: esPedidoPapas(pregunta),
+          compartir: esPedidoPapas(pregunta) ? enlaceResumen(carreraId, perfil.ciudad) : undefined,
         }]);
     } catch {
       setTurnos((ts) => [

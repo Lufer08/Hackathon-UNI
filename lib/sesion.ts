@@ -11,6 +11,7 @@ const CLAVES = {
   conversacion: "rumbo:conversacion",
   caminoElegido: "rumbo:camino-elegido",
   cita: "rumbo:cita",
+  ruta: "rumbo:ruta", // HU-34 (D-023): pasos marcados de la hoja de ruta, por carrera
 } as const;
 
 function leer<T>(clave: string): T | null {
@@ -43,6 +44,9 @@ export const sesion = {
   guardarCaminoElegido: (carreraId: string) => escribir(CLAVES.caminoElegido, carreraId),
   leerCita: () => leer<Cita>(CLAVES.cita),
   guardarCita: (c: Cita) => escribir(CLAVES.cita, c),
+  leerRuta: (carreraId: string) => leer<Record<string, string[]>>(CLAVES.ruta)?.[carreraId] ?? [],
+  guardarRuta: (carreraId: string, hechos: string[]) =>
+    escribir(CLAVES.ruta, { ...(leer<Record<string, string[]>>(CLAVES.ruta) ?? {}), [carreraId]: hechos }),
   borrarTodo: () => {
     if (typeof window === "undefined") return;
     Object.values(CLAVES).forEach((c) => window.sessionStorage.removeItem(c));
