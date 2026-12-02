@@ -26,3 +26,5 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       dueño: B · depende de: T-B-04, T-B-08 · hecho cuando: con la API apagada P01 recorre todo el flujo
 - [x] T-B-12 · HU-24 · Diagrama del agente para la slide (`docs/pitch/diagrama-agente.*`) · 099816f
       dueño: B · depende de: T-B-08 · hecho cuando: C lo tiene en las slides
+- [~] T-B-13 · HU-31 · Conversación flexible, RAG local, Google Search y fuentes visibles (D-019)
+      dueño: B · depende de: T-B-04 · hecho cuando: responde una duda fuera del guion, conserva el perfil y degrada sin inventar si falla la búsqueda

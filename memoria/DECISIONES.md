@@ -98,3 +98,13 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: el equipo definió el logo oficial (una "R" con un camino azul y una estrella), y ya se usa en las láminas del pitch. La web seguía con la marca provisional de la Fase 0.
 - Decisión: la web usa el logo oficial. `public/logo-rumbo.png` (ícono y nombre) va en la barra de navegación y en el pie; `public/logo-icono.png` es el avatar de Rumbo en el chat; `app/favicon.ico` y `app/icon.png` van en la pestaña. Se mantiene la misma API de `Logo` y `MarcaRumbo` en `components/ui/Logo.tsx`.
 - Quién: Luis Fernando (PO interino) · Afecta a: todos
+
+## D-019 · 2026-12-01 · Conversación flexible, RAG local y búsqueda web oficial
+- Contexto: el equipo aprobó corregir el comportamiento rígido del chat. El agente ignoraba preguntas espontáneas para continuar un cuestionario fijo y no podía fundamentar dudas actuales.
+- Decisión:
+  - Rumbo responde primero el mensaje actual y luego retoma, con naturalidad, como máximo una pregunta pendiente del perfil.
+  - Antes de llamar al LLM recupera fragmentos relevantes del catálogo CSV y de las fuentes aprobadas; esta primera versión usa recuperación léxica local, sin base de datos ni datos personales.
+  - Las consultas que pueden cambiar (universidades, becas, admisión, costos, licenciamiento y mercado laboral) pueden usar Google Search mediante Gemini. Se priorizan fuentes oficiales y se muestran enlaces. Si la búsqueda falla, continúa con RAG local, Groq o plan B y dice que no sabe el dato actual.
+  - El historial y las fuentes siguen viviendo solo en `sessionStorage`; no se crea una cuenta ni una base de datos del estudiante.
+  - Se amplía el tope a 14 mensajes del estudiante para que una duda espontánea no fuerce el cierre de la entrevista.
+- Quién: equipo, comunicado por Stiv Celio · Afecta a: B y contratos compartidos

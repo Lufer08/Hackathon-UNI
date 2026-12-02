@@ -68,7 +68,7 @@ export function Conversacion() {
       });
       if (!r.ok) throw new Error();
       const d = (await r.json()) as ChatResponse;
-      const conRespuesta: MensajeChat[] = [...nuevos, { rol: "rumbo", texto: d.respuesta }];
+      const conRespuesta: MensajeChat[] = [...nuevos, { rol: "rumbo", texto: d.respuesta, fuentes: d.fuentes }];
       setMensajes(conRespuesta);
       sesion.guardarConversacion(conRespuesta);
       if (d.entendido?.length) setEntendidoPor((e) => ({ ...e, [indice]: d.entendido! }));
@@ -109,9 +109,26 @@ export function Conversacion() {
         <div className="flex flex-1 flex-col gap-4 p-4 md:p-6" aria-live="polite">
           {mensajes.map((m, i) =>
             m.rol === "rumbo" ? (
-              <Burbuja key={i} autor="rumbo">
-                <span className="whitespace-pre-line">{m.texto}</span>
-              </Burbuja>
+              <div key={i} className="flex flex-col items-start gap-2">
+                <Burbuja autor="rumbo">
+                  <span className="whitespace-pre-line">{m.texto}</span>
+                </Burbuja>
+                {m.fuentes?.length ? (
+                  <div className="flex max-w-[88%] flex-wrap gap-2 pl-1 texto-pie" aria-label="Fuentes consultadas">
+                    {m.fuentes.map((fuente) => (
+                      <a
+                        key={fuente.url}
+                        href={fuente.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="rounded-full border border-borde-sutil bg-fondo-superficie px-2.5 py-1 font-semibold text-primario hover:border-borde-foco"
+                      >
+                        {fuente.titulo}
+                      </a>
+                    ))}
+                  </div>
+                ) : null}
+              </div>
             ) : (
               <div key={i} className="flex flex-col items-end gap-1.5">
                 <Burbuja autor="estudiante">{m.texto}</Burbuja>

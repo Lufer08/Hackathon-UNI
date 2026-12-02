@@ -113,6 +113,13 @@ describe("POST /api/chat", () => {
     expect(d.respuesta).toMatch(/psicólogo/);
     expect(d.perfil!.preocupaciones).toEqual(["familia"]);
   });
+  it("plan B responde una duda vocacional fuera del guion y luego retoma la entrevista", async () => {
+    const mensajes = [{ rol: "rumbo" as const, texto: SALUDO.respuesta }, { rol: "estudiante" as const, texto: "¿Qué es Ingeniería de Sistemas?" }];
+    const r = (await (await post({ mensajes })).json()) as ChatResponse;
+    expect(r.respuesta).toMatch(/Sobre tu pregunta/);
+    expect(r.respuesta).toMatch(/Ingeniería de Sistemas/);
+    expect(r.respuesta).toMatch(/Para seguir con tu orientación/);
+  });
   it("rechaza cuerpos inválidos", async () => {
     expect((await post({})).status).toBe(400);
   });

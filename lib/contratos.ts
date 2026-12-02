@@ -79,6 +79,12 @@ export interface Recomendacion {
 export interface MensajeChat {
   rol: "estudiante" | "rumbo";
   texto: string;
+  fuentes?: FuenteChat[];
+}
+
+export interface FuenteChat {
+  titulo: string;
+  url: string;
 }
 
 /** POST /api/chat (dueño B) */
@@ -91,6 +97,7 @@ export interface ChatResponse {
   entendido?: string[]; // etiquetas que el agente entendió del último mensaje ("Entendí →")
   avance?: { intereses: boolean; fortalezas: boolean; preferencias: boolean; preocupacion: boolean };
   perfil?: Perfil; // llega cuando la conversación termina
+  fuentes?: FuenteChat[]; // fuentes oficiales cuando se usó búsqueda web o la biblioteca local
 }
 
 /** POST /api/recomendar (motor de A, ruta de B) */

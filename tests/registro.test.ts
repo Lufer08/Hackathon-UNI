@@ -23,3 +23,13 @@ describe("registro adaptable (D-018)", () => {
     });
   }
 });
+
+describe("conversación flexible (D-019)", () => {
+  const prompt = promptConversacion(["programar", "tecnología"]);
+
+  it("obliga a responder la duda actual antes de retomar el perfil", () => {
+    expect(prompt).toMatch(/RESPONDE SIEMPRE/);
+    expect(prompt).toMatch(/nunca la ignores/);
+    expect(prompt).toMatch(/No lo sé con certeza/);
+  });
+});
