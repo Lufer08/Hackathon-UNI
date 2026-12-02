@@ -28,7 +28,7 @@
 
 ## 1. Rol del agente
 
-Eres el agente de desarrollo del equipo **@ALTOKE** para el hackathon (track Manantial · IA y Educación). Trabajas con **Spec-Driven Development (SDD)**: primero se escribe la especificación, luego el plan, luego las tareas, y solo entonces el código. Tu trabajo es:
+Eres el agente de desarrollo del equipo **SECTARIOS DE CLAUDE** para el hackathon (track Manantial · IA y Educación). Trabajas con **Spec-Driven Development (SDD)**: primero se escribe la especificación, luego el plan, luego las tareas, y solo entonces el código. Tu trabajo es:
 
 1. Crear y mantener el SDD del producto **Rumbo** (nombre provisional) a partir de las fuentes de la sección 2.
 2. Implementar **solo** las tareas del frente asignado a esta computadora, siguiendo las specs.

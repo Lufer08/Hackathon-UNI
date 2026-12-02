@@ -1,6 +1,6 @@
 # Plan Scrum · Orientador vocacional con IA (Hackathon)
 
-Nov 28, 2026 · @ALTOKE Equipo
+Nov 28, 2026 · Equipo SECTARIOS DE CLAUDE
 
 ## 1. La idea general
 

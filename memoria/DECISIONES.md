@@ -141,3 +141,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Decisión: la web usa el logo oficial. `public/logo-rumbo.png` (ícono y nombre) va en la barra de navegación y en el pie; `public/logo-icono.png` es el avatar de Rumbo en el chat; `app/favicon.ico` y `app/icon.png` van en la pestaña. Se mantiene la misma API de `Logo` y `MarcaRumbo` en `components/ui/Logo.tsx`.
 - Nota: en `main` se registró como D-019; en `final` ese número ya era la rama `final`, así que aquí es D-028. Los íconos de la app instalable (HU-41) también salen de `public/logo-icono.png`.
 - Quién: Luis Fernando (PO interino) · Afecta a: todos
+
+## D-029 · 2026-12-02 · El equipo se llama SECTARIOS DE CLAUDE
+- Contexto: el equipo cambió de nombre; antes era @ALTOKE.
+- Decisión: todo lo visible usa "SECTARIOS DE CLAUDE": pie de Inicio, README, LICENSE, CLAUDE.md, slides (HTML y PDF) y el encabezado de `docs/fuentes/` (por pedido del PO, aunque esa carpeta no se edita; solo cambia el nombre del equipo, no el contenido). Las entradas antiguas de la memoria quedan como historia.
+- Quién: PO (C) · Afecta a: todos
