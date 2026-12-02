@@ -14,11 +14,11 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       hecho cuando: P01, P08 y P09 ven pasos distintos según su preocupación; se marcan y se imprimen
 - [x] T-F-06 · HU-35 · Resumen compartible `/resumen` (Q15) · probado en 390 px; compartir en celular real: paso humano
       hecho cuando: el link abre el resumen sin sesión; compartir e imprimir funcionan
-- [x] T-F-07 · HU-36 · Código anónimo y panel del tutor `/tutor` (Q16) · `/tutor?ejemplo=1` abre el aula de los 10 perfiles
+- [x] T-F-07 · HU-36 · Código anónimo y panel del tutor `/tutor` (Q16) · 0ab32a9 · `/tutor?ejemplo=1` abre el aula de los 10 perfiles
       hecho cuando: los códigos de los 10 perfiles pegados juntos dan el resumen del aula y el CSV
 - [x] T-F-08 · HU-37 · Página `/colegios` (Q16)
       hecho cuando: se llega desde Inicio y explica la sesión de 45 min, privacidad y costo
-- [ ] T-F-09 · HU-38 · Medición anónima `/api/evento`, "¿Te ayudó?" e `/impacto` (Q17)
+- [x] T-F-09 · HU-38 · Medición anónima `/api/evento`, "¿Te ayudó?" e `/impacto` (Q17) · probada sin variables; con Upstash: paso humano
       hecho cuando: sin variables no mide y no falla; con Upstash suma contadores por día
 - [ ] T-F-10 · HU-39 · `npm run eval` y `docs/pitch/evals.md` (Q18)
       hecho cuando: corre con claves reales y genera la tabla de casos

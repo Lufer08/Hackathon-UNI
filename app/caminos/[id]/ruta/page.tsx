@@ -1,3 +1,4 @@
+import { RegistrarVista } from "@/components/impacto/RegistrarVista";
 import { HojaDeRuta } from "@/components/ruta/HojaDeRuta";
 import { BotonEnlace, EncabezadoApp, Icono } from "@/components/ui";
 import { cargarCarreras, verCarrera } from "@/lib/motor";
@@ -48,6 +49,7 @@ async function ContenidoRuta({ params }: { params: Promise<{ id: string }> }) {
             </p>
           </div>
           <HojaDeRuta carreraId={carrera.id} />
+          <RegistrarVista evento="ruta_vista" />
         </>
       )}
     </main>

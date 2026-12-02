@@ -1,5 +1,6 @@
 "use client";
 
+import { registrarEvento } from "@/lib/evento";
 import { Icono, OpcionPerfil, clasesBoton } from "@/components/ui";
 import type { Perfil, Recomendacion } from "@/lib/contratos";
 import { sesion } from "@/lib/sesion";
@@ -46,6 +47,7 @@ export function MenuPerfiles({ perfiles, anchoCompleto }: { perfiles: ResumenPer
       const recomendaciones = (await rRecs.json()) as Recomendacion[];
       sesion.borrarTodo();
       sesion.guardarPerfil(perfil);
+      registrarEvento("ejemplo_usado");
       sesion.guardarRecomendaciones(recomendaciones);
       router.push("/caminos");
     } catch {

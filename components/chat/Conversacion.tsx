@@ -5,6 +5,7 @@ import type { ChatResponse, MensajeChat, Perfil, Recomendacion } from "@/lib/con
 import { explicar } from "@/lib/agente/explicar";
 import { hayAngustia } from "@/lib/agente/pedidos";
 import { SALUDO } from "@/lib/agente/saludo";
+import { registrarEvento } from "@/lib/evento";
 import { sesion } from "@/lib/sesion";
 import { useEffect, useRef, useState } from "react";
 import { PanelEntendido, TarjetaCuidado } from "./PanelEntendido";
@@ -57,6 +58,7 @@ export function Conversacion() {
     if (esperando || final) return;
     const nuevos: MensajeChat[] = [...mensajes, { rol: "estudiante", texto }];
     const indice = nuevos.length - 1;
+    registrarEvento("conversacion_inicio", true);
     setMensajes(nuevos);
     setOpciones([]);
     setEsperando(true);
@@ -76,7 +78,10 @@ export function Conversacion() {
       if (d.avance) setAvance(d.avance);
       if (d.caminosProvisionales) setCaminos(d.caminosProvisionales);
       setOpciones(d.opciones ?? []);
-      if (d.perfil) await cerrar(d.perfil);
+      if (d.perfil) {
+        registrarEvento("perfil_listo", true);
+        await cerrar(d.perfil);
+      }
     } catch {
       setError(true);
     } finally {

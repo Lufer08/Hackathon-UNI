@@ -2,6 +2,7 @@
 
 import { Icono } from "@/components/ui";
 import { crearCodigo } from "@/lib/codigo";
+import { registrarEvento } from "@/lib/evento";
 import type { Perfil, Recomendacion } from "@/lib/contratos";
 import { useState } from "react";
 
@@ -30,6 +31,7 @@ export function CodigoTutor({ perfil, recomendaciones }: { perfil: Perfil; recom
             try {
               await navigator.clipboard.writeText(codigo);
               setCopiado(true);
+              registrarEvento("codigo_copiado", true);
               setTimeout(() => setCopiado(false), 2000);
             } catch {
               // sin portapapeles: el código sigue visible

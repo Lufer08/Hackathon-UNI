@@ -4,7 +4,9 @@ import { useMontado } from "@/components/caminos/useMontado";
 import { BotonEnlace, Burbuja, CampoMensaje, Chip, Etiqueta, Icono } from "@/components/ui";
 import type { DudasResponse, MensajeChat, Perfil } from "@/lib/contratos";
 import { esPedidoPapas } from "@/lib/agente/pedidos";
+import { TeAyudo } from "@/components/impacto/TeAyudo";
 import { enlaceResumen } from "@/lib/enlaces";
+import { registrarEvento } from "@/lib/evento";
 import { sesion } from "@/lib/sesion";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -106,6 +108,7 @@ export function ChatDudas({ carreraId, nombre }: { carreraId: string; nombre: st
     if (!perfil || esperando) return;
     const historial: MensajeChat[] = turnos.map((t) => ({ rol: t.rol, texto: t.texto }));
     setTurnos((ts) => [...ts, { rol: "estudiante", texto: pregunta }]);
+    registrarEvento(esPedidoPapas(pregunta) ? "resumen_familia" : "duda_enviada");
     setEsperando(true);
     try {
       const r = await fetch("/api/dudas", {
@@ -176,6 +179,7 @@ export function ChatDudas({ carreraId, nombre }: { carreraId: string; nombre: st
             <span className="text-texto-3">Rumbo está escribiendo…</span>
           </Burbuja>
         )}
+        {turnos.length >= 2 && !esperando && <TeAyudo />}
         <div ref={fin} />
       </div>
       <div className="flex flex-col gap-3 border-t border-borde-sutil p-4 md:p-6">

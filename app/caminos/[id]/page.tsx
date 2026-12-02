@@ -1,3 +1,4 @@
+import { RegistrarVista } from "@/components/impacto/RegistrarVista";
 import {
   ElegirCamino,
   InsigniaCamino,
@@ -90,6 +91,7 @@ async function ContenidoDetalle({ params }: { params: Promise<{ id: string }> })
   return (
       <main className="mx-auto flex w-full max-w-[1200px] flex-col gap-6 px-4 pt-6 pb-28 md:px-12 md:pt-8 lg:pb-8">
         <VolverACaminos />
+        <RegistrarVista evento="detalle_visto" />
 
         {/* Hero del camino */}
         <section className="flex flex-col gap-4 rounded-2xl bg-fondo-base p-6 shadow-flotante md:p-8">

@@ -5,6 +5,7 @@ import type { Perfil, Recomendacion } from "@/lib/contratos";
 import { hayCambios, type CambiosEscenario } from "@/lib/escenario";
 import type { Simulacion } from "@/lib/motor/simular";
 import { ciudadesMuestra } from "@/lib/motor/muestra";
+import { registrarEvento } from "@/lib/evento";
 import { useRef, useState, type ReactNode } from "react";
 import { COLOR_CAMINO, type NumeroCamino } from "./formato";
 
@@ -89,6 +90,7 @@ export function Simulador({
       setEstado("listo");
       return;
     }
+    registrarEvento("simulador_usado", true);
     const id = ++pedido.current;
     setEstado("cargando");
     try {

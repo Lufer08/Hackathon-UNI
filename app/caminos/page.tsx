@@ -3,6 +3,8 @@
 import { AsiTeEntendi } from "@/components/caminos/AsiTeEntendi";
 import { Simulador } from "@/components/caminos/Simulador";
 import { CodigoTutor } from "@/components/tutor/CodigoTutor";
+import { RegistrarVista } from "@/components/impacto/RegistrarVista";
+import { TeAyudo } from "@/components/impacto/TeAyudo";
 import { TarjetaCamino } from "@/components/caminos/TarjetaCamino";
 import { useMontado } from "@/components/caminos/useMontado";
 import { BotonEnlace, EncabezadoApp, Etiqueta, Icono } from "@/components/ui";
@@ -90,6 +92,8 @@ export default function Caminos() {
                 window.scrollTo({ top: 0, behavior: "smooth" });
               }}
             />
+            <RegistrarVista evento="caminos_vistos" />
+            <TeAyudo />
             <CodigoTutor perfil={datos.perfil!} recomendaciones={datos.recomendaciones!} />
             <aside className="flex flex-col gap-4 rounded-xl bg-fondo-base p-5 md:flex-row md:items-center md:justify-between md:p-6">
               <div className="flex gap-3">
