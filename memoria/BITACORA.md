@@ -147,3 +147,4 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Siguiente paso exacto: Q19 · T-F-14 pitch de la final (actualizar la marca de las slides con `public/logo-rumbo.png`).
 - Pruebas: `npm test` ✔ (128) · typecheck ✔ · lint ✔ · build ✔
 - Llamadas a Figma usadas: 0
+- Agregado 19:40: el cambio de nombre también se aplicó en `main` (5759deb, D-029) porque el link público https://hackathon-uni.vercel.app sale de `main` y seguía mostrando @ALTOKE. Verificado en el link: el pie dice "SECTARIOS DE CLAUDE". 4 verificaciones en verde en `main` (101 pruebas).
