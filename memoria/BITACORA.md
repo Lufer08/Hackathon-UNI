@@ -170,3 +170,11 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Bloqueos: ninguno técnico. La conversación usa Gemini con la clave gratuita; Google Search en Gemini 3.5 requiere una cuota compatible, pero sin ella se muestran fuentes oficiales y continúa el plan B.
 - Pruebas: `npm test` ✔ (101) · typecheck ✔ · lint ✔ · build ✔ (terminal local, Next generó 95 páginas) · producción: Gemini respondió una duda fuera del guion ✔
 - Llamadas a Figma usadas: 0
+
+## 2026-12-02 14:47 · Luis Fernando Reyes · juntar main en final
+- Objetivo: una sola versión para la entrega de las 16:00. `main` tenía la conversación flexible con RAG de Stiv (commits e399708, 2aa594b, 1df9814, bdfb77a) y `final` tenía toda la fase final de Ricardo.
+- Hecho: merge de `main` en `final` (ed36bf3). Conflictos resueltos: contrato (`caminosProvisionales` y `fuentes`), `lib/agente/conversacion.ts` (crisis, caminos provisionales y RAG juntos), prompt (charla viva de Ricardo + responder primero las dudas con el contexto recuperado de Stiv), `.env.example`, memoria. D-020 de Stiv renumerado como D-030; el logo es D-028.
+- Siguiente paso exacto: publicar `final` en producción (Vercel) y que nadie vuelva a subir a `main`.
+- Pruebas: `npm test` ✔ (138) · typecheck ✔ · lint ✔ · build ✔ · 10 pantallas 200 · chat con pregunta en medio ✔ (plan B)
+- Llamadas a Figma usadas: 0
+
