@@ -135,3 +135,15 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Bloqueos: fuentes de datos reales; variables de Vercel Preview.
 - Pruebas: `npm test` ✔ (128) · typecheck ✔ · lint ✔ · build ✔ · eval real 23/23 · capturas de Te conozco a 1440 px
 - Llamadas a Figma usadas: 0
+
+## 2026-12-02 19:36 · Ricardo Sulca · turno 9 · logo oficial y nombre del equipo (rama `final`)
+- Objetivo: traer a `final` el logo oficial que Luis Fernando subió a `main` (b50d65c), rehacer los íconos de la app y cambiar el nombre del equipo.
+- Hecho:
+  - Cherry-pick de b50d65c (494fb28, autor Luis Fernando): logo en barra, pie (`<Logo alto={28} />`, se conserva el enlace a /colegios), avatar del chat y favicon. Conflicto en DECISIONES resuelto: la decisión del logo queda como D-028 (en `main` era D-019, número ya usado en `final`).
+  - Íconos de la app instalable desde `public/logo-icono.png`: icono-192, icono-512, icono.svg, `app/apple-icon.png` y nuevo `icono-maskable-512.png` con fondo lleno (sin el borde del cuadrado original); manifest apuntando al maskable; se quitó el favicon SVG viejo del layout (851ff7a).
+  - Nombre del equipo: "@ALTOKE" → "SECTARIOS DE CLAUDE" en pie de Inicio, README, LICENSE, CLAUDE.md, `docs/fuentes/` (solo el encabezado) y slides HTML y PDF regenerado (7 páginas) (D-029).
+- Verificado: barra, pie y avatar del chat a 1440 y 390 px; favicon, icon.png y apple-icon servidos; PDF sin "ALTOKE".
+- Ojo: `main` recibió commits después de `entrega-r1` (logo, "chat flexible con RAG", D-020 propia). D-019 dice que `main` está congelada: conviene que el equipo decida si eso sigue en `main` o pasa a `final`. Las slides todavía usan la marca vieja en la portada.
+- Siguiente paso exacto: Q19 · T-F-14 pitch de la final (actualizar la marca de las slides con `public/logo-rumbo.png`).
+- Pruebas: `npm test` ✔ (128) · typecheck ✔ · lint ✔ · build ✔
+- Llamadas a Figma usadas: 0
