@@ -99,6 +99,20 @@ describe("POST /api/chat", () => {
     expect(d.perfil).toMatchObject({ ciudad: "Lima", notas: { Matemática: "AD" }, preocupaciones: ["costo"], preferencias: { duracion: "corta" } });
     expect(recomendar(d.perfil!)[0].carreraId).toBe("C27");
   });
+  it("HU-33: los caminos provisionales aparecen desde el primer interés y se afinan con cada respuesta", async () => {
+    const mensajes: { rol: "estudiante" | "rumbo"; texto: string }[] = [];
+    let d = (await (await post({ mensajes })).json()) as ChatResponse;
+    const vistos: ChatResponse[] = [];
+    for (const texto of ["Me gusta programar", "Matemática AD", "Corta y técnica"]) {
+      mensajes.push({ rol: "rumbo", texto: d.respuesta }, { rol: "estudiante", texto });
+      d = (await (await post({ mensajes })).json()) as ChatResponse;
+      vistos.push(d);
+    }
+    expect(vistos[0].caminosProvisionales).toHaveLength(3);
+    expect(vistos[2].caminosProvisionales![0].carreraId).toBe("C27");
+    const nada = (await (await post({ mensajes: [{ rol: "rumbo", texto: SALUDO.respuesta }, { rol: "estudiante", texto: "No sé, la verdad" }] })).json()) as ChatResponse;
+    expect(nada.caminosProvisionales).toBeUndefined();
+  });
   it("plan B: P10 dice que no sabe, recibe una repregunta con ejemplos y llega a 3 caminos", async () => {
     const mensajes = [{ rol: "rumbo", texto: SALUDO.respuesta }, { rol: "estudiante", texto: "No sé, la verdad" }];
     const r = (await (await post({ mensajes })).json()) as ChatResponse;

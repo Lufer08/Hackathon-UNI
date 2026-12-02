@@ -4,7 +4,7 @@
 import type { ChatResponse, MensajeChat, Nota } from "../contratos";
 import { MAPEO_INTERESES, normalizarPreferencia, normalizarPreocupacion, obtenerEtiquetas } from "../motor";
 import { CURSOS } from "../../prompts/conversacion";
-import { ALIAS_CURSO, aPerfil, avance } from "./extraer";
+import { ALIAS_CURSO, aPerfil, avance, caminosProvisionales } from "./extraer";
 import { sinTildes } from "./pedidos";
 import { SALUDO } from "./saludo";
 
@@ -102,6 +102,8 @@ export function turnoSinModelo(mensajes: MensajeChat[]): ChatResponse {
     limpio.preocupaciones = ["indecision"];
   }
   const av = avance(limpio);
+  const provisionales = caminosProvisionales(limpio);
+  const extra = provisionales ? { caminosProvisionales: provisionales } : {};
   const lleno: Record<Paso, boolean> = {
     intereses: av.intereses,
     fortalezas: av.fortalezas,
@@ -119,9 +121,10 @@ export function turnoSinModelo(mensajes: MensajeChat[]): ChatResponse {
       respuesta: "¡Gracias por contarme todo esto! Con lo que me dijiste ya puedo mostrarte 3 caminos para explorar.",
       entendido,
       avance: av,
+      ...extra,
       perfil,
     };
   }
   const q = PREGUNTAS[siguiente];
-  return { respuesta: preguntas[siguiente] > 0 ? q.repregunta : q.texto, opciones: q.opciones, entendido, avance: av };
+  return { respuesta: preguntas[siguiente] > 0 ? q.repregunta : q.texto, opciones: q.opciones, entendido, avance: av, ...extra };
 }

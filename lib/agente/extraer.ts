@@ -2,7 +2,7 @@
 // Las etiquetas que no están se mapean con la tabla de A (D-011) o se descartan. Nunca se inventa nada.
 import { z } from "zod";
 import type { ChatResponse, Nota, Perfil, Preocupacion } from "../contratos";
-import { normalizarIntereses, normalizarPreocupacion } from "../motor";
+import { normalizarIntereses, normalizarPreocupacion, recomendar } from "../motor";
 import { CURSOS } from "../../prompts/conversacion";
 
 const NOTAS = ["AD", "A", "B", "C"] as const;
@@ -102,4 +102,21 @@ export function aPerfil(l: ReturnType<typeof limpiar>, forzar = false): Perfil |
     preocupaciones: l.preocupaciones,
     ...(l.preocupacionTexto ? { preocupacionTexto: l.preocupacionTexto } : {}),
   };
+}
+
+/**
+ * HU-33 (D-022): los 3 caminos del motor con lo entendido hasta ahora. Solo si ya hay intereses;
+ * lo que falta cuenta como "indiferente" y no se muestra como perfil final.
+ */
+export function caminosProvisionales(l: ReturnType<typeof limpiar>): ChatResponse["caminosProvisionales"] {
+  if (!l.intereses.length) return undefined;
+  const perfil: Perfil = {
+    ciudad: l.ciudad ?? "",
+    intereses: l.intereses,
+    fortalezas: l.fortalezas,
+    notas: l.notas,
+    preferencias: { duracion: l.duracion ?? "indiferente", tipo: l.tipo ?? "indiferente" },
+    preocupaciones: l.preocupaciones,
+  };
+  return recomendar(perfil).map((r) => ({ carreraId: r.carreraId, nombre: r.nombre, puntaje: r.puntaje }));
 }

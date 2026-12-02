@@ -4,9 +4,9 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
 
 - [x] T-F-01 · HU-31 · Dudas como agente con herramientas y "Rumbo consultó" (Q11) · 5a8f80c · probado con Gemini: P01, P02, P04
       hecho cuando: P01 compara con C01, P02 pide algo más corto y P04 pregunta por otra ciudad usando herramientas; plan B igual
-- [x] T-F-02 · HU-32 · Simulador "¿Y si…?" en Tus 3 caminos (Q12) · probado P01 y P04 en 1440 y 390 px
+- [x] T-F-02 · HU-32 · Simulador "¿Y si…?" en Tus 3 caminos (Q12) · ef18923 · probado P01 y P04 en 1440 y 390 px
       hecho cuando: P01 sin preocupación de costo cambia sus caminos con flechas y frases del desglose; funciona en 390 px
-- [ ] T-F-03 · HU-33 · Caminos provisionales en la conversación (Q13)
+- [x] T-F-03 · HU-33 · Caminos provisionales en la conversación (Q13) · probado con Gemini y con plan B
       hecho cuando: el panel muestra "Por ahora" desde el primer interés, con IA y sin IA
 - [ ] T-F-04 · HU-27 · Voz en Te conozco y Dudas (Q14)
       hecho cuando: en Chrome se dicta un mensaje; en un navegador sin soporte el botón no aparece

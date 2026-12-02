@@ -91,6 +91,7 @@ export interface ChatResponse {
   entendido?: string[]; // etiquetas que el agente entendió del último mensaje ("Entendí →")
   avance?: { intereses: boolean; fortalezas: boolean; preferencias: boolean; preocupacion: boolean };
   perfil?: Perfil; // llega cuando la conversación termina
+  caminosProvisionales?: { carreraId: string; nombre: string; puntaje: number }[]; // HU-33 (D-022): top 3 del motor con lo entendido hasta ahora
 }
 
 /** POST /api/recomendar (motor de A, ruta de B) */

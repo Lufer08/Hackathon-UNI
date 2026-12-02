@@ -27,6 +27,7 @@ export function Conversacion() {
   const [opciones, setOpciones] = useState<string[]>(() => (sesion.leerConversacion().length > 1 ? [] : SALUDO.opciones!));
   const [entendidoPor, setEntendidoPor] = useState<Record<number, string[]>>({});
   const [avance, setAvance] = useState(AVANCE_VACIO);
+  const [caminos, setCaminos] = useState<NonNullable<ChatResponse["caminosProvisionales"]>>([]);
   const [esperando, setEsperando] = useState(false);
   const [final, setFinal] = useState<{ recomendaciones: Recomendacion[] } | null>(null);
   const [error, setError] = useState(false);
@@ -73,6 +74,7 @@ export function Conversacion() {
       sesion.guardarConversacion(conRespuesta);
       if (d.entendido?.length) setEntendidoPor((e) => ({ ...e, [indice]: d.entendido! }));
       if (d.avance) setAvance(d.avance);
+      if (d.caminosProvisionales) setCaminos(d.caminosProvisionales);
       setOpciones(d.opciones ?? []);
       if (d.perfil) await cerrar(d.perfil);
     } catch {
@@ -88,6 +90,7 @@ export function Conversacion() {
     setOpciones(SALUDO.opciones!);
     setEntendidoPor({});
     setAvance(AVANCE_VACIO);
+    setCaminos([]);
     setFinal(null);
     setError(false);
   }
@@ -190,7 +193,7 @@ export function Conversacion() {
         </div>
       </section>
       <div className="hidden flex-col gap-4 lg:sticky lg:top-6 lg:flex">
-        <PanelEntendido avance={final ? { intereses: true, fortalezas: true, preferencias: true, preocupacion: true } : avance} entendido={todoEntendido} />
+        <PanelEntendido avance={final ? { intereses: true, fortalezas: true, preferencias: true, preocupacion: true } : avance} entendido={todoEntendido} caminos={final ? [] : caminos} />
         {cuidado && <TarjetaCuidado />}
       </div>
     </div>

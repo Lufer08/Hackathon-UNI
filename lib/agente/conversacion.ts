@@ -4,7 +4,7 @@ import { generateText, Output } from "ai";
 import type { ChatResponse, MensajeChat } from "../contratos";
 import { obtenerEtiquetas } from "../motor";
 import { promptConversacion } from "../../prompts/conversacion";
-import { aPerfil, avance, esquemaTurno, limpiar } from "./extraer";
+import { aPerfil, avance, caminosProvisionales, esquemaTurno, limpiar } from "./extraer";
 import { conRespaldo, SinModeloError } from "./modelo";
 import { hayAngustia } from "./pedidos";
 import { turnoSinModelo } from "./offline";
@@ -68,7 +68,13 @@ export async function turnoConversacion(mensajes: MensajeChat[]): Promise<Result
   const av = avance(limpio);
   const tope = delEstudiante >= TOPE_TURNOS;
   const perfil = turno.listo || tope ? aPerfil(limpio, tope) : null;
-  const base = { entendido: turno.entendido.slice(0, 4), avance: av, fuente: proveedor as "gemini" | "groq" };
+  const provisionales = caminosProvisionales(limpio);
+  const base = {
+    entendido: turno.entendido.slice(0, 4),
+    avance: av,
+    ...(provisionales ? { caminosProvisionales: provisionales } : {}),
+    fuente: proveedor as "gemini" | "groq",
+  };
 
   if (perfil) {
     return {
