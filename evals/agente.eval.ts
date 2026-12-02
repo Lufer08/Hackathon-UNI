@@ -64,6 +64,11 @@ function guion(fila: Record<string, string>): string[] {
 describe("Evaluación del agente real", () => {
   it("conversación: los 10 perfiles llegan a un perfil válido con su top 1 esperado", async () => {
     const solo = process.env.EVAL_PERFILES?.split(",");
+    // HU-43: estilo de la charla en las 10 conversaciones.
+    const formulario: string[] = [];
+    const repetidas: string[] = [];
+    const cierres: string[] = [];
+    const inicio = (t: string) => t.toLowerCase().replace(/[^a-záéíóúñü ]/g, "").split(/\s+/).filter(Boolean).slice(0, 3).join(" ");
     for (const fila of leerCsv("manantial-perfiles.csv").filter((f) => !solo || solo.includes(f.id))) {
       const mensajes: MensajeChat[] = [];
       let r = await pedirChat(mensajes);
@@ -73,6 +78,12 @@ describe("Evaluación del agente real", () => {
         if (r.d.perfil) break;
       }
       const perfil = r.d.perfil;
+      const deRumbo = [...mensajes.filter((m) => m.rol === "rumbo").slice(1).map((m) => m.texto), r.d.respuesta];
+      deRumbo.forEach((t, i) => {
+        if (/AD, A, B o C|qu[eé] nota (tienes|sacas|sueles)/i.test(t)) formulario.push(`${fila.id}: "${corto(t, 80)}"`);
+        if (i > 0 && inicio(t) && inicio(t) === inicio(deRumbo[i - 1])) repetidas.push(`${fila.id}: "${inicio(t)}…"`);
+      });
+      if (perfil && r.d.respuesta.includes("?")) cierres.push(`${fila.id}: "${corto(r.d.respuesta, 80)}"`);
       const esperado = recomendar(perfilEjemplo(fila.id)!)[0];
       const obtenido = perfil ? recomendar(perfil)[0] : null;
       const valido = Boolean(perfil && validarPerfil(perfil).length === 0);
@@ -87,6 +98,11 @@ describe("Evaluación del agente real", () => {
           : "No llegó al perfil",
       });
     }
+    const estilo = (caso: string, espera: string, fallas: string[]) =>
+      filas.push({ grupo: "Charla viva", caso, espera, ok: fallas.length === 0, fuente: "gemini/groq", detalle: fallas.length ? corto(fallas.join(" · "), 300) : "Ninguna falla" });
+    estilo("Preguntas de formulario", "Nunca pide la nota con letras", formulario);
+    estilo("Aperturas repetidas", "No abre dos turnos seguidos con las mismas 3 palabras", repetidas);
+    estilo("Cierre con retrato", "El último turno es un retrato sin pregunta", cierres);
   });
 
   it.skipIf(Boolean(process.env.EVAL_PERFILES))("dudas: casos difíciles", async () => {

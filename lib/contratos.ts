@@ -88,6 +88,7 @@ export interface ChatRequest {
 export interface ChatResponse {
   respuesta: string;
   opciones?: string[]; // respuestas rápidas (chips de selección)
+  multiple?: boolean; // HU-43 (D-027): las opciones se pueden marcar varias y enviar juntas
   entendido?: string[]; // etiquetas que el agente entendió del último mensaje ("Entendí →")
   avance?: { intereses: boolean; fortalezas: boolean; preferencias: boolean; preocupacion: boolean };
   perfil?: Perfil; // llega cuando la conversación termina

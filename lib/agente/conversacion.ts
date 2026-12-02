@@ -17,12 +17,12 @@ export const TOPE_TURNOS = 10;
 export { SALUDO };
 
 /** Si el modelo cierra antes de tiempo, se pregunta lo que falta (nunca se rellena). */
-const FALTA: { parte: "intereses" | "ciudad" | "fortalezas" | "preferencias" | "preocupacion"; pregunta: string; opciones: string[] }[] = [
-  { parte: "intereses", pregunta: "Antes de seguir, cuéntame un poco más: ¿qué te gusta hacer?", opciones: ["Tecnología", "Arte o diseño", "Ayudar a personas", "Números", "No sé todavía"] },
-  { parte: "fortalezas", pregunta: "¿En qué cursos del colegio te va mejor y qué nota sueles tener?", opciones: ["Matemática", "Comunicación", "Ciencia y Tecnología", "Arte y Cultura"] },
-  { parte: "preferencias", pregunta: "¿Prefieres una carrera corta (2 a 3 años) o larga (5 años)? ¿Técnico o universidad?", opciones: ["Corta y técnica", "Larga, universidad", "Me da igual"] },
-  { parte: "ciudad", pregunta: "¿En qué ciudad vives?", opciones: ["Lima", "Arequipa", "Trujillo", "Cusco", "Otra"] },
-  { parte: "preocupacion", pregunta: "Última: ¿qué es lo que más te preocupa al elegir qué estudiar?", opciones: ["El costo", "Que dure mucho", "Lo que piense mi familia", "Elegir mal", "Mudarme"] },
+const FALTA: { parte: "intereses" | "ciudad" | "fortalezas" | "preferencias" | "preocupacion"; pregunta: string; opciones: string[]; multiple: boolean }[] = [
+  { parte: "intereses", pregunta: "Antes de seguir, cuéntame un poco más: un sábado sin tareas, ¿en qué se te van las horas?", opciones: ["Videojuegos o la compu", "Dibujo y diseño", "Ayudar a personas", "Números y negocios", "Ni idea, la verdad"], multiple: true },
+  { parte: "fortalezas", pregunta: "¿Y en el cole? ¿Qué curso te sale casi sin estudiar y cuál te cuesta más?", opciones: ["Matemática", "Comunicación", "Ciencia y Tecnología", "Arte y Cultura", "Inglés"], multiple: true },
+  { parte: "preferencias", pregunta: "Cuando acabes el colegio, ¿te ves con algo corto (2 a 3 años) o te animas a 5 años de universidad?", opciones: ["Algo corto y técnico", "Universidad, 5 años", "Me da igual"], multiple: false },
+  { parte: "ciudad", pregunta: "¿Y desde qué ciudad me escribes?", opciones: ["Lima", "Arequipa", "Trujillo", "Cusco", "Otra"], multiple: false },
+  { parte: "preocupacion", pregunta: "Última: cuando piensas en elegir qué estudiar, ¿qué es lo que más te da vueltas en la cabeza?", opciones: ["Que sea muy caro", "Una carrera muy larga", "Lo que diga mi familia", "Elegir mal", "Tener que mudarme"], multiple: false },
 ];
 
 const aMensajes = (mensajes: MensajeChat[]) =>
@@ -92,7 +92,8 @@ export async function turnoConversacion(mensajes: MensajeChat[]): Promise<Result
   }
   if (turno.listo || tope) {
     const falta = FALTA.find((f) => (f.parte === "ciudad" ? !limpio.ciudad : !av[f.parte]))!;
-    return { ...base, respuesta: conCuidado(falta.pregunta, mensajes), opciones: falta.opciones };
+    return { ...base, respuesta: conCuidado(falta.pregunta, mensajes), opciones: falta.opciones, multiple: falta.multiple };
   }
-  return { ...base, respuesta: conCuidado(turno.respuesta, mensajes), opciones: turno.opciones.slice(0, 5) };
+  const opciones = turno.opciones.slice(0, 5);
+  return { ...base, respuesta: conCuidado(turno.respuesta, mensajes), opciones, ...(turno.multiple && opciones.length > 1 ? { multiple: true } : {}) };
 }

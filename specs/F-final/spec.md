@@ -84,6 +84,21 @@ La ronda 1 se entregó con `main` en `934253c` (etiqueta `entrega-r1`). Para la 
 ### HU-27 · Voz (Should en esta fase)
 - El botón de voz del `CampoMensaje` dicta con Web Speech API (es-PE) en Te conozco y Dudas. Si el navegador no lo soporta, el botón no aparece.
 
+### HU-43 · Charla viva, no un test (Must · pedido del PO el 2 de diciembre)
+- Como estudiante, quiero que Te conozco se sienta como una conversación con alguien que me escucha, no como un formulario, para contar más y con ganas.
+- Criterios de aceptación:
+  - Dado cualquier turno, cuando Rumbo pregunta, entonces lo hace con situaciones o dilemas de la vida diaria ("un sábado sin tareas", "¿arreglar la compu de tu tía o diseñar el afiche de la kermés?"), nunca como formulario. No pide la nota con letras de entrada: pregunta qué curso le sale fácil y cuál le cuesta, y deduce la nota (fácil → A; "el mejor", "siempre AD" → AD; "me cuesta" → B). La deducción se ve en "Entendí →" y se corrige en "Así te entendí".
+  - Dada una respuesta, cuando Rumbo reacciona, entonces retoma un detalle concreto de lo que dijo (no un "¡Qué bien!" genérico) y no abre dos turnos seguidos con las mismas palabras.
+  - Dado un mensaje con varias cosas (gustos, ciudad, notas), cuando Rumbo responde, entonces las anota todas y no vuelve a preguntarlas.
+  - Dada una pregunta del estudiante en medio de la charla, cuando Rumbo responde, entonces contesta breve y honesto (o dice que lo verá en sus caminos o en Dudas) y luego sigue.
+  - Dada una pregunta que admite varias respuestas (gustos, cursos), cuando aparecen las opciones, entonces se pueden marcar varias y enviarlas juntas (D-027).
+  - Dado que con lo entendido entra un camino nuevo al top 3 del motor, cuando llega la respuesta, entonces el chat muestra "Asoma un camino → <nombre>" con el color de su número (solo carreras del CSV; no es una recomendación final).
+  - Dado el cierre, cuando Rumbo tiene todo, entonces devuelve un retrato de 2 frases hecho solo con lo que el estudiante dijo, antes de mostrar los 3 caminos.
+  - Plan B sin IA: las preguntas también son situaciones, reacciona con lo que entendió ("Anoto: programar, tecnología") y deduce "me cuesta" como B.
+  - `npm run eval` mide el estilo en las 10 charlas: ninguna pregunta de formulario por la nota y ninguna apertura repetida en turnos seguidos.
+- Pantalla: 03 Te conozco (mismos tokens y componentes, D-020). Contratos: `ChatResponse.multiple` (D-027).
+- Pruebas: P01, P08 y P10 con IA; P01 y P02 con plan B.
+
 ## Preguntas abiertas
 - Fecha de la Gran Final y si se puede actualizar el link de la ronda 1 (dueño: Ricardo).
 - Fuentes reales para HU-40 y HU-42 (dueño: equipo, con el prompt de fuentes).

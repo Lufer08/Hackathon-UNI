@@ -29,6 +29,8 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
 - [!] T-F-13 · HU-42 · Datos reales con fuente (Q19) · bloqueada: faltan las fuentes (prompt en la guía de cierre del turno 7)
       hecho cuando: cada dato real muestra fuente y fecha; lo demás sigue como ficticio
 - [ ] T-F-14 · Pitch de la final: slides, video y guion con lo nuevo (Q19, con ayuda humana)
+- [x] T-F-15 · HU-43 · Charla viva, no un test: prompt, plan B, opciones múltiples, "Asoma un camino", retrato y eval de estilo (Q20) · eval: 10/10 charlas y 3/3 de estilo
+      dueño: C (pedido del PO) · depende de: T-F-03 · hecho cuando: el eval de estilo pasa en las 10 charlas y P01 se siente como charla en el link
 
 ## Pasos humanos de la final
 - [ ] Vercel: activar las variables de entorno también para **Preview**, para que la rama `final` tenga IA en su link de prueba.

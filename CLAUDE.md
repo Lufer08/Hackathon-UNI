@@ -553,6 +553,7 @@ Claude toma el primer paso que tenga tareas pendientes. El orden prioriza que el
 | Q17 | Impacto | T-F-09 | Contadores anónimos, "¿Te ayudó?" e `/impacto` |
 | Q18 | Confianza | T-F-10, T-F-11, T-F-12 | Evals del agente, protocolo de crisis, app instalable y límite de uso |
 | Q19 | Datos reales y pitch | T-F-13, T-F-14 | Datos con fuente (cuando lleguen) y pitch de la final |
+| Q20 | Charla viva | T-F-15 | Te conozco se siente como conversación y no como test (pedido del PO) |
 
 **T-C-01 (Vercel)** lo hace una persona a mano con su cuenta. El primer turno después de que exista el link lo anota en `memoria/ESTADO.md`.
 

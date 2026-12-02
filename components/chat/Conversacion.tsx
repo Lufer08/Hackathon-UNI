@@ -1,6 +1,6 @@
 "use client";
 
-import { BotonEnlace, Burbuja, CampoMensaje, Chip, Icono } from "@/components/ui";
+import { Boton, BotonEnlace, Burbuja, CampoMensaje, Chip, Icono } from "@/components/ui";
 import type { ChatResponse, MensajeChat, Perfil, Recomendacion } from "@/lib/contratos";
 import { explicar } from "@/lib/agente/explicar";
 import { hayAngustia } from "@/lib/agente/pedidos";
@@ -13,6 +13,9 @@ import { PanelEntendido, TarjetaCuidado } from "./PanelEntendido";
 // Figma 03 · Te conozco (HU-04). Se monta solo en el navegador: lee y guarda la charla en sessionStorage (D-004).
 
 const AVANCE_VACIO = SALUDO.avance!;
+type Caminos = NonNullable<ChatResponse["caminosProvisionales"]>;
+// Cada camino conserva su color y su número (reglas visuales del Figma).
+const COLOR_CAMINO = ["bg-camino-1 text-texto-sobre-oscuro", "bg-camino-2 text-texto", "bg-camino-3 text-texto"];
 const RESUMEN = [
   ["intereses", "Gustos"],
   ["fortalezas", "Cursos"],
@@ -26,9 +29,14 @@ export function Conversacion() {
     return guardada.length ? guardada : [{ rol: "rumbo", texto: SALUDO.respuesta }];
   });
   const [opciones, setOpciones] = useState<string[]>(() => (sesion.leerConversacion().length > 1 ? [] : SALUDO.opciones!));
+  // HU-43 (D-027): cuando la pregunta admite varias respuestas, los chips se marcan y se envían juntos.
+  const [multiple, setMultiple] = useState(() => sesion.leerConversacion().length <= 1 && Boolean(SALUDO.multiple));
+  const [marcadas, setMarcadas] = useState<string[]>([]);
+  // HU-43: caminos que entran al top 3 con cada respuesta ("Asoma un camino →").
+  const [asomaPor, setAsomaPor] = useState<Record<number, { nombre: string; puesto: number }[]>>({});
   const [entendidoPor, setEntendidoPor] = useState<Record<number, string[]>>({});
   const [avance, setAvance] = useState(AVANCE_VACIO);
-  const [caminos, setCaminos] = useState<NonNullable<ChatResponse["caminosProvisionales"]>>([]);
+  const [caminos, setCaminos] = useState<Caminos>([]);
   const [esperando, setEsperando] = useState(false);
   const [final, setFinal] = useState<{ recomendaciones: Recomendacion[] } | null>(null);
   const [error, setError] = useState(false);
@@ -61,6 +69,7 @@ export function Conversacion() {
     registrarEvento("conversacion_inicio", true);
     setMensajes(nuevos);
     setOpciones([]);
+    setMarcadas([]);
     setEsperando(true);
     setError(false);
     try {
@@ -76,8 +85,16 @@ export function Conversacion() {
       sesion.guardarConversacion(conRespuesta);
       if (d.entendido?.length) setEntendidoPor((e) => ({ ...e, [indice]: d.entendido! }));
       if (d.avance) setAvance(d.avance);
-      if (d.caminosProvisionales) setCaminos(d.caminosProvisionales);
+      if (d.caminosProvisionales) {
+        const antes = new Set(caminos.map((c) => c.carreraId));
+        const nuevos = d.caminosProvisionales
+          .map((c, puesto) => ({ nombre: c.nombre, puesto, nuevo: !antes.has(c.carreraId) }))
+          .filter((c) => c.nuevo);
+        if (nuevos.length) setAsomaPor((a) => ({ ...a, [indice]: nuevos }));
+        setCaminos(d.caminosProvisionales);
+      }
       setOpciones(d.opciones ?? []);
+      setMultiple(Boolean(d.multiple));
       if (d.perfil) {
         registrarEvento("perfil_listo", true);
         await cerrar(d.perfil);
@@ -93,6 +110,9 @@ export function Conversacion() {
     sesion.borrarTodo();
     setMensajes([{ rol: "rumbo", texto: SALUDO.respuesta }]);
     setOpciones(SALUDO.opciones!);
+    setMultiple(Boolean(SALUDO.multiple));
+    setMarcadas([]);
+    setAsomaPor({});
     setEntendidoPor({});
     setAvance(AVANCE_VACIO);
     setCaminos([]);
@@ -133,12 +153,27 @@ export function Conversacion() {
                     ))}
                   </p>
                 ) : null}
+                {asomaPor[i]?.length ? (
+                  <p className="flex flex-wrap items-center justify-end gap-1.5 texto-pie text-texto-3">
+                    {asomaPor[i].length > 1 ? "Asoman caminos" : "Asoma un camino"} <Icono nombre="flecha" tamano={14} />
+                    {asomaPor[i].map((c) => (
+                      <span key={c.nombre} className="flex items-center gap-1.5 rounded-full border border-borde-sutil bg-fondo-base py-0.5 pr-2.5 pl-0.5 font-semibold text-texto">
+                        <span className={`flex size-5 items-center justify-center rounded-full ${COLOR_CAMINO[c.puesto]}`}>{c.puesto + 1}</span>
+                        {c.nombre}
+                      </span>
+                    ))}
+                  </p>
+                ) : null}
               </div>
             ),
           )}
           {esperando && (
             <Burbuja autor="rumbo">
-              <span className="text-texto-3">Rumbo está escribiendo…</span>
+              <span className="flex items-center gap-1.5 py-1.5" role="status" aria-label="Rumbo está escribiendo">
+                {[0, 150, 300].map((ms) => (
+                  <span key={ms} className="size-2 animate-bounce rounded-full bg-texto-3" style={{ animationDelay: `${ms}ms` }} />
+                ))}
+              </span>
             </Burbuja>
           )}
           {cuidado && (
@@ -176,12 +211,31 @@ export function Conversacion() {
         </div>
         <div className="flex flex-col gap-3 border-t border-borde-sutil p-4 md:p-6">
           {opciones.length > 0 && !final && (
-            <div className="flex flex-wrap gap-2" aria-label="Respuestas rápidas">
-              {opciones.map((o) => (
-                <Chip key={o} onClick={() => enviar(o)} disabled={esperando}>
-                  {o}
-                </Chip>
-              ))}
+            <div className="flex flex-col gap-2">
+              {multiple && <p className="texto-pie text-texto-3">Puedes marcar varias.</p>}
+              <div className="flex flex-wrap gap-2" aria-label="Respuestas rápidas">
+                {opciones.map((o) =>
+                  multiple ? (
+                    <Chip
+                      key={o}
+                      seleccionado={marcadas.includes(o)}
+                      onClick={() => setMarcadas((m) => (m.includes(o) ? m.filter((x) => x !== o) : [...m, o]))}
+                      disabled={esperando}
+                    >
+                      {o}
+                    </Chip>
+                  ) : (
+                    <Chip key={o} onClick={() => enviar(o)} disabled={esperando}>
+                      {o}
+                    </Chip>
+                  ),
+                )}
+                {multiple && marcadas.length > 0 && (
+                  <Boton tipo="primario" tamano="M" icono="flecha" onClick={() => enviar(marcadas.join(", "))} disabled={esperando}>
+                    Enviar {marcadas.length > 1 ? `(${marcadas.length})` : ""}
+                  </Boton>
+                )}
+              </div>
             </div>
           )}
           <CampoMensaje deshabilitado={esperando || Boolean(final)} onEnviar={enviar} />

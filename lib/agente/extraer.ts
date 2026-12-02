@@ -21,6 +21,7 @@ const PREOCUPACIONES = [
 export const esquemaTurno = z.object({
   respuesta: z.string().min(1),
   opciones: z.array(z.string()).max(6),
+  multiple: z.boolean(),
   entendido: z.array(z.string()).max(4),
   perfil: z.object({
     intereses: z.array(z.string()),
@@ -70,7 +71,8 @@ export function limpiar(b: Borrador) {
     // Temer una carrera larga no es preferirla: el modelo a veces copia "larga" de la preocupación (eval HU-39, P02).
     duracion: b.duracion === "larga" && preocupaciones.includes("duracion") ? "indiferente" : b.duracion,
     tipo: b.tipo,
-    ciudad: b.ciudad?.trim() || null,
+    // "lima" → "Lima": la ciudad se muestra y se compara con los datos de muestra.
+    ciudad: b.ciudad?.trim() ? b.ciudad.trim().toLowerCase().replace(/(^|\s)\p{L}/gu, (l) => l.toUpperCase()) : null,
     preocupaciones,
     preocupacionTexto: texto,
   };

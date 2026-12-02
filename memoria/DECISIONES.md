@@ -130,3 +130,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: estaba en el plan de mejoras.
 - Decisión: no se hace. Las respuestas son estructuradas y usan herramientas, Gemini responde en unos 1,5 s y el streaming complicaría el plan B. Se prioriza lo que suma al puntaje de la final.
 - Quién: PO (C) · Afecta a: B
+
+## D-027 · 2026-12-02 · Te conozco como charla: opciones múltiples y "Asoma un camino"
+- Contexto: el PO siente que la conversación parece un test (preguntas de formulario, nota con letras, reacciones genéricas).
+- Decisión: HU-43. Se reescriben el prompt, el saludo y el plan B para preguntar con situaciones y dilemas, y se deduce la nota de "me sale fácil" o "me cuesta". `ChatResponse` suma `multiple?: boolean` (contrato compartido): cuando es true, las opciones se marcan varias y se envían juntas. "Asoma un camino" se arma en el navegador con `caminosProvisionales` (sin contrato nuevo). El eval mide el estilo.
+- Quién: PO (C) · Afecta a: B, C
