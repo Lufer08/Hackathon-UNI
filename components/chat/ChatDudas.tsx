@@ -12,7 +12,14 @@ import { useEffect, useMemo, useRef, useState } from "react";
 
 type Turno =
   | { rol: "estudiante"; texto: string }
-  | { rol: "rumbo"; texto: string; etiqueta?: DudasResponse["etiqueta"]; datosClave?: string[]; copiable?: boolean };
+  | {
+      rol: "rumbo";
+      texto: string;
+      etiqueta?: DudasResponse["etiqueta"];
+      datosClave?: string[];
+      consultas?: string[];
+      copiable?: boolean;
+    };
 
 const SUGERENCIAS = ["¿Cuánto cuesta estudiarla?", "¿De qué voy a trabajar?", "¿Cuándo debería postular?", "¿Dónde la puedo estudiar?"];
 
@@ -42,6 +49,13 @@ function RespuestaRumbo({ turno }: { turno: Extract<Turno, { rol: "rumbo" }> }) 
   return (
     <Burbuja autor="rumbo">
       <div className="flex flex-col gap-3">
+        {turno.consultas?.length ? (
+          <p className="flex flex-wrap items-center gap-1.5 texto-pie text-texto-3">
+            <Icono nombre="brujula" tamano={14} />
+            <span className="font-semibold">Rumbo consultó:</span>
+            {turno.consultas.join(" · ")}
+          </p>
+        ) : null}
         <p className="whitespace-pre-line">{turno.texto}</p>
         {turno.datosClave?.length ? (
           <ul className="flex flex-wrap gap-1.5">
@@ -91,7 +105,14 @@ export function ChatDudas({ carreraId, nombre }: { carreraId: string; nombre: st
       });
       if (!r.ok) throw new Error();
       const d = (await r.json()) as DudasResponse;
-      setTurnos((ts) => [...ts, { rol: "rumbo", texto: d.respuesta, etiqueta: d.etiqueta, datosClave: d.datosClave, copiable: esPedidoPapas(pregunta) }]);
+      setTurnos((ts) => [...ts, {
+          rol: "rumbo",
+          texto: d.respuesta,
+          etiqueta: d.etiqueta,
+          datosClave: d.datosClave,
+          consultas: d.consultas,
+          copiable: esPedidoPapas(pregunta),
+        }]);
     } catch {
       setTurnos((ts) => [
         ...ts,

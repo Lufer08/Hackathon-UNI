@@ -2,7 +2,7 @@
 
 Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloqueada (motivo). Cualquiera con el turno las toma en el orden de la cola (CLAUDE.md 14.2, pasos Q11 a Q19).
 
-- [ ] T-F-01 · HU-31 · Dudas como agente con herramientas y "Rumbo consultó" (Q11)
+- [x] T-F-01 · HU-31 · Dudas como agente con herramientas y "Rumbo consultó" (Q11) · probado con Gemini: P01, P02, P04
       hecho cuando: P01 compara con C01, P02 pide algo más corto y P04 pregunta por otra ciudad usando herramientas; plan B igual
 - [ ] T-F-02 · HU-32 · Simulador "¿Y si…?" en Tus 3 caminos (Q12)
       hecho cuando: P01 sin preocupación de costo cambia sus caminos con flechas y frases del desglose; funciona en 390 px

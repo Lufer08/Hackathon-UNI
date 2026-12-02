@@ -3,7 +3,7 @@ import type { Nota, Perfil, Preocupacion } from "../contratos";
 import { leerCsv, lista, obtenerEtiquetas } from "./csv";
 
 const NOTAS: Nota[] = ["AD", "A", "B", "C"];
-const PREOCUPACIONES: Preocupacion[] = [
+export const PREOCUPACIONES: Preocupacion[] = [
   "costo",
   "duracion",
   "familia",

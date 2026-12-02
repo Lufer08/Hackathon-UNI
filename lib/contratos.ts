@@ -110,6 +110,7 @@ export interface DudasResponse {
   respuesta: string;
   etiqueta?: "referencial" | "no-lo-se";
   datosClave?: string[]; // p. ej. ["3 años", "Desde S/ 0", "Sueldo S/ 1 800 – 3 000 (ref.)"]
+  consultas?: string[]; // HU-31 (D-021): herramientas que usó el agente, en palabras simples ("Comparó con Enfermería")
 }
 
 // ---------- Datos ficticios para la demo (D-005) ----------

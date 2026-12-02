@@ -1,11 +1,12 @@
 // Momento 4 · dudas sobre el camino elegido (HU-13) con resumen para papás a pedido (HU-14, D-006, D-007).
 // Solo servidor. El modelo solo ve los datos de la carrera (CSV + muestra ficticia); si no hay modelo, responde el plan B.
-import { generateText, Output } from "ai";
+import { generateText, isStepCount, Output } from "ai";
 import { z } from "zod";
 import type { Carrera, DudasRequest, DudasResponse, MensajeChat, Perfil } from "../contratos";
 import { infoBecas, infoExtra, opcionesCerca, puntuar, resumenPapas, verCarrera } from "../motor";
 import { PROMPT_DUDAS } from "../../prompts/dudas";
 import { explicar } from "./explicar";
+import { carreraMencionada, compararCarrera, herramientasDudas } from "./herramientas";
 import { conRespaldo, SinModeloError } from "./modelo";
 import { esPedidoPorque, esPedidoPapas, hayAngustia, sinTildes } from "./pedidos";
 
@@ -64,6 +65,26 @@ export function respuestaSinModelo(carrera: Carrera, pregunta: string, perfil: P
   const previo = hayAngustia(pregunta) ? `${CUIDADO}\n\n` : "";
   const con = (r: DudasResponse): DudasResponse => ({ ...r, respuesta: previo + r.respuesta });
 
+  // HU-31 sin modelo: si nombra otra carrera de la base, se compara con datos del CSV y el motor.
+  const otra = carreraMencionada(pregunta, carrera.id);
+  if (otra) {
+    const r = compararCarrera(carrera, perfil, otra.id);
+    if (r.encontrada) {
+      const f = (x: typeof r.elegida) =>
+        `${x.nombre}: ${x.tipo.toLowerCase()}, ${x.duracionAnios} años, pensión desde ${soles(x.pensionMensualReferencial.min)}, encaja ${x.puntajeParaTi} de 100 con tu perfil`;
+      return con({
+        respuesta: [
+          "Te comparo las dos con los datos de la base:",
+          `• ${f(r.elegida)}.`,
+          `• ${f(r.otra)}.`,
+          "El puntaje no es una nota: solo dice cuánto encaja cada una con lo que me contaste. La decisión es tuya.",
+        ].join("\n"),
+        etiqueta: "referencial",
+        datosClave: [`${r.elegida.puntajeParaTi} vs ${r.otra.puntajeParaTi} de 100`],
+        consultas: [`Comparó con ${r.otra.nombre}`],
+      });
+    }
+  }
   if (/(cost|pension|plata|dinero|pagar|cara|caro|precio|cuanto cuesta)/.test(t)) {
     return con({
       respuesta:
@@ -156,16 +177,21 @@ export async function responderDuda({ carreraId, pregunta, perfil, historial = [
   }
 
   try {
-    const { resultado, proveedor } = await conRespaldo((model, abortSignal) =>
-      generateText({
+    let consultas: string[] = [];
+    const { resultado, proveedor } = await conRespaldo((model, abortSignal) => {
+      // Cada intento (Gemini, luego Groq) empieza con su propia lista de consultas.
+      consultas = [];
+      return generateText({
         model,
         abortSignal,
         maxRetries: 0,
         instructions: `${PROMPT_DUDAS}\n\nDATOS:\n${JSON.stringify(datosDeLaCarrera(carrera, perfil))}`,
         messages: [...aMensajes(historial), { role: "user", content: pregunta }],
+        tools: herramientasDudas(carrera, perfil, consultas),
+        stopWhen: isStepCount(5),
         output: Output.object({ schema: esquema }),
-      }),
-    );
+      });
+    });
     const { respuesta, etiqueta, datosClave } = resultado.output;
     return {
       ...conAvisoFicticio({
@@ -173,6 +199,7 @@ export async function responderDuda({ carreraId, pregunta, perfil, historial = [
         etiqueta: etiqueta === "ninguna" ? undefined : etiqueta,
         datosClave: datosClave.length ? datosClave : undefined,
       }),
+      ...(consultas.length ? { consultas } : {}),
       fuente: proveedor as "gemini" | "groq",
     };
   } catch (error) {

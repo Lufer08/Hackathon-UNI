@@ -7,6 +7,7 @@ export {
   normalizarPreocupacion,
   perfilEjemplo,
   perfilesEjemplo,
+  PREOCUPACIONES,
   validarPerfil,
 } from "./normalizar";
 export { PESOS_POR_DEFECTO, type Pesos } from "./pesos";
