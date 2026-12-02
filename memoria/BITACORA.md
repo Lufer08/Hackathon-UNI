@@ -118,3 +118,16 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Pruebas: `npm test` ✔ (91) · typecheck ✔ · lint ✔ · build ✔
 - Llamadas a Figma usadas: 0
 
+## 2026-12-02 14:24 · Stiv Celio · turno 7 · mejora aprobada T-B-13 / HU-31
+- Objetivo: corregir el chat rígido para que responda preguntas espontáneas como un orientador antes de retomar el perfil.
+- Hecho:
+  - Prompt flexible: responde el mensaje actual, acepta cambios de tema, no convierte una consulta sobre una carrera en interés y hace como máximo una pregunta pendiente por turno.
+  - RAG local sin dependencias nuevas: recuperación léxica de hasta tres carreras desde `data/manantial-carreras.csv` y Beca 18 desde la fuente aprobada.
+  - Google Search mediante Gemini solo para datos cambiantes (universidades, becas, admisión, costos, licenciamiento y mercado laboral), con hasta cinco enlaces visibles, sanitización de datos personales y degradación segura.
+  - Plan B: responde dudas que estén en la biblioteca local antes de continuar la entrevista guiada. El tope sube a 14 mensajes del estudiante.
+  - Contratos y UI guardan las fuentes solo en `sessionStorage`; no se agregó base de datos ni se guardan datos del estudiante en el servidor.
+  - Especificaciones, README, D-019 y HU-31 actualizados (eddea41).
+- Siguiente paso exacto: Q9 humano (frases reales, revisión de slides, video y prueba en celular real). Después de subir `main`, probar la conversación flexible en el link desplegado.
+- Bloqueos: ninguno técnico. Para la IA real y Google Search se necesitan las claves configuradas en Vercel; sin ellas sigue funcionando el plan B local.
+- Pruebas: `npm test` ✔ (100) · typecheck ✔ · lint ✔ · build ✔ (terminal local, Next generó 95 páginas)
+- Llamadas a Figma usadas: 0

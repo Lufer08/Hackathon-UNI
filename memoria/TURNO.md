@@ -1,10 +1,10 @@
 # Turno del equipo · modo relevo (D-013)
 
-Estado: OCUPADO
-Quién: Stiv Celio
-Desde: 2026-12-01 22:32 · Lima
-Paso de la cola: mejora aprobada fuera de cola · conversación flexible y RAG vocacional
-Tarea en curso: T-B-13 · conversación flexible, RAG local, búsqueda web y pruebas
-Última actualización: 2026-12-01 22:32 · Stiv Celio
+Estado: LIBRE
+Quién: —
+Desde: —
+Paso de la cola: Q9 · Pitch (CLAUDE.md 14.2) · falta lo humano: frases reales, video, revisión de slides de los 3, celular real
+Tarea en curso: —
+Última actualización: 2026-12-02 14:24 · Stiv Celio
 
 > Solo trabaja una persona a la vez. Claude toma el turno poniendo `Estado: OCUPADO` y haciendo push a `main`, y lo suelta poniendo `Estado: LIBRE` al terminar. Nadie lo edita a mano, salvo para liberar un turno trabado avisando antes al grupo.
