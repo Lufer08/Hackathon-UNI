@@ -9,7 +9,7 @@ export function esPedidoPapas(pregunta: string): boolean {
 
 /** Señales de angustia o presión (HU-15): se responde con cuidado y se sugiere tutor o psicólogo. */
 export function hayAngustia(pregunta: string): boolean {
-  return /(presion|me obligan|obligad|ansie|angusti|miedo|triste|llor|no puedo mas|decepcion|estres|me da panico|no se que hacer)/.test(
+  return /(presion|me obligan|obligad|ansie|angusti|miedo|triste|llor|no puedo mas|decepcion|estres|me da panico|no se que hacer|quiero morir|suicid|no quiero (seguir )?vivir|hacerme dano|lastimarme|cortarme)/.test(
     sinTildes(pregunta),
   );
 }

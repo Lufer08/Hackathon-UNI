@@ -1,0 +1,5 @@
+{
+  "nota": "HU-40: líneas de ayuda en crisis. Solo se muestran si verificado es true y cada línea trae la fuente oficial y la fecha en que una persona del equipo la verificó. Nunca se inventa un número.",
+  "verificado": false,
+  "lineas": []
+}

@@ -6,6 +6,7 @@ import { obtenerEtiquetas } from "../motor";
 import { promptConversacion } from "../../prompts/conversacion";
 import { aPerfil, avance, caminosProvisionales, esquemaTurno, limpiar } from "./extraer";
 import { conRespaldo, SinModeloError } from "./modelo";
+import { hayRiesgo, respuestaCrisis } from "./crisis";
 import { hayAngustia } from "./pedidos";
 import { turnoSinModelo } from "./offline";
 import { SALUDO } from "./saludo";
@@ -36,11 +37,14 @@ function conCuidado(respuesta: string, mensajes: MensajeChat[]): string {
   return hayAngustia(ultimo) && !/tutor|psic/i.test(respuesta) ? `${CUIDADO_CHAT}\n\n${respuesta}` : respuesta;
 }
 
-export type ResultadoChat = ChatResponse & { fuente: "saludo" | "gemini" | "groq" | "sin-modelo" };
+export type ResultadoChat = ChatResponse & { fuente: "saludo" | "gemini" | "groq" | "sin-modelo" | "crisis" };
 
 export async function turnoConversacion(mensajes: MensajeChat[]): Promise<ResultadoChat> {
   const delEstudiante = mensajes.filter((m) => m.rol === "estudiante").length;
   if (delEstudiante === 0) return { ...SALUDO, fuente: "saludo" };
+  // HU-40: ante una señal de riesgo, la respuesta es fija y no pasa por el modelo.
+  const ultimo = mensajes.filter((m) => m.rol === "estudiante").at(-1)?.texto ?? "";
+  if (hayRiesgo(ultimo)) return { respuesta: respuestaCrisis(), opciones: [], fuente: "crisis" };
 
   let turno;
   let proveedor: string;

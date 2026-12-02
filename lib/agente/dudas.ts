@@ -6,6 +6,7 @@ import type { Carrera, DudasRequest, DudasResponse, MensajeChat, Perfil } from "
 import { infoBecas, infoExtra, opcionesCerca, puntuar, resumenPapas, verCarrera } from "../motor";
 import { PROMPT_DUDAS } from "../../prompts/dudas";
 import { explicar } from "./explicar";
+import { hayRiesgo, respuestaCrisis } from "./crisis";
 import { carreraMencionada, compararCarrera, herramientasDudas } from "./herramientas";
 import { conRespaldo, SinModeloError } from "./modelo";
 import { esPedidoPorque, esPedidoPapas, hayAngustia, sinTildes } from "./pedidos";
@@ -164,12 +165,13 @@ const esquema = z.object({
 const aMensajes = (historial: MensajeChat[]) =>
   historial.slice(-6).map((m) => ({ role: m.rol === "estudiante" ? ("user" as const) : ("assistant" as const), content: m.texto }));
 
-export type ResultadoDudas = DudasResponse & { fuente: "motor" | "gemini" | "groq" | "sin-modelo" };
+export type ResultadoDudas = DudasResponse & { fuente: "motor" | "gemini" | "groq" | "sin-modelo" | "crisis" };
 
 /** Responde una duda. Devuelve null si el carreraId no está en el CSV. */
 export async function responderDuda({ carreraId, pregunta, perfil, historial = [] }: DudasRequest): Promise<ResultadoDudas | null> {
   const carrera = verCarrera(carreraId);
   if (!carrera) return null;
+  if (hayRiesgo(pregunta)) return { respuesta: respuestaCrisis(), fuente: "crisis" };
   if (esPedidoPapas(pregunta)) return { ...respuestaPapas(carreraId, perfil), fuente: "motor" };
   if (esPedidoPorque(pregunta)) {
     // HU-06: el porqué sale del desglose del motor, no del modelo.

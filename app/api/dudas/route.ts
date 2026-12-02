@@ -1,9 +1,11 @@
 // POST /api/dudas · DudasRequest → DudasResponse (HU-13). También el resumen para papás a pedido (D-006, D-007).
 // Valida el carreraId contra el CSV antes de responder. No guarda nada: el historial llega del navegador.
+import { dentroDelLimite, respuestaLimite } from "../../../lib/limite";
 import type { DudasRequest, DudasResponse } from "../../../lib/contratos";
 import { responderDuda } from "../../../lib/agente/dudas";
 
 export async function POST(request: Request) {
+  if (!dentroDelLimite(request)) return respuestaLimite();
   let cuerpo: Partial<DudasRequest> | null;
   try {
     cuerpo = (await request.json()) as Partial<DudasRequest>;

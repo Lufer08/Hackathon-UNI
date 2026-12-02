@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import type { ReactNode } from "react";
 import "./globals.css";
@@ -13,12 +13,27 @@ export const metadata: Metadata = {
   title: "Rumbo · Orientador vocacional con IA",
   description:
     "Conversa, descubre 3 caminos reales con el porqué de cada uno y resuelve tus dudas. No guardamos tus datos.",
+  icons: { icon: "/icono.svg" },
 };
+
+// HU-41: color de la barra del celular cuando Rumbo está instalado.
+export const viewport: Viewport = { themeColor: "#3B3FE4" };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="es" className={`${lexend.variable} ${figtree.variable} ${dmMono.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {/* HU-41: saltar la navegación con el teclado */}
+        <a
+          href="#contenido"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-fondo-base focus:px-4 focus:py-3 focus:texto-s focus:font-semibold focus:text-primario focus:shadow-flotante"
+        >
+          Saltar al contenido
+        </a>
+        <div id="contenido" className="contents">
+          {children}
+        </div>
+      </body>
     </html>
   );
 }

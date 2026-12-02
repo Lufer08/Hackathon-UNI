@@ -1,8 +1,10 @@
 // POST /api/chat · ChatRequest → ChatResponse (HU-04). El historial llega del navegador; el servidor no guarda nada.
+import { dentroDelLimite, respuestaLimite } from "../../../lib/limite";
 import type { ChatResponse, MensajeChat } from "../../../lib/contratos";
 import { turnoConversacion } from "../../../lib/agente/conversacion";
 
 export async function POST(request: Request) {
+  if (!dentroDelLimite(request)) return respuestaLimite();
   let cuerpo: { mensajes?: unknown } | null;
   try {
     cuerpo = (await request.json()) as { mensajes?: unknown };

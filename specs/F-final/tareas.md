@@ -18,13 +18,13 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       hecho cuando: los códigos de los 10 perfiles pegados juntos dan el resumen del aula y el CSV
 - [x] T-F-08 · HU-37 · Página `/colegios` (Q16)
       hecho cuando: se llega desde Inicio y explica la sesión de 45 min, privacidad y costo
-- [x] T-F-09 · HU-38 · Medición anónima `/api/evento`, "¿Te ayudó?" e `/impacto` (Q17) · probada sin variables; con Upstash: paso humano
+- [x] T-F-09 · HU-38 · Medición anónima `/api/evento`, "¿Te ayudó?" e `/impacto` (Q17) · d6e3e32 · probada sin variables; con Upstash: paso humano
       hecho cuando: sin variables no mide y no falla; con Upstash suma contadores por día
 - [ ] T-F-10 · HU-39 · `npm run eval` y `docs/pitch/evals.md` (Q18)
       hecho cuando: corre con claves reales y genera la tabla de casos
-- [ ] T-F-11 · HU-40 · Protocolo de crisis (Q18)
+- [x] T-F-11 · HU-40 · Protocolo de crisis (Q18) · la línea de ayuda queda apagada hasta que el equipo la verifique en `data/fuentes/ayuda.json`
       hecho cuando: un mensaje de riesgo recibe la respuesta fija sin depender del modelo
-- [ ] T-F-12 · HU-41 · Manifiesto, icono, accesibilidad y límite de uso (Q18)
+- [x] T-F-12 · HU-41 · Manifiesto, icono, accesibilidad y límite de uso (Q18) · instalar en un celular real: paso humano
       hecho cuando: se puede instalar en el celular y una ráfaga de pedidos recibe 429
 - [!] T-F-13 · HU-42 · Datos reales con fuente (Q19) · bloqueada: faltan las fuentes (prompt en la guía de cierre del turno 7)
       hecho cuando: cada dato real muestra fuente y fecha; lo demás sigue como ficticio
