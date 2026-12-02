@@ -6,9 +6,9 @@ Estados: `[ ]` pendiente · `[~]` en curso · `[x]` hecha (hash) · `[!]` bloque
       hecho cuando: P01 compara con C01, P02 pide algo más corto y P04 pregunta por otra ciudad usando herramientas; plan B igual
 - [x] T-F-02 · HU-32 · Simulador "¿Y si…?" en Tus 3 caminos (Q12) · ef18923 · probado P01 y P04 en 1440 y 390 px
       hecho cuando: P01 sin preocupación de costo cambia sus caminos con flechas y frases del desglose; funciona en 390 px
-- [x] T-F-03 · HU-33 · Caminos provisionales en la conversación (Q13) · probado con Gemini y con plan B
+- [x] T-F-03 · HU-33 · Caminos provisionales en la conversación (Q13) · 82a2dbd · probado con Gemini y con plan B
       hecho cuando: el panel muestra "Por ahora" desde el primer interés, con IA y sin IA
-- [ ] T-F-04 · HU-27 · Voz en Te conozco y Dudas (Q14)
+- [x] T-F-04 · HU-27 · Voz en Te conozco y Dudas (Q14) · falta probarlo con micrófono real (paso humano)
       hecho cuando: en Chrome se dicta un mensaje; en un navegador sin soporte el botón no aparece
 - [ ] T-F-05 · HU-34 · Mi hoja de ruta `/caminos/[id]/ruta` (Q15)
       hecho cuando: P01, P08 y P09 ven pasos distintos según su preocupación; se marcan y se imprimen

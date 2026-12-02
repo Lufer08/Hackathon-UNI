@@ -3,8 +3,8 @@
 Estado: OCUPADO
 Quién: Ricardo Sulca
 Desde: 2026-12-02 13:20
-Paso de la cola: Q14 · Voz
-Tarea en curso: T-F-04 · HU-27
+Paso de la cola: Q15 · Lo que se lleva
+Tarea en curso: T-F-05 · HU-34
 Última actualización: 2026-12-02 13:20 · Ricardo Sulca
 
 > Solo trabaja una persona a la vez. Claude toma el turno poniendo `Estado: OCUPADO` y haciendo push a la rama `final`, y lo suelta poniendo `Estado: LIBRE` al terminar. Nadie lo edita a mano, salvo para liberar un turno trabado avisando antes al grupo. `main` está congelada en `entrega-r1` (D-019).
