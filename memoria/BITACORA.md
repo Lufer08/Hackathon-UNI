@@ -109,3 +109,12 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Bloqueos: ninguno técnico.
 - Pruebas: `npm test` ✔ (91) · typecheck ✔ · lint ✔ · build ✔ · P01 ✔ · P08 ✔ en el link
 - Llamadas a Figma usadas: 0
+
+## 2026-12-02 13:27 · Luis Fernando Reyes · turno corto · logo oficial
+- Objetivo: reemplazar la marca provisional de la Fase 0 por el logo oficial (pedido del PO).
+- Hecho: `public/logo-rumbo.png` en la barra del inicio, la barra de la app y el pie; `public/logo-icono.png` como avatar de Rumbo en el chat; nuevos `app/favicon.ico` y `app/icon.png`. Revisado en 1440 y 390 px · commit b50d65c.
+- Decisiones: D-019.
+- Siguiente paso exacto: nada de código pendiente. Lo que queda es humano (video, compartir el PDF de las láminas, repo público y entrega antes de las 16:00 del 2/12).
+- Pruebas: `npm test` ✔ (91) · typecheck ✔ · lint ✔ · build ✔
+- Llamadas a Figma usadas: 0
+

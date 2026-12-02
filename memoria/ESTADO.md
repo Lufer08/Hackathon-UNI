@@ -1,6 +1,7 @@
-# Estado · actualizado 2026-12-01 22:37 por Luis Fernando Reyes
+# Estado · actualizado 2026-12-02 13:27 por Luis Fernando Reyes
 
-## Qué funciona (en el link y en local; 91 pruebas, typecheck, lint y build en verde)
+## Qué funciona
+- **Logo oficial** en la barra, el pie, el chat y el favicon (D-019). (en el link y en local; 91 pruebas, typecheck, lint y build en verde)
 - **Las 8 pantallas del Figma:** 01 Inicio (+02 menú P01–P10), 03 Te conozco (`/conversacion`), 04 Tus 3 caminos, 05 Detalle (`/caminos/[id]`), 06 Comparar (`/comparar`), 07 Dudas (`/caminos/[id]/dudas`) y 08 Habla con un estudiante (`/estudiantes`). Probadas en 1440 y 390 px.
 - **Rutas:** `/api/chat`, `/api/perfiles`, `/api/recomendar` y `/api/dudas`. El servidor no guarda nada (D-004).
 - **IA:** Gemini 3.5 Flash Lite → Groq gpt-oss-120b → plan B sin IA (D-015, D-016). Cuidado del menor garantizado sin depender del modelo (P08). P10 recibe repreguntas sin presión.
