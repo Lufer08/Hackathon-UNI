@@ -72,3 +72,21 @@ describe("HU-43 · charla viva, no un test", () => {
     });
   });
 });
+
+describe("HU-31 · ¿Y si…? también sin modelo", () => {
+  it("simula con el motor y no se confunde con comparar otra carrera", async () => {
+    const { respuestaSinModelo, cambiosEnTexto } = await import("../lib/agente/dudas");
+    const { perfilEjemplo, verCarrera, simular } = await import("../lib/motor");
+    const p = perfilEjemplo("P01")!;
+    const c27 = verCarrera("C27")!;
+    expect(cambiosEnTexto("¿Y si no me preocupara el costo?")).toEqual({ preocupacion: "ninguna" });
+    expect(cambiosEnTexto("¿y si me mudo a Arequipa para estudiar en la universidad?")).toEqual({ tipo: "universidad", ciudad: "Arequipa" });
+    expect(cambiosEnTexto("¿Cuánto cuesta?")).toBeNull();
+    const r = respuestaSinModelo(c27, "¿Y si no me preocupara el costo, qué caminos me saldrían?", p);
+    expect(r.consultas).toEqual(["Simuló otro escenario con el motor"]);
+    const esperado = simular(p, { preocupacion: "ninguna" }).caminos[0].recomendacion.nombre;
+    expect(r.respuesta).toContain(`1. ${esperado}`);
+    const comp = respuestaSinModelo(c27, "¿Y si mejor estudio Ingeniería de Sistemas en la universidad?", p);
+    expect(comp.consultas?.[0]).toMatch(/^Comparó con Ingeniería de Sistemas/);
+  });
+});

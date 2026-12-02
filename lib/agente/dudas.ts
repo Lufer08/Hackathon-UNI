@@ -7,7 +7,9 @@ import { infoBecas, infoExtra, opcionesCerca, puntuar, resumenPapas, verCarrera 
 import { PROMPT_DUDAS } from "../../prompts/dudas";
 import { explicar } from "./explicar";
 import { hayRiesgo, respuestaCrisis } from "./crisis";
-import { carreraMencionada, compararCarrera, herramientasDudas } from "./herramientas";
+import type { CambiosEscenario } from "../escenario";
+import { ciudadesMuestra } from "../motor/muestra";
+import { carreraMencionada, compararCarrera, herramientasDudas, simularEscenario } from "./herramientas";
 import { conRespaldo, SinModeloError } from "./modelo";
 import { esPedidoPorque, esPedidoPapas, hayAngustia, sinTildes } from "./pedidos";
 
@@ -59,6 +61,21 @@ function respuestaPapas(carreraId: string, perfil: Perfil): DudasResponse {
   return { respuesta, etiqueta: "referencial", datosClave: r.datosClave };
 }
 
+/** "¿Y si no me preocupara el costo?", "¿y si estudio en la universidad?", "¿y si me mudo a Lima?" → cambios del escenario. */
+export function cambiosEnTexto(pregunta: string): CambiosEscenario | null {
+  const t = sinTildes(pregunta);
+  if (!/\by si\b|\bsi no me preocupara\b/.test(t)) return null;
+  const c: CambiosEscenario = {};
+  if (/no me preocupar|sin preocupa|nada me preocupa/.test(t)) c.preocupacion = "ninguna";
+  if (/universidad/.test(t)) c.tipo = "universidad";
+  else if (/tecnic|instituto/.test(t)) c.tipo = "tecnico";
+  if (/\bcort[ao]\b/.test(t)) c.duracion = "corta";
+  else if (/\blarg[ao]\b|5 anos/.test(t)) c.duracion = "larga";
+  const ciudad = ciudadesMuestra().find((x) => t.includes(sinTildes(x)));
+  if (ciudad && /mud|vivo en|viviera|estudio en|estudiar en/.test(t)) c.ciudad = ciudad;
+  return Object.keys(c).length ? c : null;
+}
+
 /** Plan B sin modelo: responde por palabras clave con los mismos datos; si no encaja, dice "No lo sé". */
 export function respuestaSinModelo(carrera: Carrera, pregunta: string, perfil: Perfil): DudasResponse {
   const t = sinTildes(pregunta);
@@ -66,6 +83,25 @@ export function respuestaSinModelo(carrera: Carrera, pregunta: string, perfil: P
   const previo = hayAngustia(pregunta) ? `${CUIDADO}\n\n` : "";
   const con = (r: DudasResponse): DudasResponse => ({ ...r, respuesta: previo + r.respuesta });
 
+  // HU-31 sin modelo: "¿y si…?" con un cambio reconocible se simula con el motor (mismo cálculo que el simulador).
+  const cambios = cambiosEnTexto(pregunta);
+  if (cambios && !carreraMencionada(pregunta, carrera.id)) {
+    const s = simularEscenario(carrera, perfil, cambios);
+    const antes = new Set(s.caminosAhora.slice(0, 3).map((c) => c.id));
+    const nuevos = s.caminosConElCambio.slice(0, 3).filter((c) => !antes.has(c.id));
+    return con({
+      respuesta: [
+        `Lo simulé con el motor. Con ese cambio, tus 3 caminos serían: ${s.caminosConElCambio
+          .slice(0, 3)
+          .map((c, i) => `${i + 1}. ${c.nombre} (${c.puntaje})`)
+          .join(", ")}.`,
+        nuevos.length ? `Entra${nuevos.length > 1 ? "n" : ""}: ${nuevos.map((c) => c.nombre).join(", ")}.` : "Tus 3 caminos se mantienen.",
+        `${carrera.nombre} pasaría de ${s.caminoElegido.puntajeAhora} a ${s.caminoElegido.puntajeConElCambio} de 100. Puedes probar más cambios en "¿Y si…?" de Tus 3 caminos.`,
+      ].join("\n"),
+      datosClave: [`${s.caminoElegido.puntajeAhora} → ${s.caminoElegido.puntajeConElCambio} de 100`],
+      consultas: ["Simuló otro escenario con el motor"],
+    });
+  }
   // HU-31 sin modelo: si nombra otra carrera de la base, se compara con datos del CSV y el motor.
   const otra = carreraMencionada(pregunta, carrera.id);
   if (otra) {

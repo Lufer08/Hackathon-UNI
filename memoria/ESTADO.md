@@ -4,11 +4,12 @@
 - `main` congelada en el tag `entrega-r1` (934253c): es lo que se entregó en la ronda 1 y sigue en https://hackathon-uni.vercel.app.
 - `final`: todo lo nuevo de la fase final. Vercel le da un link de **Preview**; para que tenga IA hay que activar las variables de entorno también para Preview (paso humano).
 
-## Qué funciona en `final` (122 pruebas, typecheck, lint y build en verde)
+## Qué funciona en `final` (128 pruebas, typecheck, lint y build en verde)
 - **Ronda 1 completa:** las 8 pantallas del Figma, los 10 perfiles, plan B sin IA, registro adaptable (D-018).
 - **Dudas como agente con herramientas (HU-31):** compara carreras, busca alternativas, dónde estudiar, simula escenarios y Beca 18; muestra "Rumbo consultó: …". Con plan B también compara.
 - **Simulador "¿Y si…?" (HU-32)** en Tus 3 caminos (`/api/simular`): preocupación, duración, tipo y ciudad, con lo que sube, baja o entra.
 - **Caminos en vivo (HU-33)** en Te conozco: "Por ahora, tus caminos serían…".
+- **Charla viva (HU-43, D-027):** Te conozco pregunta con situaciones y dilemas, deduce la nota de "me sale fácil / me cuesta", reacciona como persona (no repite como loro), deja marcar varias opciones, muestra "Asoma un camino →" y cierra con un retrato de 2 frases. El plan B también reacciona y simula "¿Y si…?" en Dudas.
 - **Voz (HU-27):** dictado en Te conozco y Dudas con Web Speech API (Chrome/Edge; falta probar en celular real).
 - **Hoja de ruta (HU-34)** `/caminos/[id]/ruta`: pasos según el perfil, marcables e imprimibles.
 - **Resumen para la familia (HU-35)** `/resumen?carrera=&ciudad=`: compartir (Web Share o copiar) e imprimir, sin servidor.
