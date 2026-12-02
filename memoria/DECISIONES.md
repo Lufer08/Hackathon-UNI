@@ -93,3 +93,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: pedido del PO. Con un estudiante que escribe serio, el tono siempre cercano ("¡qué chévere!") sonaba fuera de lugar.
 - Decisión: `prompts/registro.ts` define `REGLA_REGISTRO`, que se agrega a `prompts/conversacion.ts` y `prompts/dudas.ts`. Si el estudiante escribe serio o formal, Rumbo responde sobrio, sin exclamaciones, frases coloquiales ni emojis; si escribe relajado, sigue cercano. Siempre claro, sin jerga, con los mismos datos. Las reglas de cuidado del menor no cambian y el respaldo `conCuidado` sigue igual. Los textos fijos (saludo y plan B sin IA) no cambian. Criterio agregado a HU-04 y HU-13 en `specs/B-agente-ia/spec.md`. Sin dependencias nuevas.
 - Quién: PO (pedido a Luis Fernando, turno 6) · Afecta a: B
+
+## D-019 · 2026-12-02 · Logo oficial de Rumbo en la web
+- Contexto: el equipo definió el logo oficial (una "R" con un camino azul y una estrella), y ya se usa en las láminas del pitch. La web seguía con la marca provisional de la Fase 0.
+- Decisión: la web usa el logo oficial. `public/logo-rumbo.png` (ícono y nombre) va en la barra de navegación y en el pie; `public/logo-icono.png` es el avatar de Rumbo en el chat; `app/favicon.ico` y `app/icon.png` van en la pestaña. Se mantiene la misma API de `Logo` y `MarcaRumbo` en `components/ui/Logo.tsx`.
+- Quién: Luis Fernando (PO interino) · Afecta a: todos
