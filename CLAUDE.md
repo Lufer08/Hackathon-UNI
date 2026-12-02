@@ -538,7 +538,21 @@ Claude toma el primer paso que tenga tareas pendientes. El orden prioriza que el
 | Q7 | Celular fino | T-C-07 | Responsive revisado en 390 px |
 | Q8 | Cierre técnico | T-A-10, T-A-11, T-B-12 | Tabla de resultados, costo, README y diagrama |
 | Q9 | Pitch | T-C-08, T-C-09, T-C-10 | Frases reales, slides y video (con ayuda humana) |
-| Q10 | Voz (Could) | T-C-11 | Solo si todo lo anterior está hecho a las 14:00 |
+| Q10 | Voz (Could) | T-C-11 | Pasa a T-F-04 en la fase final |
+
+**Fase final (D-019): rama `final`.** Antes de pegar el prompt: `git fetch && git checkout final && git pull`. Los commits van a `final`, nunca a `main` (congelada en `entrega-r1`). Las tareas están en `specs/F-final/tareas.md` y la spec en `specs/F-final/spec.md`. Las pantallas nuevas se diseñan en código con los tokens y componentes existentes (D-020).
+
+| Paso | Nombre | Tareas | Con esto queda |
+| --- | --- | --- | --- |
+| Q11 | Agente con herramientas | T-F-01 | Dudas consulta el motor con herramientas y muestra "Rumbo consultó" |
+| Q12 | Simulador "¿Y si…?" | T-F-02 | Tus 3 caminos se exploran cambiando preocupación, duración, tipo o ciudad |
+| Q13 | Caminos en vivo | T-F-03 | La conversación muestra los caminos provisionales |
+| Q14 | Voz | T-F-04 | Dictado en Te conozco y Dudas |
+| Q15 | Lo que se lleva | T-F-05, T-F-06 | Hoja de ruta y resumen compartible para la familia |
+| Q16 | Canal colegios | T-F-07, T-F-08 | Panel del tutor sin guardar datos y página para colegios |
+| Q17 | Impacto | T-F-09 | Contadores anónimos, "¿Te ayudó?" e `/impacto` |
+| Q18 | Confianza | T-F-10, T-F-11, T-F-12 | Evals del agente, protocolo de crisis, app instalable y límite de uso |
+| Q19 | Datos reales y pitch | T-F-13, T-F-14 | Datos con fuente (cuando lleguen) y pitch de la final |
 
 **T-C-01 (Vercel)** lo hace una persona a mano con su cuenta. El primer turno después de que exista el link lo anota en `memoria/ESTADO.md`.
 

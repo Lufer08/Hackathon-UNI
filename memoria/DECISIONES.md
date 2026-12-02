@@ -93,3 +93,40 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Contexto: pedido del PO. Con un estudiante que escribe serio, el tono siempre cercano ("¡qué chévere!") sonaba fuera de lugar.
 - Decisión: `prompts/registro.ts` define `REGLA_REGISTRO`, que se agrega a `prompts/conversacion.ts` y `prompts/dudas.ts`. Si el estudiante escribe serio o formal, Rumbo responde sobrio, sin exclamaciones, frases coloquiales ni emojis; si escribe relajado, sigue cercano. Siempre claro, sin jerga, con los mismos datos. Las reglas de cuidado del menor no cambian y el respaldo `conCuidado` sigue igual. Los textos fijos (saludo y plan B sin IA) no cambian. Criterio agregado a HU-04 y HU-13 en `specs/B-agente-ia/spec.md`. Sin dependencias nuevas.
 - Quién: PO (pedido a Luis Fernando, turno 6) · Afecta a: B
+
+## D-019 · 2026-12-02 · La fase final se trabaja en la rama `final`; `main` queda congelada
+- Contexto: la ronda 1 cerró el miércoles 2 a las 04:00. Con D-013 todo commit a `main` se publica solo en el link que el jurado puede estar revisando.
+- Decisión: la etiqueta `entrega-r1` marca lo entregado (`934253c`). Desde ahora el modo relevo sigue igual, pero los commits van a la rama `final` (`git checkout final`) y `main` no se toca. Vercel publica `final` como deploy de prueba (preview). `final` se mezcla en `main` solo cuando las bases lo permitan y el equipo lo acuerde. `memoria/TURNO.md` de la rama `final` es el candado.
+- Quién: PO (C) · Afecta a: todos
+
+## D-020 · 2026-12-02 · Las pantallas nuevas de la final se diseñan en código
+- Contexto: las bases no piden Figma y el equipo no tiene tiempo de diseñar antes. D-009 pedía replicar el Figma.
+- Decisión: para las pantallas nuevas (HU-31 a HU-42) no hace falta Figma previo. Se diseñan con los tokens de `app/globals.css` y los componentes de `components/ui`, sin colores, fuentes ni estilos nuevos. Si se quieren llevar al Figma, se importa la URL del preview con el plugin html.to.design. Las pantallas que ya existen siguen replicando el Figma (D-009).
+- Quién: PO (C) · Afecta a: todos
+
+## D-021 · 2026-12-02 · Dudas pasa a ser un agente con herramientas
+- Contexto: el modelo solo armaba JSON; no usaba herramientas y para el jurado parecía un formulario.
+- Decisión: en `/api/dudas` el modelo puede usar herramientas deterministas del motor (`compararCarrera`, `buscarCarreras`, `dondeEstudiar`, `simularEscenario`, `becas`) con `tool()` y `stopWhen` del AI SDK. El motor sigue calculando todo; el modelo solo elige qué consultar y lo explica. Se agrega `consultas?: string[]` a `DudasResponse` en `lib/contratos.ts` para mostrar "Rumbo consultó: …". El resumen para papás, el porqué y el plan B no cambian.
+- Quién: PO (C) · Afecta a: B, C
+
+## D-022 · 2026-12-02 · La conversación muestra caminos provisionales
+- Decisión: `ChatResponse` suma `caminosProvisionales?: { carreraId; nombre; puntaje }[]`, el top 3 del motor con lo entendido hasta ese turno (solo si ya hay intereses). Lo calcula el motor, no el modelo.
+- Quién: PO (C) · Afecta a: B, C
+
+## D-023 · 2026-12-02 · Compartir sin servidor (ajusta D-006)
+- Contexto: D-006 quitó WhatsApp del resumen. Para el canal de colegios hace falta que el resultado salga del celular del estudiante sin guardar datos.
+- Decisión: (1) el resumen para la familia tiene un link `/resumen?carrera=&ciudad=` que no lleva datos personales, con el botón "Compartir" nativo del celular (Web Share) o "Copiar link". Sigue sin bot ni botón de WhatsApp. (2) El estudiante puede copiar un código anónimo (sin nombre, ciudad ni notas) y su tutor lo pega en `/tutor`, que suma los códigos en su propio navegador. `lib/sesion.ts` suma la hoja de ruta marcada.
+- Quién: PO (C) · Afecta a: todos
+
+## D-024 · 2026-12-02 · Medición anónima de impacto
+- Decisión: `POST /api/evento` suma 1 a un contador por día y por evento de una lista cerrada, en Upstash Redis por su API REST con `fetch` (sin dependencia nueva). No se guarda IP, ids, texto ni perfil. Sin `UPSTASH_REDIS_REST_URL` y `UPSTASH_REDIS_REST_TOKEN` no mide nada. El límite de uso por IP de las rutas de IA vive solo en memoria y no se guarda.
+- Quién: PO (C) · Afecta a: todos
+
+## D-025 · 2026-12-02 · `npm run eval` evalúa el agente real
+- Decisión: se agrega el script `eval` a `package.json` (sin dependencias nuevas, usa Vitest). Corre casos guionados con las claves reales y escribe `docs/pitch/evals.md`. No forma parte de `npm test`.
+- Quién: PO (C) · Afecta a: B
+
+## D-026 · 2026-12-02 · Se descarta el streaming de respuestas
+- Contexto: estaba en el plan de mejoras.
+- Decisión: no se hace. Las respuestas son estructuradas y usan herramientas, Gemini responde en unos 1,5 s y el streaming complicaría el plan B. Se prioriza lo que suma al puntaje de la final.
+- Quién: PO (C) · Afecta a: B
