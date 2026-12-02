@@ -50,7 +50,7 @@ En `.env.local` van las claves gratuitas:
 | `GOOGLE_GENERATIVE_AI_API_KEY` | [Google AI Studio](https://aistudio.google.com/apikey) | No, pero sin ella se usa Groq o el plan B |
 | `GROQ_API_KEY` | [console.groq.com](https://console.groq.com/keys) | No: es el respaldo |
 | `DEMO_OFFLINE` | — | `1` fuerza el plan B sin IA |
-| `BUSQUEDA_WEB` | — | Opcional: `0` desactiva Google Search; por defecto se usa solo en consultas que pueden cambiar |
+| `BUSQUEDA_WEB` | — | Opcional: `1` activa Google Search si el proyecto de Gemini tiene cuota compatible. Sin ella, Rumbo muestra enlaces oficiales de SUNEDU, PRONABEC y Mi Carrera. |
 
 **Sin ninguna clave la app funciona igual** gracias al plan B: la conversación pasa a una entrevista guiada con preguntas y opciones, y las dudas se responden con los datos del CSV. Así que se puede probar sin crear cuentas.
 
@@ -71,7 +71,7 @@ Importa el repo en Vercel (Next.js se detecta solo) y carga las mismas variables
 
 - **Stack:** Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4. AI SDK con **Gemini 3.5 Flash Lite** como modelo principal y **Groq gpt-oss-120b** de respaldo, ambos con capa gratuita (D-002, D-015). `zod` para la salida estructurada, `papaparse` para los CSV y Vitest para las pruebas.
 - **Respaldo en 3 niveles:** Gemini → Groq → plan B sin IA (`lib/agente/modelo.ts`, `lib/agente/offline.ts`). Cada proveedor tiene 15 s como máximo.
-- **RAG y actualidad:** `lib/agente/conocimiento.ts` recupera fragmentos del catálogo; `lib/agente/web.ts` usa Google Search con Gemini solo para universidades, becas, admisión, costos y otros datos cambiantes.
+- **RAG y actualidad:** `lib/agente/conocimiento.ts` recupera fragmentos del catálogo y fuentes oficiales; `lib/agente/web.ts` puede usar Google Search con Gemini para datos cambiantes cuando `BUSQUEDA_WEB=1` y el proyecto tiene cuota compatible.
 
 ```
 app/                 pantallas y rutas /api (chat, recomendar, perfiles, dudas)

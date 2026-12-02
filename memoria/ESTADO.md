@@ -1,6 +1,6 @@
 # Estado · actualizado 2026-12-02 14:24 por Stiv Celio
 
-## Qué funciona (en el link y en local; 100 pruebas, typecheck, lint y build en verde)
+## Qué funciona (en el link y en local; 101 pruebas, typecheck, lint y build en verde)
 - **Logo oficial** en la barra, el pie, el chat y el favicon (D-019).
 - **Las 8 pantallas del Figma:** 01 Inicio (+02 menú P01–P10), 03 Te conozco (`/conversacion`), 04 Tus 3 caminos, 05 Detalle (`/caminos/[id]`), 06 Comparar (`/comparar`), 07 Dudas (`/caminos/[id]/dudas`) y 08 Habla con un estudiante (`/estudiantes`). Probadas en 1440 y 390 px.
 - **Rutas:** `/api/chat`, `/api/perfiles`, `/api/recomendar` y `/api/dudas`. El servidor no guarda nada (D-004).
@@ -8,7 +8,7 @@
 - **Motor** (`lib/motor`): 4 factores, 8 preocupaciones, herramientas y datos ficticios en `data/muestra/` (D-005).
 - **HU-19 en el link (17:20):** los 10 perfiles pasan perfil → 3 caminos (iguales a `resultados.md`, ids del CSV) → detalle → dudas → "No lo sé" → resumen para papás con Beca 18. Las 8 pantallas responden 200. En producción responde Gemini (≈1,5 s por turno); P01 cierra la charla en 4 turnos y P08 recibe la respuesta de cuidado.
 - **Registro adaptable (D-018):** si el estudiante escribe formal, Rumbo responde sobrio; si escribe relajado, sigue cercano. Mismos datos y mismo cuidado.
-- **Conversación flexible (D-020):** responde primero las dudas espontáneas, conserva el perfil y luego retoma una sola pregunta pendiente. Recupera hasta tres carreras del CSV y puede usar Google Search para información cambiante, mostrando hasta cinco fuentes oficiales; si falla, continúa con el plan B sin inventar.
+- **Conversación flexible (D-020):** responde primero las dudas espontáneas, conserva el perfil y luego retoma una sola pregunta pendiente. Recupera hasta tres carreras del CSV y muestra fuentes oficiales de SUNEDU, PRONABEC o Mi Carrera; Google Search es opcional si el proyecto tiene cuota compatible. Si no puede confirmar un dato actual, lo dice sin inventar.
 - **Dudas:** si el modelo da una fecha o un sueldo sin decir que es ficticio, el servidor agrega el aviso (regla 12).
 - **Entregables en `docs/pitch/`:** `resultados.md` (generado desde el motor; la prueba avisa si queda desactualizado), `costo.md` (tokens medidos; ≈ S/ 0,02 con Gemini de pago, precios por confirmar), `diagrama-agente.png`, borrador `slides.pdf` (7 páginas), `guion-video.md`, `guion-pitch.md` y la plantilla `frases.md`.
 - **README final** probado con un clon limpio sin claves.

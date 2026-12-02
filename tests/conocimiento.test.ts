@@ -16,6 +16,15 @@ describe("RAG local de orientación vocacional (HU-31)", () => {
     expect(r.fuentes).toContainEqual(expect.objectContaining({ url: "https://www.pronabec.gob.pe/beca-18/" }));
   });
 
+  it("ofrece fuentes oficiales aunque Google Search no tenga cuota", () => {
+    const universidades = recuperarConocimiento("¿Qué universidades licenciadas enseñan Sistemas?");
+    expect(universidades.fuentes).toContainEqual(expect.objectContaining({ url: expect.stringContaining("sunedu.gob.pe") }));
+    expect(universidades.texto).toMatch(/oficial de SUNEDU/);
+
+    const empleo = recuperarConocimiento("¿Cuál es el sueldo y la demanda laboral de Sistemas?");
+    expect(empleo.fuentes).toContainEqual(expect.objectContaining({ url: "https://micarrera.trabajo.gob.pe/" }));
+  });
+
   it("entiende filtros sencillos aunque no nombren una carrera", () => {
     const r = recuperarConocimiento("¿Qué carrera corta podría estudiar?");
     expect(r.texto).toMatch(/dura [23] años/);
@@ -34,14 +43,14 @@ describe("detección de consultas web cambiantes (HU-31)", () => {
   });
 
   it("busca universidades, becas y admisión; no busca gustos personales", () => {
-    delete process.env.BUSQUEDA_WEB;
+    process.env.BUSQUEDA_WEB = "1";
     expect(debeBuscarWeb("¿Qué universidades licenciadas enseñan Medicina actualmente?")).toBe(true);
     expect(debeBuscarWeb("¿Cuándo abre la convocatoria de Beca 18 este año?")).toBe(true);
     expect(debeBuscarWeb("Me gusta programar y dibujar")).toBe(false);
   });
 
   it("se puede desactivar por entorno", () => {
-    process.env.BUSQUEDA_WEB = "0";
+    delete process.env.BUSQUEDA_WEB;
     expect(debeBuscarWeb("universidades actuales")).toBe(false);
   });
 

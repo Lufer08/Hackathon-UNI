@@ -81,7 +81,7 @@ Cálculo de puntajes (A), datos ficticios (A), landing, caminos y detalle (C). E
 - Criterios:
   - Si el estudiante pregunta algo en medio de la entrevista, Rumbo responde primero y luego retoma como máximo una pregunta pendiente; nunca ignora el mensaje para repetir el guion.
   - El servidor recupera hasta tres fragmentos relevantes del catálogo de carreras y los entrega al modelo como contexto. Carreras, duración, intereses, cursos y salidas salen del CSV.
-  - Cuando la consulta depende de información actual (universidades, becas, admisión, costos, licenciamiento o mercado laboral), Gemini puede usar Google Search; se priorizan SUNEDU, PRONABEC, gob.pe, MTPE y sitios oficiales.
+  - Cuando la consulta depende de información actual (universidades, becas, admisión, costos, licenciamiento o mercado laboral), Gemini puede usar Google Search si está habilitado y hay cuota; siempre se ofrecen las fuentes oficiales conocidas de SUNEDU, PRONABEC o MTPE cuando correspondan.
   - La respuesta muestra hasta cinco fuentes como enlaces. Si no hay una fuente confiable o la búsqueda falla, dice que no sabe el dato actual y no lo inventa.
   - La conversación mantiene el perfil ya entendido aunque el estudiante cambie de tema. El tope es 14 mensajes del estudiante para admitir desvíos naturales.
   - Con `DEMO_OFFLINE=1`, las preguntas que coinciden con la biblioteca local reciben una respuesta breve antes de retomar la entrevista guiada.

@@ -13,7 +13,7 @@ const sinTildes = (texto: string) =>
 
 /** Solo busca cuando el estudiante pide datos que pueden cambiar con el tiempo. */
 export function debeBuscarWeb(texto: string): boolean {
-  if (process.env.BUSQUEDA_WEB === "0") return false;
+  if (process.env.BUSQUEDA_WEB !== "1") return false;
   const t = sinTildes(texto);
   const pideRespuesta = /[?¿]|\b(busca|dime|quiero saber|cual|cuando|cuanto|donde|como)\b/.test(t);
   const datoCambiante = /\b(actual|actualmente|hoy|este ano|202[0-9]|universidad|universidades|instituto|institutos|beca|pronabec|convocatoria|admision|examen|pension|costo|precio|licenciada|sunedu|sueldo|salario|demanda laboral|donde estudiar)\b/.test(t);

@@ -6,7 +6,7 @@
 - D-003: `zod` para la salida estructurada (`generateObject` / `Output.object`) y para validar el `Perfil`.
 - D-004: el historial de la conversación vive en el navegador (`sesion.guardarConversacion`); el servidor no guarda nada.
 - D-007: el resumen para papás se resuelve en `POST /api/dudas`.
-- D-020: recuperación léxica local antes del LLM; Google Search solo para información cambiante, con enlaces visibles y degradación segura.
+- D-020: recuperación léxica local antes del LLM; fuentes oficiales visibles sin cuota y Google Search opcional (`BUSQUEDA_WEB=1`) solo para información cambiante.
 - AI SDK v7 y Next.js 16 traen cambios: revisar `node_modules/ai/` y `node_modules/next/dist/docs/` antes de usar una API.
 
 ## Archivos

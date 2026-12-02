@@ -104,7 +104,7 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
 - Decisión:
   - Rumbo responde primero el mensaje actual y luego retoma, con naturalidad, como máximo una pregunta pendiente del perfil.
   - Antes de llamar al LLM recupera fragmentos relevantes del catálogo CSV y de las fuentes aprobadas; esta primera versión usa recuperación léxica local, sin base de datos ni datos personales.
-  - Las consultas que pueden cambiar (universidades, becas, admisión, costos, licenciamiento y mercado laboral) pueden usar Google Search mediante Gemini. Se priorizan fuentes oficiales y se muestran enlaces. Si la búsqueda falla, continúa con RAG local, Groq o plan B y dice que no sabe el dato actual.
+  - Las consultas que pueden cambiar (universidades, becas, admisión, costos, licenciamiento y mercado laboral) pueden usar Google Search mediante Gemini si `BUSQUEDA_WEB=1` y el proyecto tiene cuota compatible. En el nivel gratuito se muestran enlaces oficiales de SUNEDU, PRONABEC y Mi Carrera; si no alcanza para confirmar el dato, dice que no lo sabe con certeza.
   - El historial y las fuentes siguen viviendo solo en `sessionStorage`; no se crea una cuenta ni una base de datos del estudiante.
   - Se amplía el tope a 14 mensajes del estudiante para que una duda espontánea no fuerce el cierre de la entrevista.
 - Quién: equipo, comunicado por Stiv Celio · Afecta a: B y contratos compartidos

@@ -58,6 +58,15 @@ function terminos(texto: string): string[] {
 
 const soles = (n: number) => `S/ ${String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ")}`;
 
+const FUENTE_SUNEDU: FuenteChat = {
+  titulo: "SUNEDU · Universidades licenciadas",
+  url: "https://www.sunedu.gob.pe/lista-de-universidades-licenciadas/",
+};
+const FUENTE_MI_CARRERA: FuenteChat = {
+  titulo: "MTPE · Mi Carrera",
+  url: "https://micarrera.trabajo.gob.pe/",
+};
+
 export interface ConocimientoRecuperado {
   texto: string;
   resumen: string;
@@ -102,6 +111,14 @@ export function recuperarConocimiento(consulta: string): ConocimientoRecuperado 
     fragmentos.push(`${beca.nombre}: ${beca.descripcion}`);
     fuentes.push({ titulo: "PRONABEC · Beca 18", url: beca.enlace });
   }
+  if (/universidad|instituto|licenciad|sunedu|donde estudiar/.test(consultaNormalizada)) {
+    fragmentos.push("La biblioteca local no confirma la oferta actual de cada institución. Verifica el licenciamiento en la lista oficial de SUNEDU y el programa en la web oficial de la institución.");
+    fuentes.push(FUENTE_SUNEDU);
+  }
+  if (/sueldo|salario|demanda laboral|mercado laboral|empleo|trabajo/.test(consultaNormalizada)) {
+    fragmentos.push("Los datos actuales de empleo y remuneración deben verificarse en el portal oficial Mi Carrera del Ministerio de Trabajo.");
+    fuentes.push(FUENTE_MI_CARRERA);
+  }
 
   const principal = carreras[0];
   const resumen = principal
@@ -109,7 +126,7 @@ export function recuperarConocimiento(consulta: string): ConocimientoRecuperado 
     : fragmentos.length
       ? fragmentos[0]
       : "";
-  return { texto: fragmentos.join("\n"), resumen, fuentes };
+  return { texto: fragmentos.join("\n"), resumen, fuentes: fuentes.filter((f, i) => fuentes.findIndex((x) => x.url === f.url) === i) };
 }
 
 export function parecePregunta(texto: string): boolean {
