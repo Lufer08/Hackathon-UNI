@@ -139,3 +139,19 @@ export function perfilesEjemplo(): Perfil[] {
 export function perfilEjemplo(id: string): Perfil | null {
   return perfilesEjemplo().find((p) => p.id === id.trim().toUpperCase()) ?? null;
 }
+
+/** Forma mínima de un Perfil que llega por una ruta /api (antes de validarPerfil). */
+export function esPerfil(valor: unknown): valor is Perfil {
+  if (!valor || typeof valor !== "object") return false;
+  const p = valor as Partial<Perfil>;
+  return (
+    typeof p.ciudad === "string" &&
+    Array.isArray(p.intereses) &&
+    Array.isArray(p.fortalezas) &&
+    typeof p.notas === "object" &&
+    p.notas !== null &&
+    typeof p.preferencias === "object" &&
+    p.preferencias !== null &&
+    Array.isArray(p.preocupaciones)
+  );
+}

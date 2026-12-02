@@ -42,3 +42,6 @@ export const claveCiudad = (ciudad: string) =>
 /** Datos de una ciudad de la muestra, o null si no está entre las 9 de los perfiles. */
 export const ciudadMuestra = (ciudad: string): CiudadMuestra | null =>
   CIUDADES.find((c) => claveCiudad(c.ciudad) === claveCiudad(ciudad)) ?? null;
+
+/** Las 9 ciudades de la muestra (las de los perfiles), para elegir en el simulador. */
+export const ciudadesMuestra = (): string[] => CIUDADES.map((c) => c.ciudad);

@@ -1,13 +1,14 @@
 "use client";
 
 import { AsiTeEntendi } from "@/components/caminos/AsiTeEntendi";
+import { Simulador } from "@/components/caminos/Simulador";
 import { TarjetaCamino } from "@/components/caminos/TarjetaCamino";
 import { useMontado } from "@/components/caminos/useMontado";
 import { BotonEnlace, EncabezadoApp, Etiqueta, Icono } from "@/components/ui";
 import { infoExtra } from "@/lib/motor/muestra";
 import { PESOS_POR_DEFECTO } from "@/lib/motor/pesos";
 import { sesion } from "@/lib/sesion";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 
 // Figma 04 · Tus 3 caminos (HU-17). Lee el perfil y las recomendaciones de sessionStorage (D-004).
 
@@ -42,9 +43,10 @@ function SinPerfil() {
 
 export default function Caminos() {
   const montado = useMontado();
+  const [version, setVersion] = useState(0);
   const datos = useMemo(
-    () => (montado ? { perfil: sesion.leerPerfil(), recomendaciones: sesion.leerRecomendaciones() } : null),
-    [montado],
+    () => (montado && version >= 0 ? { perfil: sesion.leerPerfil(), recomendaciones: sesion.leerRecomendaciones() } : null),
+    [montado, version],
   );
   const listo = datos?.perfil && datos.recomendaciones?.length;
 
@@ -67,7 +69,7 @@ export default function Caminos() {
               </p>
             </div>
             <AsiTeEntendi perfil={datos.perfil!} />
-            <div className="grid gap-5 lg:grid-cols-3">
+            <div className="grid gap-5 lg:grid-cols-3" key={version}>
               {datos.recomendaciones!.slice(0, 3).map((r, i) => (
                 <TarjetaCamino
                   key={r.carreraId}
@@ -77,6 +79,16 @@ export default function Caminos() {
                 />
               ))}
             </div>
+            <Simulador
+              key={`sim-${version}`}
+              perfil={datos.perfil!}
+              onAdoptar={(perfil, recomendaciones) => {
+                sesion.guardarPerfil(perfil);
+                sesion.guardarRecomendaciones(recomendaciones);
+                setVersion((v) => v + 1);
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }}
+            />
             <aside className="flex flex-col gap-4 rounded-xl bg-fondo-base p-5 md:flex-row md:items-center md:justify-between md:p-6">
               <div className="flex gap-3">
                 <Icono nombre="info" tamano={20} className="mt-0.5 shrink-0 text-primario" />

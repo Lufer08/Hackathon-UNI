@@ -6,9 +6,9 @@ import {
   compararCarrera,
   encontrarCarrera,
   herramientasDudas,
-  perfilConCambios,
   simularEscenario,
 } from "../lib/agente/herramientas";
+import { perfilConCambios } from "../lib/escenario";
 import { cargarCarreras, perfilEjemplo, recomendar, verCarrera } from "../lib/motor";
 
 const P01 = perfilEjemplo("P01")!;

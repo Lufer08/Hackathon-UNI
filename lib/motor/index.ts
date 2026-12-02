@@ -1,6 +1,7 @@
 // API pública del motor (dueño A). Solo servidor: no importar desde componentes 'use client'.
 export { cargarCarreras, obtenerEtiquetas } from "./csv";
 export {
+  esPerfil,
   MAPEO_INTERESES,
   normalizarIntereses,
   normalizarPreferencia,
@@ -12,6 +13,7 @@ export {
 } from "./normalizar";
 export { PESOS_POR_DEFECTO, type Pesos } from "./pesos";
 export { puntuar, puntuarTodas, recomendar } from "./puntaje";
+export { simular, type CaminoSimulado, type Simulacion } from "./simular";
 export { prosContras, type ProsContras } from "./pros-contras";
 export {
   infoBecas,

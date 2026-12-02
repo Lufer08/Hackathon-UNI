@@ -1,22 +1,7 @@
 // POST /api/recomendar · RecomendarRequest → RecomendarResponse (top 3 primero).
 // No usa el modelo: siempre responde el motor (HU-23), así funciona aunque la IA esté caída.
-import type { Perfil, RecomendarResponse } from "../../../lib/contratos";
-import { recomendar, validarPerfil } from "../../../lib/motor";
-
-function esPerfil(valor: unknown): valor is Perfil {
-  if (!valor || typeof valor !== "object") return false;
-  const p = valor as Partial<Perfil>;
-  return (
-    typeof p.ciudad === "string" &&
-    Array.isArray(p.intereses) &&
-    Array.isArray(p.fortalezas) &&
-    typeof p.notas === "object" &&
-    p.notas !== null &&
-    typeof p.preferencias === "object" &&
-    p.preferencias !== null &&
-    Array.isArray(p.preocupaciones)
-  );
-}
+import type { RecomendarResponse } from "../../../lib/contratos";
+import { esPerfil, recomendar, validarPerfil } from "../../../lib/motor";
 
 export async function POST(request: Request) {
   let cuerpo: unknown;

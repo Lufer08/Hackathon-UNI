@@ -2,8 +2,9 @@
 // el modelo solo decide cuáles usar y explica el resultado. Cada uso queda en `consultas` ("Rumbo consultó: …").
 import { tool } from "ai";
 import { z } from "zod";
-import type { Carrera, Perfil, Preocupacion, Recomendacion } from "../contratos";
-import { cargarCarreras, infoBecas, opcionesCerca, PREOCUPACIONES, puntuar, recomendar } from "../motor";
+import type { Carrera, Perfil, Recomendacion } from "../contratos";
+import { cambiosEscenario, perfilConCambios, type CambiosEscenario } from "../escenario";
+import { cargarCarreras, infoBecas, opcionesCerca, puntuar, recomendar } from "../motor";
 import { sinTildes } from "./pedidos";
 
 const corto = (c: Carrera, perfil: Perfil) => ({
@@ -88,28 +89,8 @@ export function buscarCarreras(elegida: Carrera, perfil: Perfil, f: z.infer<type
     : { carreras: [], nota: "Ninguna carrera de la base cumple esos filtros. Dilo y sugiere relajar un filtro." };
 }
 
-export const cambiosEscenario = z.object({
-  preocupacion: z.enum([...PREOCUPACIONES, "ninguna"] as unknown as [string, ...string[]]).optional(),
-  duracion: z.enum(["corta", "larga", "indiferente"]).optional(),
-  tipo: z.enum(["tecnico", "universidad", "indiferente"]).optional(),
-  ciudad: z.string().optional(),
-});
-
-/** Aplica cambios hipotéticos al perfil (el simulador "¿Y si…?" usa la misma regla). */
-export function perfilConCambios(perfil: Perfil, cambios: z.infer<typeof cambiosEscenario>): Perfil {
-  const p: Perfil = { ...perfil, preferencias: { ...perfil.preferencias } };
-  if (cambios.preocupacion) {
-    p.preocupaciones = cambios.preocupacion === "ninguna" ? [] : [cambios.preocupacion as Preocupacion];
-    delete p.preocupacionTexto;
-  }
-  if (cambios.duracion) p.preferencias.duracion = cambios.duracion;
-  if (cambios.tipo) p.preferencias.tipo = cambios.tipo;
-  if (cambios.ciudad?.trim()) p.ciudad = cambios.ciudad.trim();
-  return p;
-}
-
 /** Qué pasa con los 3 caminos (y con el elegido) si cambia la preocupación, la duración, el tipo o la ciudad. */
-export function simularEscenario(elegida: Carrera, perfil: Perfil, cambios: z.infer<typeof cambiosEscenario>) {
+export function simularEscenario(elegida: Carrera, perfil: Perfil, cambios: CambiosEscenario) {
   const otro = perfilConCambios(perfil, cambios);
   const top = (p: Perfil) => recomendar(p).map((r) => ({ id: r.carreraId, nombre: r.nombre, puntaje: r.puntaje }));
   return {
