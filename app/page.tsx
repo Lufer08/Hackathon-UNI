@@ -149,7 +149,7 @@ export default function Inicio() {
           <div className="flex max-w-sm flex-col gap-3">
             <Logo alto={28} />
             <p className="texto-s text-texto-3">
-              Prototipo del equipo @ALTOKE para el hackathon (track IA y Educación). Los perfiles de ejemplo son ficticios.
+              Prototipo del equipo SECTARIOS DE CLAUDE para el hackathon (track IA y Educación). Los perfiles de ejemplo son ficticios.
             </p>
           </div>
           <div className="flex max-w-md flex-col gap-2 rounded-xl bg-sol-suave p-5">

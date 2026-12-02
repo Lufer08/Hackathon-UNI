@@ -1,6 +1,6 @@
 # Propuesta: Orientador vocacional con IA
 
-Nov 28, 2026 · @ALTOKE Equipo
+Nov 28, 2026 · Equipo SECTARIOS DE CLAUDE
 
 ## Resumen
 

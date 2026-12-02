@@ -2,7 +2,7 @@
 
 Rumbo ayuda a estudiantes de 4.° y 5.° de secundaria a elegir qué estudiar. **Conversa** con el estudiante para conocerlo, le muestra **3 caminos reales** con requisitos, duración, costo, salidas laborales y **el porqué de cada uno**, y lo **acompaña con sus dudas** después de elegir. Si el estudiante lo pide, también le arma un resumen para conversarlo con sus papás.
 
-Proyecto del equipo **@ALTOKE** para el hackathon, track Manantial (IA y Educación).
+Proyecto del equipo **SECTARIOS DE CLAUDE** para el hackathon, track Manantial (IA y Educación).
 
 - **Demo:** https://hackathon-uni.vercel.app
 - **Diseño:** [Figma](https://www.figma.com/design/E314wzK5jSbGiPDoIcJpqU)

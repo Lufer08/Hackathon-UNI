@@ -108,3 +108,8 @@ Solo se agregan, nunca se borran. Si una decisión cambia otra, se escribe una n
   - El historial y las fuentes siguen viviendo solo en `sessionStorage`; no se crea una cuenta ni una base de datos del estudiante.
   - Se amplía el tope a 14 mensajes del estudiante para que una duda espontánea no fuerce el cierre de la entrevista.
 - Quién: equipo, comunicado por Stiv Celio · Afecta a: B y contratos compartidos
+
+## D-029 · 2026-12-02 · El equipo se llama SECTARIOS DE CLAUDE
+- Contexto: el equipo cambió de nombre; antes era @ALTOKE. Se usa el mismo número que en la rama `final`, donde ya está registrada.
+- Decisión: todo lo visible usa "SECTARIOS DE CLAUDE": pie de Inicio, README, LICENSE, CLAUDE.md, slides (HTML y PDF) y el encabezado de `docs/fuentes/` (solo el nombre del equipo, no el contenido). Las entradas antiguas de la memoria quedan como historia.
+- Quién: PO (C) · Afecta a: todos
