@@ -123,3 +123,15 @@ La historia de la primera noche (Fase 0 y bloques 1 y 2 del motor) está en `mem
 - Notas: P10 ("no sé qué me gusta") varía entre corridas del eval (Comunicación o Marketing), es esperable. Para capturas: `/tutor?ejemplo=1` abre un aula de ejemplo.
 - Pruebas: `npm test` ✔ (122) · typecheck ✔ · lint ✔ · build ✔ · eval real 19/20 · capturas a 1440 y 390 px
 - Llamadas a Figma usadas: 0
+
+## 2026-12-02 19:30 · Ricardo Sulca · turno 8 · paso Q20 (pedido del PO, rama `final`)
+- Objetivo: que Te conozco no se sienta como un test aburrido (HU-43, D-027).
+- Hecho:
+  - Prompt nuevo: preguntas con situaciones y dilemas ("un sábado sin tareas", "¿arreglar la compu de tu tía o diseñar el afiche?"), nunca "¿qué nota tienes?" (la nota se deduce de "me sale fácil / me cuesta"), reacciones humanas en vez de repetir como loro, preguntas del estudiante a mitad de charla sin afirmar sueldos ni demanda, retrato de 2 frases al cerrar. Reglas nuevas tras probar con Gemini: "algo corto" no es "técnico"; plata o caro es "costo" aunque nombre a la familia; con "ni idea" explora gustos con un dilema antes de cambiar de tema. Ciudad con mayúscula (16852e1).
+  - Pantalla: opciones que se marcan varias con "Enviar (n)" (`ChatResponse.multiple`), "Asoma un camino →" con el color y número de cada camino, puntos animados de "escribiendo" (16852e1).
+  - Plan B: preguntas como charla, reacciona con lo entendido ("Anoto: …", "Matemática te sale bien y Inglés te cuesta un poco más"), deduce B de "me cuesta", "Entendí →" solo con lo de la última respuesta; en Dudas simula "¿Y si…?" sin modelo (fe9f882).
+  - Eval con estilo: `docs/pitch/evals.md` 23 de 23 (10/10 charlas, 3/3 de estilo, 10/10 dudas).
+- Siguiente paso exacto: Q19. T-F-14 pitch de la final (mostrar la charla nueva con P01 y el eval 23/23); T-F-13 espera fuentes.
+- Bloqueos: fuentes de datos reales; variables de Vercel Preview.
+- Pruebas: `npm test` ✔ (128) · typecheck ✔ · lint ✔ · build ✔ · eval real 23/23 · capturas de Te conozco a 1440 px
+- Llamadas a Figma usadas: 0
